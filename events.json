@@ -1,735 +1,6 @@
 [
   {
     "title": "Elsinore",
-    "start": "2026-12-01T11:45:00-08:00",
-    "theater": "Living Room Theaters",
-    "url": "https://pdx.livingroomtheaters.com/movie/elsinore",
-    "poster": "https://indy-systems.imgix.net/ua58lul68xcjf72eh0mxoipuhnav?fit=crop&w=400&h=600&fm=jpeg&auto=format,compress",
-    "imdb": "https://www.imdb.com/title/tt37363222/",
-    "rating": 7.8
-  },
-  {
-    "title": "Paper Tiger",
-    "start": "2026-12-01T11:50:00-08:00",
-    "theater": "Living Room Theaters",
-    "url": "https://pdx.livingroomtheaters.com/movie/paper-tiger",
-    "poster": "https://indy-systems.imgix.net/p10al13vei9xgnoyedyfbmkan5ha?fit=crop&w=400&h=600&fm=jpeg&auto=format,compress",
-    "imdb": "https://www.imdb.com/title/tt34385689/",
-    "rating": 7.0
-  },
-  {
-    "title": "Wild Horse Nine",
-    "start": "2026-12-01T12:00:00-08:00",
-    "theater": "Living Room Theaters",
-    "url": "https://pdx.livingroomtheaters.com/movie/wild-horse-nine",
-    "poster": "https://indy-systems.imgix.net/wsf7pzfjcfanco8l29kc2olpv2i5?fit=crop&w=400&h=600&fm=jpeg&auto=format,compress",
-    "imdb": "https://www.imdb.com/title/tt15799564/",
-    "rating": 8.1
-  },
-  {
-    "title": "YOU CAN SEE EVERYTHING",
-    "start": "2026-12-01T12:30:00-08:00",
-    "theater": "Academy Theater",
-    "url": "https://app.formovietickets.com/?id=academytheater&rtn=862660",
-    "poster": "https://app.formovietickets.com/schedules/graphics/64C779E6CE48EAEB0E5723944964799687ED06006DF4809C2F019A76C59A1F4E_200_300_85.jpg",
-    "imdb": "https://www.imdb.com/title/tt45368240/",
-    "rating": 8.8
-  },
-  {
-    "title": "Wildwood",
-    "start": "2026-12-01T12:30:00-08:00",
-    "theater": "Living Room Theaters",
-    "url": "https://pdx.livingroomtheaters.com/movie/wildwood",
-    "poster": "https://indy-systems.imgix.net/nn9pf8dq1oivvs27l4mwcf21ei9a?fit=crop&w=400&h=600&fm=jpeg&auto=format,compress",
-    "imdb": "https://www.imdb.com/title/tt2056785/",
-    "rating": 8.6
-  },
-  {
-    "title": "WILDWOOD",
-    "start": "2026-12-01T12:45:00-08:00",
-    "theater": "Academy Theater",
-    "url": "https://app.formovietickets.com/?id=academytheater&rtn=862660",
-    "poster": "https://app.formovietickets.com/schedules/graphics/973EFC45DFE2F07EB4E70D4C835010018611C4E6A3200087D820FEC10C3FBEC4_200_300_85.jpg",
-    "imdb": "https://www.imdb.com/title/tt2056785/",
-    "rating": 8.6
-  },
-  {
-    "title": "The Only Living Pickpocket In New York",
-    "start": "2026-12-01T12:45:00-08:00",
-    "theater": "Living Room Theaters",
-    "url": "https://pdx.livingroomtheaters.com/movie/the-only-living-pickpocket-in-new-york",
-    "poster": "https://indy-systems.imgix.net/cc68fqmdn3ao8pqh94wr0zxinbg1?fit=crop&w=400&h=600&fm=jpeg&auto=format,compress",
-    "imdb": "https://www.imdb.com/title/tt36482679/",
-    "rating": 7.3
-  },
-  {
-    "title": "MEAN GIRLS (2004)",
-    "start": "2026-12-01T13:00:00-08:00",
-    "theater": "Academy Theater",
-    "url": "https://app.formovietickets.com/?id=academytheater&rtn=862660",
-    "poster": "https://app.formovietickets.com/schedules/graphics/48A4315CE8AE8E97D6E42E1AD97567353BCEC0C92DBE2CAB6574C48B92C53962_200_300_85.jpg",
-    "imdb": "https://www.imdb.com/title/tt0377092/",
-    "rating": 7.1
-  },
-  {
-    "title": "I Play Rocky",
-    "start": "2026-12-01T13:00:00-08:00",
-    "theater": "Living Room Theaters",
-    "url": "https://pdx.livingroomtheaters.com/movie/i-play-rocky",
-    "poster": "https://indy-systems.imgix.net/9n9fh0f75tr3nwto93rekucmohwm?fit=crop&w=400&h=600&fm=jpeg&auto=format,compress",
-    "imdb": "https://www.imdb.com/title/tt11995650/",
-    "rating": 8.2
-  },
-  {
-    "title": "Elsinore",
-    "start": "2026-12-01T14:10:00-08:00",
-    "theater": "Living Room Theaters",
-    "url": "https://pdx.livingroomtheaters.com/movie/elsinore",
-    "poster": "https://indy-systems.imgix.net/ua58lul68xcjf72eh0mxoipuhnav?fit=crop&w=400&h=600&fm=jpeg&auto=format,compress",
-    "imdb": "https://www.imdb.com/title/tt37363222/",
-    "rating": 7.8
-  },
-  {
-    "title": "Paper Tiger",
-    "start": "2026-12-01T14:20:00-08:00",
-    "theater": "Living Room Theaters",
-    "url": "https://pdx.livingroomtheaters.com/movie/paper-tiger",
-    "poster": "https://indy-systems.imgix.net/p10al13vei9xgnoyedyfbmkan5ha?fit=crop&w=400&h=600&fm=jpeg&auto=format,compress",
-    "imdb": "https://www.imdb.com/title/tt34385689/",
-    "rating": 7.0
-  },
-  {
-    "title": "Wild Horse Nine",
-    "start": "2026-12-01T14:30:00-08:00",
-    "theater": "Living Room Theaters",
-    "url": "https://pdx.livingroomtheaters.com/movie/wild-horse-nine",
-    "poster": "https://indy-systems.imgix.net/wsf7pzfjcfanco8l29kc2olpv2i5?fit=crop&w=400&h=600&fm=jpeg&auto=format,compress",
-    "imdb": "https://www.imdb.com/title/tt15799564/",
-    "rating": 8.1
-  },
-  {
-    "title": "Fatherland",
-    "start": "2026-12-01T14:45:00-08:00",
-    "theater": "Living Room Theaters",
-    "url": "https://pdx.livingroomtheaters.com/movie/fatherland",
-    "poster": "https://indy-systems.imgix.net/09qqqo7tdvlvl714roka7svahrkm?fit=crop&w=400&h=600&fm=jpeg&auto=format,compress",
-    "imdb": "https://www.imdb.com/title/tt37304295/",
-    "rating": 7.4
-  },
-  {
-    "title": "YOU CAN SEE EVERYTHING",
-    "start": "2026-12-01T15:00:00-08:00",
-    "theater": "Laurelhurst Theater",
-    "url": "https://app.formovietickets.com/?id=laurelhurst&rtn=3677",
-    "poster": "https://app.formovietickets.com/schedules/graphics/7A97023B70B861C598949CD85CAA7D8C550B66215206E416B8428912FB1664CA_200_300_85.jpg",
-    "imdb": "https://www.imdb.com/title/tt45368240/",
-    "rating": 8.8
-  },
-  {
-    "title": "FOCKER IN LAW",
-    "start": "2026-12-01T15:05:00-08:00",
-    "theater": "Studio One",
-    "url": "https://app.formovietickets.com/?id=studioone&rtn=895645",
-    "poster": "https://app.formovietickets.com/schedules/graphics/4270FC5FA9B10F13DA539A295567A5B5D1B913E032CC89CDA062EAA575680D97_200_300_85.jpg",
-    "imdb": "https://www.imdb.com/title/tt34966140/",
-    "rating": 6.3
-  },
-  {
-    "title": "You Can See Everything",
-    "start": "2026-12-01T15:15:00-08:00",
-    "theater": "Cinema 21",
-    "url": "https://www.cinema21.com/movie/you-can-see-everything",
-    "poster": "https://img.vwassets.com/cinema21.com/vertical_b62bcfb1-5412-4894-a52b-5d9c1edcbe8a.jpg",
-    "imdb": "https://www.imdb.com/title/tt45368240/",
-    "rating": 8.8
-  },
-  {
-    "title": "ELSINORE",
-    "start": "2026-12-01T15:15:00-08:00",
-    "theater": "Laurelhurst Theater",
-    "url": "https://app.formovietickets.com/?id=laurelhurst&rtn=3677",
-    "poster": "https://app.formovietickets.com/schedules/graphics/6406B3034CD3C81A6264DB530D24507F28A7392F94138D94E24C4B55F696D283_200_300_85.jpg",
-    "imdb": "https://www.imdb.com/title/tt37363222/",
-    "rating": 7.8
-  },
-  {
-    "title": "I PLAY ROCKY",
-    "start": "2026-12-01T15:15:00-08:00",
-    "theater": "Studio One",
-    "url": "https://app.formovietickets.com/?id=studioone&rtn=895645",
-    "poster": "https://app.formovietickets.com/schedules/graphics/4425AE8612FD021BF68F6E354B78669ED18BB3EB8050F468490F8489BABC0CC0_200_300_85.jpg",
-    "imdb": "https://www.imdb.com/title/tt11995650/",
-    "rating": 8.2
-  },
-  {
-    "title": "Wildwood",
-    "start": "2026-12-01T15:20:00-08:00",
-    "theater": "Living Room Theaters",
-    "url": "https://pdx.livingroomtheaters.com/movie/wildwood",
-    "poster": "https://indy-systems.imgix.net/nn9pf8dq1oivvs27l4mwcf21ei9a?fit=crop&w=400&h=600&fm=jpeg&auto=format,compress",
-    "imdb": "https://www.imdb.com/title/tt2056785/",
-    "rating": 8.6
-  },
-  {
-    "title": "WILDWOOD",
-    "start": "2026-12-01T15:30:00-08:00",
-    "theater": "Laurelhurst Theater",
-    "url": "https://app.formovietickets.com/?id=laurelhurst&rtn=3677",
-    "poster": "https://app.formovietickets.com/schedules/graphics/973EFC45DFE2F07EB4E70D4C835010018611C4E6A3200087D820FEC10C3FBEC4_200_300_85.jpg",
-    "imdb": "https://www.imdb.com/title/tt2056785/",
-    "rating": 8.6
-  },
-  {
-    "title": "HEXED",
-    "start": "2026-12-01T15:30:00-08:00",
-    "theater": "Studio One",
-    "url": "https://app.formovietickets.com/?id=studioone&rtn=895645",
-    "poster": "https://app.formovietickets.com/schedules/graphics/F26F82AD52BE533770B6ADF4572B8AF991CA2420995DB39D0A723AC489574ED0_200_300_85.jpg",
-    "imdb": "https://www.imdb.com/title/tt38077943/",
-    "rating": 6.7
-  },
-  {
-    "title": "WILDWOOD",
-    "start": "2026-12-01T15:35:00-08:00",
-    "theater": "Studio One",
-    "url": "https://app.formovietickets.com/?id=studioone&rtn=895645",
-    "poster": "https://app.formovietickets.com/schedules/graphics/22AEC3EF7F4480876CEA647FCCF6093E57D2133173DA6BCE3A1DF67574079DDB_200_300_85.jpg",
-    "imdb": "https://www.imdb.com/title/tt2056785/",
-    "rating": 8.6
-  },
-  {
-    "title": "WILDWOOD",
-    "start": "2026-12-01T15:45:00-08:00",
-    "theater": "Academy Theater",
-    "url": "https://app.formovietickets.com/?id=academytheater&rtn=862660",
-    "poster": "https://app.formovietickets.com/schedules/graphics/973EFC45DFE2F07EB4E70D4C835010018611C4E6A3200087D820FEC10C3FBEC4_200_300_85.jpg",
-    "imdb": "https://www.imdb.com/title/tt2056785/",
-    "rating": 8.6
-  },
-  {
-    "title": "WILD HORSE NINE",
-    "start": "2026-12-01T15:45:00-08:00",
-    "theater": "Laurelhurst Theater",
-    "url": "https://app.formovietickets.com/?id=laurelhurst&rtn=3677",
-    "poster": "https://app.formovietickets.com/schedules/graphics/6B2A0BB2F03E65B14708AF11CBE2C44F65A8C864DB2A708A645C26DAE012A838_200_300_85.jpg",
-    "imdb": "https://www.imdb.com/title/tt15799564/",
-    "rating": 8.1
-  },
-  {
-    "title": "I Play Rocky",
-    "start": "2026-12-01T15:45:00-08:00",
-    "theater": "Living Room Theaters",
-    "url": "https://pdx.livingroomtheaters.com/movie/i-play-rocky",
-    "poster": "https://indy-systems.imgix.net/9n9fh0f75tr3nwto93rekucmohwm?fit=crop&w=400&h=600&fm=jpeg&auto=format,compress",
-    "imdb": "https://www.imdb.com/title/tt11995650/",
-    "rating": 8.2
-  },
-  {
-    "title": "Wildwood",
-    "start": "2026-12-01T15:45:00-08:00",
-    "theater": "St. Johns Cinema",
-    "url": "https://ticketing.useast.veezi.com/purchase/19828?siteToken=wa27tvhkay8eqf8wswr30vk6xg",
-    "poster": "https://ticketing.useast.veezi.com/Media/Poster?siteToken=wa27tvhkay8eqf8wswr30vk6xg&code=0000001637&isHighRes=true",
-    "imdb": "https://www.imdb.com/title/tt2056785/",
-    "rating": 8.6
-  },
-  {
-    "title": "WICKER",
-    "start": "2026-12-01T16:00:00-08:00",
-    "theater": "Academy Theater",
-    "url": "https://app.formovietickets.com/?id=academytheater&rtn=862660",
-    "poster": "https://app.formovietickets.com/schedules/graphics/E7AA66C64287C42309373E8C9EBC89E914B97809F55337520BD808972C646043_200_300_85.jpg",
-    "imdb": "https://www.imdb.com/title/tt29611136/",
-    "rating": 7.3
-  },
-  {
-    "title": "Club Kid",
-    "start": "2026-12-01T16:00:00-08:00",
-    "theater": "Cinema 21",
-    "url": "https://www.cinema21.com/movie/club-kid",
-    "poster": "https://img.vwassets.com/cinema21.com/vertical_52e28a3e-9d09-42a2-91cd-44c780187823.jpg",
-    "imdb": "https://www.imdb.com/title/tt38058097/",
-    "rating": 8.1
-  },
-  {
-    "title": "The Hunger Games: Sunrise on the Reaping",
-    "start": "2026-12-01T16:05:00-08:00",
-    "theater": "St. Johns Cinema",
-    "url": "https://ticketing.useast.veezi.com/purchase/19829?siteToken=wa27tvhkay8eqf8wswr30vk6xg",
-    "poster": "https://ticketing.useast.veezi.com/Media/Poster?siteToken=wa27tvhkay8eqf8wswr30vk6xg&code=0000001650&isHighRes=true",
-    "imdb": "https://www.imdb.com/title/tt32558705/",
-    "rating": 7.5
-  },
-  {
-    "title": "Elsinore",
-    "start": "2026-12-01T16:15:00-08:00",
-    "theater": "Cinema 21",
-    "url": "https://www.cinema21.com/movie/elsinore",
-    "poster": "https://img.vwassets.com/cinema21.com/vertical_38b01bfa-d26b-4f67-9698-ce9a98dc9082.jpg",
-    "imdb": "https://www.imdb.com/title/tt37363222/",
-    "rating": 7.8
-  },
-  {
-    "title": "HUNGER GAMES SUNRISE  ON THE REAPING",
-    "start": "2026-12-01T16:15:00-08:00",
-    "theater": "Studio One",
-    "url": "https://app.formovietickets.com/?id=studioone&rtn=895645",
-    "poster": "https://app.formovietickets.com/schedules/graphics/C0E48E66DFBA42C29E8F690F32B98D780C21D24E2BA4F1D5CB5D41E26F341949_200_300_85.jpg",
-    "imdb": "https://www.imdb.com/title/tt32558705/",
-    "rating": 7.5
-  },
-  {
-    "title": "Pom Poko",
-    "start": "2026-12-01T16:20:00-08:00",
-    "theater": "Cinemagic",
-    "url": "https://tickets.thecinemagictheater.com/movie/pom-poko-sub",
-    "poster": "https://indy-systems.imgix.net/d2j88olqocn8e82hlrqkmaw3xvzd?fit=crop&w=400&h=600&fm=jpeg&auto=format,compress",
-    "imdb": null,
-    "rating": null
-  },
-  {
-    "title": "STRANGERS ON A TRAIN (1951)",
-    "start": "2026-12-01T16:30:00-08:00",
-    "theater": "Academy Theater",
-    "url": "https://app.formovietickets.com/?id=academytheater&rtn=862660",
-    "poster": "https://app.formovietickets.com/schedules/graphics/107B675A49151A7702EE08D41CAAE4706AD914CD995561E87A17D68602ADBF7B_200_300_85.jpg",
-    "imdb": "https://www.imdb.com/title/tt0044079/",
-    "rating": 7.9
-  },
-  {
-    "title": "YOU CAN SEE EVERYTHING",
-    "start": "2026-12-01T16:30:00-08:00",
-    "theater": "Studio One",
-    "url": "https://app.formovietickets.com/?id=studioone&rtn=895645",
-    "poster": "https://app.formovietickets.com/schedules/graphics/D87D5BD97EB323BA120E987D7C6841B2988C75CDFED7727146F5A5284B5B5792_200_300_85.jpg",
-    "imdb": "https://www.imdb.com/title/tt45368240/",
-    "rating": 8.8
-  },
-  {
-    "title": "Elsinore",
-    "start": "2026-12-01T16:35:00-08:00",
-    "theater": "Living Room Theaters",
-    "url": "https://pdx.livingroomtheaters.com/movie/elsinore",
-    "poster": "https://indy-systems.imgix.net/ua58lul68xcjf72eh0mxoipuhnav?fit=crop&w=400&h=600&fm=jpeg&auto=format,compress",
-    "imdb": "https://www.imdb.com/title/tt37363222/",
-    "rating": 7.8
-  },
-  {
-    "title": "The Only Living Pickpocket In New York",
-    "start": "2026-12-01T16:40:00-08:00",
-    "theater": "Living Room Theaters",
-    "url": "https://pdx.livingroomtheaters.com/movie/the-only-living-pickpocket-in-new-york",
-    "poster": "https://indy-systems.imgix.net/cc68fqmdn3ao8pqh94wr0zxinbg1?fit=crop&w=400&h=600&fm=jpeg&auto=format,compress",
-    "imdb": "https://www.imdb.com/title/tt36482679/",
-    "rating": 7.3
-  },
-  {
-    "title": "ELSINORE",
-    "start": "2026-12-01T16:40:00-08:00",
-    "theater": "Moreland Theater",
-    "url": "https://app.formovietickets.com/?id=moreland&rtn=697452",
-    "poster": "https://app.formovietickets.com/schedules/graphics/BC1E509B7E46411E7788E68F981BEDBB19243BFA5407B52D3EE0787E75E58882_200_300_85.jpg",
-    "imdb": "https://www.imdb.com/title/tt37363222/",
-    "rating": 7.8
-  },
-  {
-    "title": "Paper Tiger",
-    "start": "2026-12-01T16:45:00-08:00",
-    "theater": "Living Room Theaters",
-    "url": "https://pdx.livingroomtheaters.com/movie/paper-tiger",
-    "poster": "https://indy-systems.imgix.net/p10al13vei9xgnoyedyfbmkan5ha?fit=crop&w=400&h=600&fm=jpeg&auto=format,compress",
-    "imdb": "https://www.imdb.com/title/tt34385689/",
-    "rating": 7.0
-  },
-  {
-    "title": "Wild Horse Nine",
-    "start": "2026-12-01T17:00:00-08:00",
-    "theater": "Living Room Theaters",
-    "url": "https://pdx.livingroomtheaters.com/movie/wild-horse-nine",
-    "poster": "https://indy-systems.imgix.net/wsf7pzfjcfanco8l29kc2olpv2i5?fit=crop&w=400&h=600&fm=jpeg&auto=format,compress",
-    "imdb": "https://www.imdb.com/title/tt15799564/",
-    "rating": 8.1
-  },
-  {
-    "title": "HEXED",
-    "start": "2026-12-01T17:00:00-08:00",
-    "theater": "Studio One",
-    "url": "https://app.formovietickets.com/?id=studioone&rtn=895645",
-    "poster": "https://app.formovietickets.com/schedules/graphics/F26F82AD52BE533770B6ADF4572B8AF991CA2420995DB39D0A723AC489574ED0_200_300_85.jpg",
-    "imdb": "https://www.imdb.com/title/tt38077943/",
-    "rating": 6.7
-  },
-  {
-    "title": "THE PRINCESS BRIDE",
-    "start": "2026-12-01T17:10:00-08:00",
-    "theater": "Kiggins Theatre",
-    "url": "https://www.kigginstheatre.com/movie/the-princess-bride-2",
-    "poster": "https://indy-systems.imgix.net/ho8zgcsa191rc23lg5jbf0q5n45e?fit=crop&w=400&h=600&fm=jpeg&auto=format,compress",
-    "imdb": "https://www.imdb.com/title/tt0093779/",
-    "rating": 8.0
-  },
-  {
-    "title": "YOU CAN SEE EVERYTHING",
-    "start": "2026-12-01T18:00:00-08:00",
-    "theater": "Laurelhurst Theater",
-    "url": "https://app.formovietickets.com/?id=laurelhurst&rtn=3677",
-    "poster": "https://app.formovietickets.com/schedules/graphics/7A97023B70B861C598949CD85CAA7D8C550B66215206E416B8428912FB1664CA_200_300_85.jpg",
-    "imdb": "https://www.imdb.com/title/tt45368240/",
-    "rating": 8.8
-  },
-  {
-    "title": "FOCKER IN LAW",
-    "start": "2026-12-01T18:00:00-08:00",
-    "theater": "Studio One",
-    "url": "https://app.formovietickets.com/?id=studioone&rtn=895645",
-    "poster": "https://app.formovietickets.com/schedules/graphics/4270FC5FA9B10F13DA539A295567A5B5D1B913E032CC89CDA062EAA575680D97_200_300_85.jpg",
-    "imdb": "https://www.imdb.com/title/tt34966140/",
-    "rating": 6.3
-  },
-  {
-    "title": "Wildwood",
-    "start": "2026-12-01T18:15:00-08:00",
-    "theater": "Living Room Theaters",
-    "url": "https://pdx.livingroomtheaters.com/movie/wildwood",
-    "poster": "https://indy-systems.imgix.net/nn9pf8dq1oivvs27l4mwcf21ei9a?fit=crop&w=400&h=600&fm=jpeg&auto=format,compress",
-    "imdb": "https://www.imdb.com/title/tt2056785/",
-    "rating": 8.6
-  },
-  {
-    "title": "HUNGER GAMES SUNRISE  ON THE REAPING",
-    "start": "2026-12-01T18:15:00-08:00",
-    "theater": "Studio One",
-    "url": "https://app.formovietickets.com/?id=studioone&rtn=895645",
-    "poster": "https://app.formovietickets.com/schedules/graphics/C0E48E66DFBA42C29E8F690F32B98D780C21D24E2BA4F1D5CB5D41E26F341949_200_300_85.jpg",
-    "imdb": "https://www.imdb.com/title/tt32558705/",
-    "rating": 7.5
-  },
-  {
-    "title": "WILD HORSE NINE",
-    "start": "2026-12-01T18:30:00-08:00",
-    "theater": "Hollywood Theatre",
-    "url": "https://hollywoodtheatre.org/show/wild-horse-nine/",
-    "poster": "https://i0.wp.com/hollywoodtheatre.org/wp-content/uploads/2026/10/wild-horse-nine1.jpg?fit=1280%2C683&ssl=1",
-    "imdb": "https://www.imdb.com/title/tt15799564/",
-    "rating": 8.1
-  },
-  {
-    "title": "In the Cut",
-    "start": "2026-12-01T18:30:00-08:00",
-    "theater": "Hollywood Theatre",
-    "url": "https://hollywoodtheatre.org/show/in-the-cut/",
-    "poster": "https://hollywoodtheatre.org/wp-content/uploads/2024/04/inthecut-1.jpg",
-    "imdb": "https://www.imdb.com/title/tt0199626/",
-    "rating": 5.4
-  },
-  {
-    "title": "ELSINORE",
-    "start": "2026-12-01T18:30:00-08:00",
-    "theater": "Laurelhurst Theater",
-    "url": "https://app.formovietickets.com/?id=laurelhurst&rtn=3677",
-    "poster": "https://app.formovietickets.com/schedules/graphics/6406B3034CD3C81A6264DB530D24507F28A7392F94138D94E24C4B55F696D283_200_300_85.jpg",
-    "imdb": "https://www.imdb.com/title/tt37363222/",
-    "rating": 7.8
-  },
-  {
-    "title": "I Play Rocky",
-    "start": "2026-12-01T18:30:00-08:00",
-    "theater": "Living Room Theaters",
-    "url": "https://pdx.livingroomtheaters.com/movie/i-play-rocky",
-    "poster": "https://indy-systems.imgix.net/9n9fh0f75tr3nwto93rekucmohwm?fit=crop&w=400&h=600&fm=jpeg&auto=format,compress",
-    "imdb": "https://www.imdb.com/title/tt11995650/",
-    "rating": 8.2
-  },
-  {
-    "title": "I PLAY ROCKY",
-    "start": "2026-12-01T18:30:00-08:00",
-    "theater": "Studio One",
-    "url": "https://app.formovietickets.com/?id=studioone&rtn=895645",
-    "poster": "https://app.formovietickets.com/schedules/graphics/4425AE8612FD021BF68F6E354B78669ED18BB3EB8050F468490F8489BABC0CC0_200_300_85.jpg",
-    "imdb": "https://www.imdb.com/title/tt11995650/",
-    "rating": 8.2
-  },
-  {
-    "title": "Wild Horse Nine",
-    "start": "2026-12-01T18:45:00-08:00",
-    "theater": "Cinema 21",
-    "url": "https://www.cinema21.com/movie/wild-horse-nine",
-    "poster": "https://img.vwassets.com/cinema21.com/vertical_9a340709-b541-49cf-a928-2f09553a1449.jpg",
-    "imdb": "https://www.imdb.com/title/tt15799564/",
-    "rating": 8.1
-  },
-  {
-    "title": "WILD HORSE NINE",
-    "start": "2026-12-01T18:45:00-08:00",
-    "theater": "Laurelhurst Theater",
-    "url": "https://app.formovietickets.com/?id=laurelhurst&rtn=3677",
-    "poster": "https://app.formovietickets.com/schedules/graphics/6B2A0BB2F03E65B14708AF11CBE2C44F65A8C864DB2A708A645C26DAE012A838_200_300_85.jpg",
-    "imdb": "https://www.imdb.com/title/tt15799564/",
-    "rating": 8.1
-  },
-  {
-    "title": "Fatherland",
-    "start": "2026-12-01T18:45:00-08:00",
-    "theater": "Living Room Theaters",
-    "url": "https://pdx.livingroomtheaters.com/movie/fatherland",
-    "poster": "https://indy-systems.imgix.net/09qqqo7tdvlvl714roka7svahrkm?fit=crop&w=400&h=600&fm=jpeg&auto=format,compress",
-    "imdb": "https://www.imdb.com/title/tt37304295/",
-    "rating": 7.4
-  },
-  {
-    "title": "WILDWOOD",
-    "start": "2026-12-01T18:50:00-08:00",
-    "theater": "Studio One",
-    "url": "https://app.formovietickets.com/?id=studioone&rtn=895645",
-    "poster": "https://app.formovietickets.com/schedules/graphics/22AEC3EF7F4480876CEA647FCCF6093E57D2133173DA6BCE3A1DF67574079DDB_200_300_85.jpg",
-    "imdb": "https://www.imdb.com/title/tt2056785/",
-    "rating": 8.6
-  },
-  {
-    "title": "WILDWOOD",
-    "start": "2026-12-01T19:00:00-08:00",
-    "theater": "Academy Theater",
-    "url": "https://app.formovietickets.com/?id=academytheater&rtn=862660",
-    "poster": "https://app.formovietickets.com/schedules/graphics/973EFC45DFE2F07EB4E70D4C835010018611C4E6A3200087D820FEC10C3FBEC4_200_300_85.jpg",
-    "imdb": "https://www.imdb.com/title/tt2056785/",
-    "rating": 8.6
-  },
-  {
-    "title": "Club Kid",
-    "start": "2026-12-01T19:00:00-08:00",
-    "theater": "Cinema 21",
-    "url": "https://www.cinema21.com/movie/club-kid",
-    "poster": "https://img.vwassets.com/cinema21.com/vertical_52e28a3e-9d09-42a2-91cd-44c780187823.jpg",
-    "imdb": "https://www.imdb.com/title/tt38058097/",
-    "rating": 8.1
-  },
-  {
-    "title": "Whisper of the Heart (Subtitled)",
-    "start": "2026-12-01T19:00:00-08:00",
-    "theater": "Cinemagic",
-    "url": "https://tickets.thecinemagictheater.com/movie/whisper-of-the-heart-subbed",
-    "poster": "https://indy-systems.imgix.net/sqi2ir3onx37yn33l8hkn7upvf9m?fit=crop&w=400&h=600&fm=jpeg&auto=format,compress",
-    "imdb": "https://www.imdb.com/title/tt0113824/",
-    "rating": 7.8
-  },
-  {
-    "title": "Sometimes a Great Notion",
-    "start": "2026-12-01T19:00:00-08:00",
-    "theater": "Clinton Street Theater",
-    "url": "https://cstpdx.com/event/sometimes-a-great-notion/",
-    "poster": "https://cstpdx.com/wp-content/uploads/2026/10/sometimesagreatnotionbr.jpg",
-    "imdb": "https://www.imdb.com/title/tt0067774/",
-    "rating": 6.9
-  },
-  {
-    "title": "PAPER TIGER",
-    "start": "2026-12-01T19:00:00-08:00",
-    "theater": "Hollywood Theatre",
-    "url": "https://hollywoodtheatre.org/show/paper-tiger/",
-    "poster": "https://i0.wp.com/hollywoodtheatre.org/wp-content/uploads/2026/10/paper-tiger1.jpg?fit=1000%2C667&ssl=1",
-    "imdb": "https://www.imdb.com/title/tt34385689/",
-    "rating": 7.0
-  },
-  {
-    "title": "WILDWOOD",
-    "start": "2026-12-01T19:00:00-08:00",
-    "theater": "Laurelhurst Theater",
-    "url": "https://app.formovietickets.com/?id=laurelhurst&rtn=3677",
-    "poster": "https://app.formovietickets.com/schedules/graphics/973EFC45DFE2F07EB4E70D4C835010018611C4E6A3200087D820FEC10C3FBEC4_200_300_85.jpg",
-    "imdb": "https://www.imdb.com/title/tt2056785/",
-    "rating": 8.6
-  },
-  {
-    "title": "Elsinore",
-    "start": "2026-12-01T19:00:00-08:00",
-    "theater": "Living Room Theaters",
-    "url": "https://pdx.livingroomtheaters.com/movie/elsinore",
-    "poster": "https://indy-systems.imgix.net/ua58lul68xcjf72eh0mxoipuhnav?fit=crop&w=400&h=600&fm=jpeg&auto=format,compress",
-    "imdb": "https://www.imdb.com/title/tt37363222/",
-    "rating": 7.8
-  },
-  {
-    "title": "ELSINORE",
-    "start": "2026-12-01T19:00:00-08:00",
-    "theater": "Moreland Theater",
-    "url": "https://app.formovietickets.com/?id=moreland&rtn=697452",
-    "poster": "https://app.formovietickets.com/schedules/graphics/BC1E509B7E46411E7788E68F981BEDBB19243BFA5407B52D3EE0787E75E58882_200_300_85.jpg",
-    "imdb": "https://www.imdb.com/title/tt37363222/",
-    "rating": 7.8
-  },
-  {
-    "title": "WICKER",
-    "start": "2026-12-01T19:15:00-08:00",
-    "theater": "Academy Theater",
-    "url": "https://app.formovietickets.com/?id=academytheater&rtn=862660",
-    "poster": "https://app.formovietickets.com/schedules/graphics/E7AA66C64287C42309373E8C9EBC89E914B97809F55337520BD808972C646043_200_300_85.jpg",
-    "imdb": "https://www.imdb.com/title/tt29611136/",
-    "rating": 7.3
-  },
-  {
-    "title": "Elsinore",
-    "start": "2026-12-01T19:15:00-08:00",
-    "theater": "Cinema 21",
-    "url": "https://www.cinema21.com/movie/elsinore",
-    "poster": "https://img.vwassets.com/cinema21.com/vertical_38b01bfa-d26b-4f67-9698-ce9a98dc9082.jpg",
-    "imdb": "https://www.imdb.com/title/tt37363222/",
-    "rating": 7.8
-  },
-  {
-    "title": "Paper Tiger",
-    "start": "2026-12-01T19:15:00-08:00",
-    "theater": "Living Room Theaters",
-    "url": "https://pdx.livingroomtheaters.com/movie/paper-tiger",
-    "poster": "https://indy-systems.imgix.net/p10al13vei9xgnoyedyfbmkan5ha?fit=crop&w=400&h=600&fm=jpeg&auto=format,compress",
-    "imdb": "https://www.imdb.com/title/tt34385689/",
-    "rating": 7.0
-  },
-  {
-    "title": "The Hunger Games: Sunrise on the Reaping",
-    "start": "2026-12-01T19:15:00-08:00",
-    "theater": "St. Johns Cinema",
-    "url": "https://ticketing.useast.veezi.com/purchase/19830?siteToken=wa27tvhkay8eqf8wswr30vk6xg",
-    "poster": "https://ticketing.useast.veezi.com/Media/Poster?siteToken=wa27tvhkay8eqf8wswr30vk6xg&code=0000001650&isHighRes=true",
-    "imdb": "https://www.imdb.com/title/tt32558705/",
-    "rating": 7.5
-  },
-  {
-    "title": "PLANES, TRAINS AND AUTOMOBILES (1987)",
-    "start": "2026-12-01T19:30:00-08:00",
-    "theater": "Academy Theater",
-    "url": "https://app.formovietickets.com/?id=academytheater&rtn=862660",
-    "poster": null,
-    "imdb": "https://www.imdb.com/title/tt0093748/",
-    "rating": 7.6
-  },
-  {
-    "title": "LADY DRAGON",
-    "start": "2026-12-01T19:30:00-08:00",
-    "theater": "Hollywood Theatre",
-    "url": "https://hollywoodtheatre.org/show/lady-dragon/",
-    "poster": "https://i0.wp.com/hollywoodtheatre.org/wp-content/uploads/2026/11/ladydragon_16x9.jpg?fit=540%2C303&ssl=1",
-    "imdb": "https://www.imdb.com/title/tt0104667/",
-    "rating": 5.0
-  },
-  {
-    "title": "THE ONLY LIVING PICKPOCKET IN NEW YORK",
-    "start": "2026-12-01T19:30:00-08:00",
-    "theater": "Kiggins Theatre",
-    "url": "https://www.kigginstheatre.com/movie/the-only-living-pickpocket-in-new-york",
-    "poster": "https://indy-systems.imgix.net/ju0y1rkxih20ztxualhug2bgnlvo?fit=crop&w=400&h=600&fm=jpeg&auto=format,compress",
-    "imdb": "https://www.imdb.com/title/tt36482679/",
-    "rating": 7.3
-  },
-  {
-    "title": "Wild Horse Nine",
-    "start": "2026-12-01T19:30:00-08:00",
-    "theater": "Living Room Theaters",
-    "url": "https://pdx.livingroomtheaters.com/movie/wild-horse-nine",
-    "poster": "https://indy-systems.imgix.net/wsf7pzfjcfanco8l29kc2olpv2i5?fit=crop&w=400&h=600&fm=jpeg&auto=format,compress",
-    "imdb": "https://www.imdb.com/title/tt15799564/",
-    "rating": 8.1
-  },
-  {
-    "title": "HEXED",
-    "start": "2026-12-01T19:40:00-08:00",
-    "theater": "Studio One",
-    "url": "https://app.formovietickets.com/?id=studioone&rtn=895645",
-    "poster": "https://app.formovietickets.com/schedules/graphics/F26F82AD52BE533770B6ADF4572B8AF991CA2420995DB39D0A723AC489574ED0_200_300_85.jpg",
-    "imdb": "https://www.imdb.com/title/tt38077943/",
-    "rating": 6.7
-  },
-  {
-    "title": "Wildwood",
-    "start": "2026-12-01T19:45:00-08:00",
-    "theater": "St. Johns Cinema",
-    "url": "https://ticketing.useast.veezi.com/purchase/19831?siteToken=wa27tvhkay8eqf8wswr30vk6xg",
-    "poster": "https://ticketing.useast.veezi.com/Media/Poster?siteToken=wa27tvhkay8eqf8wswr30vk6xg&code=0000001637&isHighRes=true",
-    "imdb": "https://www.imdb.com/title/tt2056785/",
-    "rating": 8.6
-  },
-  {
-    "title": "HUNGER GAMES SUNRISE  ON THE REAPING",
-    "start": "2026-12-01T20:00:00-08:00",
-    "theater": "Studio One",
-    "url": "https://app.formovietickets.com/?id=studioone&rtn=895645",
-    "poster": "https://app.formovietickets.com/schedules/graphics/C0E48E66DFBA42C29E8F690F32B98D780C21D24E2BA4F1D5CB5D41E26F341949_200_300_85.jpg",
-    "imdb": "https://www.imdb.com/title/tt32558705/",
-    "rating": 7.5
-  },
-  {
-    "title": "YOU CAN SEE EVERYTHING",
-    "start": "2026-12-01T20:30:00-08:00",
-    "theater": "Studio One",
-    "url": "https://app.formovietickets.com/?id=studioone&rtn=895645",
-    "poster": "https://app.formovietickets.com/schedules/graphics/D87D5BD97EB323BA120E987D7C6841B2988C75CDFED7727146F5A5284B5B5792_200_300_85.jpg",
-    "imdb": "https://www.imdb.com/title/tt45368240/",
-    "rating": 8.8
-  },
-  {
-    "title": "FOCKER IN LAW",
-    "start": "2026-12-01T20:50:00-08:00",
-    "theater": "Studio One",
-    "url": "https://app.formovietickets.com/?id=studioone&rtn=895645",
-    "poster": "https://app.formovietickets.com/schedules/graphics/4270FC5FA9B10F13DA539A295567A5B5D1B913E032CC89CDA062EAA575680D97_200_300_85.jpg",
-    "imdb": "https://www.imdb.com/title/tt34966140/",
-    "rating": 6.3
-  },
-  {
-    "title": "WILD HORSE NINE",
-    "start": "2026-12-01T21:15:00-08:00",
-    "theater": "Hollywood Theatre",
-    "url": "https://hollywoodtheatre.org/show/wild-horse-nine/",
-    "poster": "https://i0.wp.com/hollywoodtheatre.org/wp-content/uploads/2026/10/wild-horse-nine1.jpg?fit=1280%2C683&ssl=1",
-    "imdb": "https://www.imdb.com/title/tt15799564/",
-    "rating": 8.1
-  },
-  {
-    "title": "PAPER TIGER",
-    "start": "2026-12-01T21:35:00-08:00",
-    "theater": "Hollywood Theatre",
-    "url": "https://hollywoodtheatre.org/show/paper-tiger/",
-    "poster": "https://i0.wp.com/hollywoodtheatre.org/wp-content/uploads/2026/10/paper-tiger1.jpg?fit=1000%2C667&ssl=1",
-    "imdb": "https://www.imdb.com/title/tt34385689/",
-    "rating": 7.0
-  },
-  {
-    "title": "I PLAY ROCKY",
-    "start": "2026-12-01T21:45:00-08:00",
-    "theater": "Studio One",
-    "url": "https://app.formovietickets.com/?id=studioone&rtn=895645",
-    "poster": "https://app.formovietickets.com/schedules/graphics/4425AE8612FD021BF68F6E354B78669ED18BB3EB8050F468490F8489BABC0CC0_200_300_85.jpg",
-    "imdb": "https://www.imdb.com/title/tt11995650/",
-    "rating": 8.2
-  },
-  {
-    "title": "HUNGER GAMES SUNRISE  ON THE REAPING",
-    "start": "2026-12-01T21:55:00-08:00",
-    "theater": "Studio One",
-    "url": "https://app.formovietickets.com/?id=studioone&rtn=895645",
-    "poster": "https://app.formovietickets.com/schedules/graphics/C0E48E66DFBA42C29E8F690F32B98D780C21D24E2BA4F1D5CB5D41E26F341949_200_300_85.jpg",
-    "imdb": "https://www.imdb.com/title/tt32558705/",
-    "rating": 7.5
-  },
-  {
-    "title": "WILDWOOD",
-    "start": "2026-12-01T22:05:00-08:00",
-    "theater": "Studio One",
-    "url": "https://app.formovietickets.com/?id=studioone&rtn=895645",
-    "poster": "https://app.formovietickets.com/schedules/graphics/22AEC3EF7F4480876CEA647FCCF6093E57D2133173DA6BCE3A1DF67574079DDB_200_300_85.jpg",
-    "imdb": "https://www.imdb.com/title/tt2056785/",
-    "rating": 8.6
-  },
-  {
-    "title": "HEXED",
-    "start": "2026-12-01T22:15:00-08:00",
-    "theater": "Studio One",
-    "url": "https://app.formovietickets.com/?id=studioone&rtn=895645",
-    "poster": "https://app.formovietickets.com/schedules/graphics/F26F82AD52BE533770B6ADF4572B8AF991CA2420995DB39D0A723AC489574ED0_200_300_85.jpg",
-    "imdb": "https://www.imdb.com/title/tt38077943/",
-    "rating": 6.7
-  },
-  {
-    "title": "Elsinore",
     "start": "2026-12-02T11:45:00-08:00",
     "theater": "Living Room Theaters",
     "url": "https://pdx.livingroomtheaters.com/movie/elsinore",
@@ -987,7 +258,7 @@
     "url": "https://ticketing.useast.veezi.com/purchase/19833?siteToken=wa27tvhkay8eqf8wswr30vk6xg",
     "poster": "https://ticketing.useast.veezi.com/Media/Poster?siteToken=wa27tvhkay8eqf8wswr30vk6xg&code=0000001650&isHighRes=true",
     "imdb": "https://www.imdb.com/title/tt32558705/",
-    "rating": 7.5
+    "rating": 7.4
   },
   {
     "title": "Elsinore",
@@ -1104,7 +375,7 @@
     "url": "https://app.formovietickets.com/?id=studioone&rtn=895645",
     "poster": "https://app.formovietickets.com/schedules/graphics/C0E48E66DFBA42C29E8F690F32B98D780C21D24E2BA4F1D5CB5D41E26F341949_200_300_85.jpg",
     "imdb": "https://www.imdb.com/title/tt32558705/",
-    "rating": 7.5
+    "rating": 7.4
   },
   {
     "title": "YOU CAN SEE EVERYTHING (OPEN CAPTION)",
@@ -1311,7 +582,7 @@
     "url": "https://ticketing.useast.veezi.com/purchase/19834?siteToken=wa27tvhkay8eqf8wswr30vk6xg",
     "poster": "https://ticketing.useast.veezi.com/Media/Poster?siteToken=wa27tvhkay8eqf8wswr30vk6xg&code=0000001650&isHighRes=true",
     "imdb": "https://www.imdb.com/title/tt32558705/",
-    "rating": 7.5
+    "rating": 7.4
   },
   {
     "title": "MEAN GIRLS (2004)",
@@ -1374,7 +645,7 @@
     "url": "https://app.formovietickets.com/?id=studioone&rtn=895645",
     "poster": "https://app.formovietickets.com/schedules/graphics/C0E48E66DFBA42C29E8F690F32B98D780C21D24E2BA4F1D5CB5D41E26F341949_200_300_85.jpg",
     "imdb": "https://www.imdb.com/title/tt32558705/",
-    "rating": 7.5
+    "rating": 7.4
   },
   {
     "title": "YOU CAN SEE EVERYTHING",
@@ -1410,7 +681,7 @@
     "url": "https://app.formovietickets.com/?id=studioone&rtn=895645",
     "poster": "https://app.formovietickets.com/schedules/graphics/C0E48E66DFBA42C29E8F690F32B98D780C21D24E2BA4F1D5CB5D41E26F341949_200_300_85.jpg",
     "imdb": "https://www.imdb.com/title/tt32558705/",
-    "rating": 7.5
+    "rating": 7.4
   },
   {
     "title": "PAPER TIGER",
@@ -1584,6 +855,15 @@
     "rating": 8.8
   },
   {
+    "title": "YOU CAN SEE EVERYTHING",
+    "start": "2026-12-03T15:00:00-08:00",
+    "theater": "Laurelhurst Theater",
+    "url": "https://app.formovietickets.com/?id=laurelhurst&rtn=3677",
+    "poster": "https://app.formovietickets.com/schedules/graphics/7A97023B70B861C598949CD85CAA7D8C550B66215206E416B8428912FB1664CA_200_300_85.jpg",
+    "imdb": "https://www.imdb.com/title/tt45368240/",
+    "rating": 8.8
+  },
+  {
     "title": "WILDWOOD",
     "start": "2026-12-03T15:00:00-08:00",
     "theater": "Studio One",
@@ -1600,6 +880,15 @@
     "poster": "https://app.formovietickets.com/schedules/graphics/4270FC5FA9B10F13DA539A295567A5B5D1B913E032CC89CDA062EAA575680D97_200_300_85.jpg",
     "imdb": "https://www.imdb.com/title/tt34966140/",
     "rating": 6.3
+  },
+  {
+    "title": "ELSINORE",
+    "start": "2026-12-03T15:15:00-08:00",
+    "theater": "Laurelhurst Theater",
+    "url": "https://app.formovietickets.com/?id=laurelhurst&rtn=3677",
+    "poster": "https://app.formovietickets.com/schedules/graphics/6406B3034CD3C81A6264DB530D24507F28A7392F94138D94E24C4B55F696D283_200_300_85.jpg",
+    "imdb": "https://www.imdb.com/title/tt37363222/",
+    "rating": 7.8
   },
   {
     "title": "Wildwood",
@@ -1629,6 +918,15 @@
     "rating": 8.6
   },
   {
+    "title": "WILDWOOD",
+    "start": "2026-12-03T15:30:00-08:00",
+    "theater": "Laurelhurst Theater",
+    "url": "https://app.formovietickets.com/?id=laurelhurst&rtn=3677",
+    "poster": "https://app.formovietickets.com/schedules/graphics/973EFC45DFE2F07EB4E70D4C835010018611C4E6A3200087D820FEC10C3FBEC4_200_300_85.jpg",
+    "imdb": "https://www.imdb.com/title/tt2056785/",
+    "rating": 8.6
+  },
+  {
     "title": "HEXED",
     "start": "2026-12-03T15:30:00-08:00",
     "theater": "Studio One",
@@ -1645,6 +943,15 @@
     "poster": "https://img.vwassets.com/cinema21.com/vertical_38b01bfa-d26b-4f67-9698-ce9a98dc9082.jpg",
     "imdb": "https://www.imdb.com/title/tt37363222/",
     "rating": 7.8
+  },
+  {
+    "title": "WILD HORSE NINE",
+    "start": "2026-12-03T15:45:00-08:00",
+    "theater": "Laurelhurst Theater",
+    "url": "https://app.formovietickets.com/?id=laurelhurst&rtn=3677",
+    "poster": "https://app.formovietickets.com/schedules/graphics/6B2A0BB2F03E65B14708AF11CBE2C44F65A8C864DB2A708A645C26DAE012A838_200_300_85.jpg",
+    "imdb": "https://www.imdb.com/title/tt15799564/",
+    "rating": 8.1
   },
   {
     "title": "I Play Rocky",
@@ -1671,7 +978,7 @@
     "url": "https://app.formovietickets.com/?id=studioone&rtn=895645",
     "poster": "https://app.formovietickets.com/schedules/graphics/C0E48E66DFBA42C29E8F690F32B98D780C21D24E2BA4F1D5CB5D41E26F341949_200_300_85.jpg",
     "imdb": "https://www.imdb.com/title/tt32558705/",
-    "rating": 7.5
+    "rating": 7.4
   },
   {
     "title": "MEAN GIRLS (2004)",
@@ -1707,7 +1014,7 @@
     "url": "https://ticketing.useast.veezi.com/purchase/19849?siteToken=wa27tvhkay8eqf8wswr30vk6xg",
     "poster": "https://ticketing.useast.veezi.com/Media/Poster?siteToken=wa27tvhkay8eqf8wswr30vk6xg&code=0000001650&isHighRes=true",
     "imdb": "https://www.imdb.com/title/tt32558705/",
-    "rating": 7.5
+    "rating": 7.4
   },
   {
     "title": "WICKER",
@@ -1791,6 +1098,15 @@
     "rating": 8.0
   },
   {
+    "title": "YOU CAN SEE EVERYTHING",
+    "start": "2026-12-03T18:00:00-08:00",
+    "theater": "Laurelhurst Theater",
+    "url": "https://app.formovietickets.com/?id=laurelhurst&rtn=3677",
+    "poster": "https://app.formovietickets.com/schedules/graphics/7A97023B70B861C598949CD85CAA7D8C550B66215206E416B8428912FB1664CA_200_300_85.jpg",
+    "imdb": "https://www.imdb.com/title/tt45368240/",
+    "rating": 8.8
+  },
+  {
     "title": "FOCKER IN LAW",
     "start": "2026-12-03T18:00:00-08:00",
     "theater": "Studio One",
@@ -1815,7 +1131,7 @@
     "url": "https://app.formovietickets.com/?id=studioone&rtn=895645",
     "poster": "https://app.formovietickets.com/schedules/graphics/C0E48E66DFBA42C29E8F690F32B98D780C21D24E2BA4F1D5CB5D41E26F341949_200_300_85.jpg",
     "imdb": "https://www.imdb.com/title/tt32558705/",
-    "rating": 7.5
+    "rating": 7.4
   },
   {
     "title": "WILDWOOD",
@@ -1845,6 +1161,15 @@
     "rating": null
   },
   {
+    "title": "ELSINORE",
+    "start": "2026-12-03T18:30:00-08:00",
+    "theater": "Laurelhurst Theater",
+    "url": "https://app.formovietickets.com/?id=laurelhurst&rtn=3677",
+    "poster": "https://app.formovietickets.com/schedules/graphics/6406B3034CD3C81A6264DB530D24507F28A7392F94138D94E24C4B55F696D283_200_300_85.jpg",
+    "imdb": "https://www.imdb.com/title/tt37363222/",
+    "rating": 7.8
+  },
+  {
     "title": "I Play Rocky",
     "start": "2026-12-03T18:30:00-08:00",
     "theater": "Living Room Theaters",
@@ -1861,6 +1186,15 @@
     "poster": "https://app.formovietickets.com/schedules/graphics/4425AE8612FD021BF68F6E354B78669ED18BB3EB8050F468490F8489BABC0CC0_200_300_85.jpg",
     "imdb": "https://www.imdb.com/title/tt11995650/",
     "rating": 8.2
+  },
+  {
+    "title": "WILD HORSE NINE",
+    "start": "2026-12-03T18:45:00-08:00",
+    "theater": "Laurelhurst Theater",
+    "url": "https://app.formovietickets.com/?id=laurelhurst&rtn=3677",
+    "poster": "https://app.formovietickets.com/schedules/graphics/6B2A0BB2F03E65B14708AF11CBE2C44F65A8C864DB2A708A645C26DAE012A838_200_300_85.jpg",
+    "imdb": "https://www.imdb.com/title/tt15799564/",
+    "rating": 8.1
   },
   {
     "title": "VIOLENT NIGHT 2",
@@ -1926,6 +1260,15 @@
     "rating": 7.0
   },
   {
+    "title": "WILDWOOD",
+    "start": "2026-12-03T19:00:00-08:00",
+    "theater": "Laurelhurst Theater",
+    "url": "https://app.formovietickets.com/?id=laurelhurst&rtn=3677",
+    "poster": "https://app.formovietickets.com/schedules/graphics/973EFC45DFE2F07EB4E70D4C835010018611C4E6A3200087D820FEC10C3FBEC4_200_300_85.jpg",
+    "imdb": "https://www.imdb.com/title/tt2056785/",
+    "rating": 8.6
+  },
+  {
     "title": "Minotaur",
     "start": "2026-12-03T19:00:00-08:00",
     "theater": "Living Room Theaters",
@@ -1977,7 +1320,7 @@
     "url": "https://ticketing.useast.veezi.com/purchase/19850?siteToken=wa27tvhkay8eqf8wswr30vk6xg",
     "poster": "https://ticketing.useast.veezi.com/Media/Poster?siteToken=wa27tvhkay8eqf8wswr30vk6xg&code=0000001650&isHighRes=true",
     "imdb": "https://www.imdb.com/title/tt32558705/",
-    "rating": 7.5
+    "rating": 7.4
   },
   {
     "title": "WILDWOOD",
@@ -2022,7 +1365,7 @@
     "url": "https://pdx.livingroomtheaters.com/movie/behemoth",
     "poster": "https://indy-systems.imgix.net/kul88syitbqt0zjmrf7wcxsg9d6s?fit=crop&w=400&h=600&fm=jpeg&auto=format,compress",
     "imdb": "https://www.imdb.com/title/tt36415529/",
-    "rating": 7.2
+    "rating": 7.1
   },
   {
     "title": "Wildwood",
@@ -2121,7 +1464,7 @@
     "url": "https://app.formovietickets.com/?id=studioone&rtn=895645",
     "poster": "https://app.formovietickets.com/schedules/graphics/C0E48E66DFBA42C29E8F690F32B98D780C21D24E2BA4F1D5CB5D41E26F341949_200_300_85.jpg",
     "imdb": "https://www.imdb.com/title/tt32558705/",
-    "rating": 7.5
+    "rating": 7.4
   },
   {
     "title": "WILDWOOD",
@@ -2142,11 +1485,56 @@
     "rating": 6.7
   },
   {
+    "title": "The Only Living Pickpocket In New York",
+    "start": "2026-12-04T11:45:00-08:00",
+    "theater": "Living Room Theaters",
+    "url": "https://pdx.livingroomtheaters.com/movie/the-only-living-pickpocket-in-new-york",
+    "poster": "https://indy-systems.imgix.net/cc68fqmdn3ao8pqh94wr0zxinbg1?fit=crop&w=400&h=600&fm=jpeg&auto=format,compress",
+    "imdb": "https://www.imdb.com/title/tt36482679/",
+    "rating": 7.3
+  },
+  {
+    "title": "Paper Tiger",
+    "start": "2026-12-04T11:50:00-08:00",
+    "theater": "Living Room Theaters",
+    "url": "https://pdx.livingroomtheaters.com/movie/paper-tiger",
+    "poster": "https://indy-systems.imgix.net/p10al13vei9xgnoyedyfbmkan5ha?fit=crop&w=400&h=600&fm=jpeg&auto=format,compress",
+    "imdb": "https://www.imdb.com/title/tt34385689/",
+    "rating": 7.0
+  },
+  {
+    "title": "Elsinore",
+    "start": "2026-12-04T12:00:00-08:00",
+    "theater": "Living Room Theaters",
+    "url": "https://pdx.livingroomtheaters.com/movie/elsinore",
+    "poster": "https://indy-systems.imgix.net/ua58lul68xcjf72eh0mxoipuhnav?fit=crop&w=400&h=600&fm=jpeg&auto=format,compress",
+    "imdb": "https://www.imdb.com/title/tt37363222/",
+    "rating": 7.8
+  },
+  {
+    "title": "Wild Horse Nine",
+    "start": "2026-12-04T12:00:00-08:00",
+    "theater": "Living Room Theaters",
+    "url": "https://pdx.livingroomtheaters.com/movie/wild-horse-nine",
+    "poster": "https://indy-systems.imgix.net/wsf7pzfjcfanco8l29kc2olpv2i5?fit=crop&w=400&h=600&fm=jpeg&auto=format,compress",
+    "imdb": "https://www.imdb.com/title/tt15799564/",
+    "rating": 8.1
+  },
+  {
     "title": "WILDWOOD",
     "start": "2026-12-04T12:30:00-08:00",
     "theater": "Academy Theater",
     "url": "https://app.formovietickets.com/?id=academytheater&rtn=862660",
     "poster": "https://app.formovietickets.com/schedules/graphics/973EFC45DFE2F07EB4E70D4C835010018611C4E6A3200087D820FEC10C3FBEC4_200_300_85.jpg",
+    "imdb": "https://www.imdb.com/title/tt2056785/",
+    "rating": 8.6
+  },
+  {
+    "title": "Wildwood",
+    "start": "2026-12-04T12:30:00-08:00",
+    "theater": "Living Room Theaters",
+    "url": "https://pdx.livingroomtheaters.com/movie/wildwood",
+    "poster": "https://indy-systems.imgix.net/nn9pf8dq1oivvs27l4mwcf21ei9a?fit=crop&w=400&h=600&fm=jpeg&auto=format,compress",
     "imdb": "https://www.imdb.com/title/tt2056785/",
     "rating": 8.6
   },
@@ -2169,6 +1557,60 @@
     "rating": 8.2
   },
   {
+    "title": "Behemoth!",
+    "start": "2026-12-04T13:00:00-08:00",
+    "theater": "Living Room Theaters",
+    "url": "https://pdx.livingroomtheaters.com/movie/behemoth",
+    "poster": "https://indy-systems.imgix.net/kul88syitbqt0zjmrf7wcxsg9d6s?fit=crop&w=400&h=600&fm=jpeg&auto=format,compress",
+    "imdb": "https://www.imdb.com/title/tt36415529/",
+    "rating": 7.1
+  },
+  {
+    "title": "Minotaur",
+    "start": "2026-12-04T13:35:00-08:00",
+    "theater": "Living Room Theaters",
+    "url": "https://pdx.livingroomtheaters.com/movie/minotaur",
+    "poster": "https://indy-systems.imgix.net/johkr2sx1ivmyrg5dd7f75gmm1ov?fit=crop&w=400&h=600&fm=jpeg&auto=format,compress",
+    "imdb": "https://www.imdb.com/title/tt37118301/",
+    "rating": 7.6
+  },
+  {
+    "title": "Josephine",
+    "start": "2026-12-04T14:05:00-08:00",
+    "theater": "Living Room Theaters",
+    "url": "https://pdx.livingroomtheaters.com/movie/josephine",
+    "poster": "https://indy-systems.imgix.net/84w0cai16mlxgitq4r1elh6ltqs5?fit=crop&w=400&h=600&fm=jpeg&auto=format,compress",
+    "imdb": null,
+    "rating": null
+  },
+  {
+    "title": "Elsinore",
+    "start": "2026-12-04T14:20:00-08:00",
+    "theater": "Living Room Theaters",
+    "url": "https://pdx.livingroomtheaters.com/movie/elsinore",
+    "poster": "https://indy-systems.imgix.net/ua58lul68xcjf72eh0mxoipuhnav?fit=crop&w=400&h=600&fm=jpeg&auto=format,compress",
+    "imdb": "https://www.imdb.com/title/tt37363222/",
+    "rating": 7.8
+  },
+  {
+    "title": "Wild Horse Nine",
+    "start": "2026-12-04T14:30:00-08:00",
+    "theater": "Living Room Theaters",
+    "url": "https://pdx.livingroomtheaters.com/movie/wild-horse-nine",
+    "poster": "https://indy-systems.imgix.net/wsf7pzfjcfanco8l29kc2olpv2i5?fit=crop&w=400&h=600&fm=jpeg&auto=format,compress",
+    "imdb": "https://www.imdb.com/title/tt15799564/",
+    "rating": 8.1
+  },
+  {
+    "title": "YOU CAN SEE EVERYTHING",
+    "start": "2026-12-04T15:00:00-08:00",
+    "theater": "Laurelhurst Theater",
+    "url": "https://app.formovietickets.com/?id=laurelhurst&rtn=3677",
+    "poster": "https://app.formovietickets.com/schedules/graphics/7A97023B70B861C598949CD85CAA7D8C550B66215206E416B8428912FB1664CA_200_300_85.jpg",
+    "imdb": "https://www.imdb.com/title/tt45368240/",
+    "rating": 8.8
+  },
+  {
     "title": "HEXED",
     "start": "2026-12-04T15:00:00-08:00",
     "theater": "Studio One",
@@ -2187,6 +1629,15 @@
     "rating": 6.3
   },
   {
+    "title": "ELSINORE",
+    "start": "2026-12-04T15:15:00-08:00",
+    "theater": "Laurelhurst Theater",
+    "url": "https://app.formovietickets.com/?id=laurelhurst&rtn=3677",
+    "poster": "https://app.formovietickets.com/schedules/graphics/6406B3034CD3C81A6264DB530D24507F28A7392F94138D94E24C4B55F696D283_200_300_85.jpg",
+    "imdb": "https://www.imdb.com/title/tt37363222/",
+    "rating": 7.8
+  },
+  {
     "title": "HEXED",
     "start": "2026-12-04T15:15:00-08:00",
     "theater": "Studio One",
@@ -2196,6 +1647,15 @@
     "rating": 6.7
   },
   {
+    "title": "Wildwood",
+    "start": "2026-12-04T15:20:00-08:00",
+    "theater": "Living Room Theaters",
+    "url": "https://pdx.livingroomtheaters.com/movie/wildwood",
+    "poster": "https://indy-systems.imgix.net/nn9pf8dq1oivvs27l4mwcf21ei9a?fit=crop&w=400&h=600&fm=jpeg&auto=format,compress",
+    "imdb": "https://www.imdb.com/title/tt2056785/",
+    "rating": 8.6
+  },
+  {
     "title": "WILDWOOD",
     "start": "2026-12-04T15:30:00-08:00",
     "theater": "Academy Theater",
@@ -2203,6 +1663,15 @@
     "poster": "https://app.formovietickets.com/schedules/graphics/973EFC45DFE2F07EB4E70D4C835010018611C4E6A3200087D820FEC10C3FBEC4_200_300_85.jpg",
     "imdb": "https://www.imdb.com/title/tt2056785/",
     "rating": 8.6
+  },
+  {
+    "title": "BEHEMOTH",
+    "start": "2026-12-04T15:30:00-08:00",
+    "theater": "Laurelhurst Theater",
+    "url": "https://app.formovietickets.com/?id=laurelhurst&rtn=3677",
+    "poster": "https://app.formovietickets.com/schedules/graphics/5AD5862CF33873594F9B941894A9B610A8E647750ED50A13CAF799DA80B1063E_200_300_85.jpg",
+    "imdb": "https://www.imdb.com/title/tt36415529/",
+    "rating": 7.1
   },
   {
     "title": "WILDWOOD",
@@ -2236,9 +1705,27 @@
     "start": "2026-12-04T15:45:00-08:00",
     "theater": "Cinema 21",
     "url": "https://www.cinema21.com/movie/behemoth",
-    "poster": "https://cdn.uswest.veezi.com/Media/data/v2/get/k1t9gykph5aa9ybg4pdrtkgcx8/0000009459",
+    "poster": "https://img.vwassets.com/cinema21.com/vertical_b53c1b18-b3ea-428d-a61f-5d707c1286de.jpg",
     "imdb": "https://www.imdb.com/title/tt36415529/",
-    "rating": 7.2
+    "rating": 7.1
+  },
+  {
+    "title": "RAY GUNN",
+    "start": "2026-12-04T15:45:00-08:00",
+    "theater": "Laurelhurst Theater",
+    "url": "https://app.formovietickets.com/?id=laurelhurst&rtn=3677",
+    "poster": "https://app.formovietickets.com/schedules/graphics/62A5A791572FE2219CF0A106C5CDDFE5418F048675EA597CD1BE098ECE3DBC15_200_300_85.jpg",
+    "imdb": "https://www.imdb.com/title/tt18270542/",
+    "rating": 7.5
+  },
+  {
+    "title": "Behemoth!",
+    "start": "2026-12-04T15:50:00-08:00",
+    "theater": "Living Room Theaters",
+    "url": "https://pdx.livingroomtheaters.com/movie/behemoth",
+    "poster": "https://indy-systems.imgix.net/kul88syitbqt0zjmrf7wcxsg9d6s?fit=crop&w=400&h=600&fm=jpeg&auto=format,compress",
+    "imdb": "https://www.imdb.com/title/tt36415529/",
+    "rating": 7.1
   },
   {
     "title": "HUNGER GAMES SUNRISE  ON THE REAPING",
@@ -2247,7 +1734,7 @@
     "url": "https://app.formovietickets.com/?id=studioone&rtn=895645",
     "poster": "https://app.formovietickets.com/schedules/graphics/C0E48E66DFBA42C29E8F690F32B98D780C21D24E2BA4F1D5CB5D41E26F341949_200_300_85.jpg",
     "imdb": "https://www.imdb.com/title/tt32558705/",
-    "rating": 7.5
+    "rating": 7.4
   },
   {
     "title": "STAR TREK: FIRST CONTACT",
@@ -2304,6 +1791,24 @@
     "rating": 8.1
   },
   {
+    "title": "Paper Tiger",
+    "start": "2026-12-04T16:20:00-08:00",
+    "theater": "Living Room Theaters",
+    "url": "https://pdx.livingroomtheaters.com/movie/paper-tiger",
+    "poster": "https://indy-systems.imgix.net/p10al13vei9xgnoyedyfbmkan5ha?fit=crop&w=400&h=600&fm=jpeg&auto=format,compress",
+    "imdb": "https://www.imdb.com/title/tt34385689/",
+    "rating": 7.0
+  },
+  {
+    "title": "Minotaur",
+    "start": "2026-12-04T16:30:00-08:00",
+    "theater": "Living Room Theaters",
+    "url": "https://pdx.livingroomtheaters.com/movie/minotaur",
+    "poster": "https://indy-systems.imgix.net/johkr2sx1ivmyrg5dd7f75gmm1ov?fit=crop&w=400&h=600&fm=jpeg&auto=format,compress",
+    "imdb": "https://www.imdb.com/title/tt37118301/",
+    "rating": 7.6
+  },
+  {
     "title": "BEING HEUMANN",
     "start": "2026-12-04T16:40:00-08:00",
     "theater": "Kiggins Theatre",
@@ -2313,6 +1818,15 @@
     "rating": 6.9
   },
   {
+    "title": "Elsinore",
+    "start": "2026-12-04T16:40:00-08:00",
+    "theater": "Living Room Theaters",
+    "url": "https://pdx.livingroomtheaters.com/movie/elsinore",
+    "poster": "https://indy-systems.imgix.net/ua58lul68xcjf72eh0mxoipuhnav?fit=crop&w=400&h=600&fm=jpeg&auto=format,compress",
+    "imdb": "https://www.imdb.com/title/tt37363222/",
+    "rating": 7.8
+  },
+  {
     "title": "ELSINORE",
     "start": "2026-12-04T16:40:00-08:00",
     "theater": "Moreland Theater",
@@ -2320,6 +1834,15 @@
     "poster": "https://app.formovietickets.com/schedules/graphics/BC1E509B7E46411E7788E68F981BEDBB19243BFA5407B52D3EE0787E75E58882_200_300_85.jpg",
     "imdb": "https://www.imdb.com/title/tt37363222/",
     "rating": 7.8
+  },
+  {
+    "title": "Wild Horse Nine",
+    "start": "2026-12-04T17:00:00-08:00",
+    "theater": "Living Room Theaters",
+    "url": "https://pdx.livingroomtheaters.com/movie/wild-horse-nine",
+    "poster": "https://indy-systems.imgix.net/wsf7pzfjcfanco8l29kc2olpv2i5?fit=crop&w=400&h=600&fm=jpeg&auto=format,compress",
+    "imdb": "https://www.imdb.com/title/tt15799564/",
+    "rating": 8.1
   },
   {
     "title": "FOCKER IN LAW",
@@ -2355,7 +1878,25 @@
     "url": "https://app.formovietickets.com/?id=studioone&rtn=895645",
     "poster": "https://app.formovietickets.com/schedules/graphics/C0E48E66DFBA42C29E8F690F32B98D780C21D24E2BA4F1D5CB5D41E26F341949_200_300_85.jpg",
     "imdb": "https://www.imdb.com/title/tt32558705/",
-    "rating": 7.5
+    "rating": 7.4
+  },
+  {
+    "title": "ELSINORE",
+    "start": "2026-12-04T18:15:00-08:00",
+    "theater": "Laurelhurst Theater",
+    "url": "https://app.formovietickets.com/?id=laurelhurst&rtn=3677",
+    "poster": "https://app.formovietickets.com/schedules/graphics/6406B3034CD3C81A6264DB530D24507F28A7392F94138D94E24C4B55F696D283_200_300_85.jpg",
+    "imdb": "https://www.imdb.com/title/tt37363222/",
+    "rating": 7.8
+  },
+  {
+    "title": "Wildwood",
+    "start": "2026-12-04T18:15:00-08:00",
+    "theater": "Living Room Theaters",
+    "url": "https://pdx.livingroomtheaters.com/movie/wildwood",
+    "poster": "https://indy-systems.imgix.net/nn9pf8dq1oivvs27l4mwcf21ei9a?fit=crop&w=400&h=600&fm=jpeg&auto=format,compress",
+    "imdb": "https://www.imdb.com/title/tt2056785/",
+    "rating": 8.6
   },
   {
     "title": "RAY GUNN",
@@ -2367,13 +1908,22 @@
     "rating": 7.5
   },
   {
+    "title": "WILDWOOD",
+    "start": "2026-12-04T18:30:00-08:00",
+    "theater": "Laurelhurst Theater",
+    "url": "https://app.formovietickets.com/?id=laurelhurst&rtn=3677",
+    "poster": "https://app.formovietickets.com/schedules/graphics/973EFC45DFE2F07EB4E70D4C835010018611C4E6A3200087D820FEC10C3FBEC4_200_300_85.jpg",
+    "imdb": "https://www.imdb.com/title/tt2056785/",
+    "rating": 8.6
+  },
+  {
     "title": "Behemoth!",
     "start": "2026-12-04T18:30:00-08:00",
     "theater": "Living Room Theaters",
     "url": "https://pdx.livingroomtheaters.com/movie/behemoth",
     "poster": "https://indy-systems.imgix.net/kul88syitbqt0zjmrf7wcxsg9d6s?fit=crop&w=400&h=600&fm=jpeg&auto=format,compress",
     "imdb": "https://www.imdb.com/title/tt36415529/",
-    "rating": 7.2
+    "rating": 7.1
   },
   {
     "title": "VIOLENT NIGHT 2",
@@ -2398,9 +1948,18 @@
     "start": "2026-12-04T18:45:00-08:00",
     "theater": "Cinema 21",
     "url": "https://www.cinema21.com/movie/behemoth",
-    "poster": "https://cdn.uswest.veezi.com/Media/data/v2/get/k1t9gykph5aa9ybg4pdrtkgcx8/0000009459",
+    "poster": "https://img.vwassets.com/cinema21.com/vertical_b53c1b18-b3ea-428d-a61f-5d707c1286de.jpg",
     "imdb": "https://www.imdb.com/title/tt36415529/",
-    "rating": 7.2
+    "rating": 7.1
+  },
+  {
+    "title": "RAY GUNN",
+    "start": "2026-12-04T18:45:00-08:00",
+    "theater": "Laurelhurst Theater",
+    "url": "https://app.formovietickets.com/?id=laurelhurst&rtn=3677",
+    "poster": "https://app.formovietickets.com/schedules/graphics/62A5A791572FE2219CF0A106C5CDDFE5418F048675EA597CD1BE098ECE3DBC15_200_300_85.jpg",
+    "imdb": "https://www.imdb.com/title/tt18270542/",
+    "rating": 7.5
   },
   {
     "title": "Minotaur",
@@ -2466,6 +2025,24 @@
     "rating": 8.1
   },
   {
+    "title": "BEHEMOTH",
+    "start": "2026-12-04T19:00:00-08:00",
+    "theater": "Laurelhurst Theater",
+    "url": "https://app.formovietickets.com/?id=laurelhurst&rtn=3677",
+    "poster": "https://app.formovietickets.com/schedules/graphics/5AD5862CF33873594F9B941894A9B610A8E647750ED50A13CAF799DA80B1063E_200_300_85.jpg",
+    "imdb": "https://www.imdb.com/title/tt36415529/",
+    "rating": 7.1
+  },
+  {
+    "title": "Elsinore",
+    "start": "2026-12-04T19:00:00-08:00",
+    "theater": "Living Room Theaters",
+    "url": "https://pdx.livingroomtheaters.com/movie/elsinore",
+    "poster": "https://indy-systems.imgix.net/ua58lul68xcjf72eh0mxoipuhnav?fit=crop&w=400&h=600&fm=jpeg&auto=format,compress",
+    "imdb": "https://www.imdb.com/title/tt37363222/",
+    "rating": 7.8
+  },
+  {
     "title": "ELSINORE",
     "start": "2026-12-04T19:00:00-08:00",
     "theater": "Moreland Theater",
@@ -2529,6 +2106,15 @@
     "rating": 6.6
   },
   {
+    "title": "Wild Horse Nine",
+    "start": "2026-12-04T19:30:00-08:00",
+    "theater": "Living Room Theaters",
+    "url": "https://pdx.livingroomtheaters.com/movie/wild-horse-nine",
+    "poster": "https://indy-systems.imgix.net/wsf7pzfjcfanco8l29kc2olpv2i5?fit=crop&w=400&h=600&fm=jpeg&auto=format,compress",
+    "imdb": "https://www.imdb.com/title/tt15799564/",
+    "rating": 8.1
+  },
+  {
     "title": "YOU CAN SEE EVERYTHING",
     "start": "2026-12-04T19:30:00-08:00",
     "theater": "Studio One",
@@ -2574,13 +2160,22 @@
     "rating": 7.5
   },
   {
+    "title": "ELSINORE",
+    "start": "2026-12-04T21:00:00-08:00",
+    "theater": "Laurelhurst Theater",
+    "url": "https://app.formovietickets.com/?id=laurelhurst&rtn=3677",
+    "poster": "https://app.formovietickets.com/schedules/graphics/6406B3034CD3C81A6264DB530D24507F28A7392F94138D94E24C4B55F696D283_200_300_85.jpg",
+    "imdb": "https://www.imdb.com/title/tt37363222/",
+    "rating": 7.8
+  },
+  {
     "title": "Behemoth!",
     "start": "2026-12-04T21:10:00-08:00",
     "theater": "Living Room Theaters",
     "url": "https://pdx.livingroomtheaters.com/movie/behemoth",
     "poster": "https://indy-systems.imgix.net/kul88syitbqt0zjmrf7wcxsg9d6s?fit=crop&w=400&h=600&fm=jpeg&auto=format,compress",
     "imdb": "https://www.imdb.com/title/tt36415529/",
-    "rating": 7.2
+    "rating": 7.1
   },
   {
     "title": "RAY GUNN",
@@ -2592,6 +2187,33 @@
     "rating": 7.5
   },
   {
+    "title": "Wildwood",
+    "start": "2026-12-04T21:15:00-08:00",
+    "theater": "Living Room Theaters",
+    "url": "https://pdx.livingroomtheaters.com/movie/wildwood",
+    "poster": "https://indy-systems.imgix.net/nn9pf8dq1oivvs27l4mwcf21ei9a?fit=crop&w=400&h=600&fm=jpeg&auto=format,compress",
+    "imdb": "https://www.imdb.com/title/tt2056785/",
+    "rating": 8.6
+  },
+  {
+    "title": "WILDWOOD",
+    "start": "2026-12-04T21:20:00-08:00",
+    "theater": "Laurelhurst Theater",
+    "url": "https://app.formovietickets.com/?id=laurelhurst&rtn=3677",
+    "poster": "https://app.formovietickets.com/schedules/graphics/973EFC45DFE2F07EB4E70D4C835010018611C4E6A3200087D820FEC10C3FBEC4_200_300_85.jpg",
+    "imdb": "https://www.imdb.com/title/tt2056785/",
+    "rating": 8.6
+  },
+  {
+    "title": "Elsinore",
+    "start": "2026-12-04T21:25:00-08:00",
+    "theater": "Living Room Theaters",
+    "url": "https://pdx.livingroomtheaters.com/movie/elsinore",
+    "poster": "https://indy-systems.imgix.net/ua58lul68xcjf72eh0mxoipuhnav?fit=crop&w=400&h=600&fm=jpeg&auto=format,compress",
+    "imdb": "https://www.imdb.com/title/tt37363222/",
+    "rating": 7.8
+  },
+  {
     "title": "STAR TREK: FIRST CONTACT",
     "start": "2026-12-04T21:30:00-08:00",
     "theater": "Academy Theater",
@@ -2599,6 +2221,15 @@
     "poster": "https://app.formovietickets.com/schedules/graphics/F8F4AB9D3C4CE8EE09E2603B018D057404973BF4A88960C33E7E5C474E43780D_200_300_85.jpg",
     "imdb": "https://www.imdb.com/title/tt0117731/",
     "rating": 7.6
+  },
+  {
+    "title": "BEHEMOTH",
+    "start": "2026-12-04T21:30:00-08:00",
+    "theater": "Laurelhurst Theater",
+    "url": "https://app.formovietickets.com/?id=laurelhurst&rtn=3677",
+    "poster": "https://app.formovietickets.com/schedules/graphics/5AD5862CF33873594F9B941894A9B610A8E647750ED50A13CAF799DA80B1063E_200_300_85.jpg",
+    "imdb": "https://www.imdb.com/title/tt36415529/",
+    "rating": 7.1
   },
   {
     "title": "TOKYO GODFATHERS",
@@ -2623,9 +2254,9 @@
     "start": "2026-12-04T21:35:00-08:00",
     "theater": "Cinema 21",
     "url": "https://www.cinema21.com/movie/behemoth",
-    "poster": "https://cdn.uswest.veezi.com/Media/data/v2/get/k1t9gykph5aa9ybg4pdrtkgcx8/0000009459",
+    "poster": "https://img.vwassets.com/cinema21.com/vertical_b53c1b18-b3ea-428d-a61f-5d707c1286de.jpg",
     "imdb": "https://www.imdb.com/title/tt36415529/",
-    "rating": 7.2
+    "rating": 7.1
   },
   {
     "title": "Minotaur",
@@ -2646,6 +2277,15 @@
     "rating": 7.8
   },
   {
+    "title": "RAY GUNN",
+    "start": "2026-12-04T21:40:00-08:00",
+    "theater": "Laurelhurst Theater",
+    "url": "https://app.formovietickets.com/?id=laurelhurst&rtn=3677",
+    "poster": "https://app.formovietickets.com/schedules/graphics/62A5A791572FE2219CF0A106C5CDDFE5418F048675EA597CD1BE098ECE3DBC15_200_300_85.jpg",
+    "imdb": "https://www.imdb.com/title/tt18270542/",
+    "rating": 7.5
+  },
+  {
     "title": "WILDWOOD",
     "start": "2026-12-04T21:45:00-08:00",
     "theater": "Academy Theater",
@@ -2664,13 +2304,22 @@
     "rating": 8.1
   },
   {
+    "title": "The Only Living Pickpocket In New York",
+    "start": "2026-12-04T21:45:00-08:00",
+    "theater": "Living Room Theaters",
+    "url": "https://pdx.livingroomtheaters.com/movie/the-only-living-pickpocket-in-new-york",
+    "poster": "https://indy-systems.imgix.net/cc68fqmdn3ao8pqh94wr0zxinbg1?fit=crop&w=400&h=600&fm=jpeg&auto=format,compress",
+    "imdb": "https://www.imdb.com/title/tt36482679/",
+    "rating": 7.3
+  },
+  {
     "title": "HUNGER GAMES SUNRISE  ON THE REAPING",
     "start": "2026-12-04T21:45:00-08:00",
     "theater": "Studio One",
     "url": "https://app.formovietickets.com/?id=studioone&rtn=895645",
     "poster": "https://app.formovietickets.com/schedules/graphics/C0E48E66DFBA42C29E8F690F32B98D780C21D24E2BA4F1D5CB5D41E26F341949_200_300_85.jpg",
     "imdb": "https://www.imdb.com/title/tt32558705/",
-    "rating": 7.5
+    "rating": 7.4
   },
   {
     "title": "Riot",
@@ -2680,6 +2329,15 @@
     "poster": "https://indy-systems.imgix.net/5dxmhb7idgzajquvpczu27jpaiyr?fit=crop&w=400&h=600&fm=jpeg&auto=format,compress",
     "imdb": "https://www.imdb.com/title/tt4642044/",
     "rating": 5.1
+  },
+  {
+    "title": "Wild Horse Nine",
+    "start": "2026-12-04T22:00:00-08:00",
+    "theater": "Living Room Theaters",
+    "url": "https://pdx.livingroomtheaters.com/movie/wild-horse-nine",
+    "poster": "https://indy-systems.imgix.net/wsf7pzfjcfanco8l29kc2olpv2i5?fit=crop&w=400&h=600&fm=jpeg&auto=format,compress",
+    "imdb": "https://www.imdb.com/title/tt15799564/",
+    "rating": 8.1
   },
   {
     "title": "WILDWOOD",
@@ -2742,7 +2400,7 @@
     "url": "https://app.formovietickets.com/?id=studioone&rtn=895645",
     "poster": "https://app.formovietickets.com/schedules/graphics/C0E48E66DFBA42C29E8F690F32B98D780C21D24E2BA4F1D5CB5D41E26F341949_200_300_85.jpg",
     "imdb": "https://www.imdb.com/title/tt32558705/",
-    "rating": 7.5
+    "rating": 7.4
   },
   {
     "title": "I PLAY ROCKY",
@@ -2772,6 +2430,24 @@
     "rating": 8.6
   },
   {
+    "title": "The Only Living Pickpocket In New York",
+    "start": "2026-12-05T11:45:00-08:00",
+    "theater": "Living Room Theaters",
+    "url": "https://pdx.livingroomtheaters.com/movie/the-only-living-pickpocket-in-new-york",
+    "poster": "https://indy-systems.imgix.net/cc68fqmdn3ao8pqh94wr0zxinbg1?fit=crop&w=400&h=600&fm=jpeg&auto=format,compress",
+    "imdb": "https://www.imdb.com/title/tt36482679/",
+    "rating": 7.3
+  },
+  {
+    "title": "Paper Tiger",
+    "start": "2026-12-05T11:50:00-08:00",
+    "theater": "Living Room Theaters",
+    "url": "https://pdx.livingroomtheaters.com/movie/paper-tiger",
+    "poster": "https://indy-systems.imgix.net/p10al13vei9xgnoyedyfbmkan5ha?fit=crop&w=400&h=600&fm=jpeg&auto=format,compress",
+    "imdb": "https://www.imdb.com/title/tt34385689/",
+    "rating": 7.0
+  },
+  {
     "title": "My Own Private Miniplex",
     "start": "2026-12-05T12:00:00-08:00",
     "theater": "Hollywood Theatre",
@@ -2781,6 +2457,33 @@
     "rating": null
   },
   {
+    "title": "WILDWOOD",
+    "start": "2026-12-05T12:00:00-08:00",
+    "theater": "Laurelhurst Theater",
+    "url": "https://app.formovietickets.com/?id=laurelhurst&rtn=3677",
+    "poster": "https://app.formovietickets.com/schedules/graphics/973EFC45DFE2F07EB4E70D4C835010018611C4E6A3200087D820FEC10C3FBEC4_200_300_85.jpg",
+    "imdb": "https://www.imdb.com/title/tt2056785/",
+    "rating": 8.6
+  },
+  {
+    "title": "Elsinore",
+    "start": "2026-12-05T12:00:00-08:00",
+    "theater": "Living Room Theaters",
+    "url": "https://pdx.livingroomtheaters.com/movie/elsinore",
+    "poster": "https://indy-systems.imgix.net/ua58lul68xcjf72eh0mxoipuhnav?fit=crop&w=400&h=600&fm=jpeg&auto=format,compress",
+    "imdb": "https://www.imdb.com/title/tt37363222/",
+    "rating": 7.8
+  },
+  {
+    "title": "Wild Horse Nine",
+    "start": "2026-12-05T12:00:00-08:00",
+    "theater": "Living Room Theaters",
+    "url": "https://pdx.livingroomtheaters.com/movie/wild-horse-nine",
+    "poster": "https://indy-systems.imgix.net/wsf7pzfjcfanco8l29kc2olpv2i5?fit=crop&w=400&h=600&fm=jpeg&auto=format,compress",
+    "imdb": "https://www.imdb.com/title/tt15799564/",
+    "rating": 8.1
+  },
+  {
     "title": "HEXED",
     "start": "2026-12-05T12:00:00-08:00",
     "theater": "Studio One",
@@ -2788,6 +2491,15 @@
     "poster": "https://app.formovietickets.com/schedules/graphics/F26F82AD52BE533770B6ADF4572B8AF991CA2420995DB39D0A723AC489574ED0_200_300_85.jpg",
     "imdb": "https://www.imdb.com/title/tt38077943/",
     "rating": 6.7
+  },
+  {
+    "title": "BEHEMOTH",
+    "start": "2026-12-05T12:15:00-08:00",
+    "theater": "Laurelhurst Theater",
+    "url": "https://app.formovietickets.com/?id=laurelhurst&rtn=3677",
+    "poster": "https://app.formovietickets.com/schedules/graphics/5AD5862CF33873594F9B941894A9B610A8E647750ED50A13CAF799DA80B1063E_200_300_85.jpg",
+    "imdb": "https://www.imdb.com/title/tt36415529/",
+    "rating": 7.1
   },
   {
     "title": "WILDWOOD",
@@ -2815,6 +2527,24 @@
     "poster": "https://img.vwassets.com/cinema21.com/vertical_38b01bfa-d26b-4f67-9698-ce9a98dc9082.jpg",
     "imdb": "https://www.imdb.com/title/tt37363222/",
     "rating": 7.8
+  },
+  {
+    "title": "RAY GUNN",
+    "start": "2026-12-05T12:30:00-08:00",
+    "theater": "Laurelhurst Theater",
+    "url": "https://app.formovietickets.com/?id=laurelhurst&rtn=3677",
+    "poster": "https://app.formovietickets.com/schedules/graphics/62A5A791572FE2219CF0A106C5CDDFE5418F048675EA597CD1BE098ECE3DBC15_200_300_85.jpg",
+    "imdb": "https://www.imdb.com/title/tt18270542/",
+    "rating": 7.5
+  },
+  {
+    "title": "Wildwood",
+    "start": "2026-12-05T12:30:00-08:00",
+    "theater": "Living Room Theaters",
+    "url": "https://pdx.livingroomtheaters.com/movie/wildwood",
+    "poster": "https://indy-systems.imgix.net/nn9pf8dq1oivvs27l4mwcf21ei9a?fit=crop&w=400&h=600&fm=jpeg&auto=format,compress",
+    "imdb": "https://www.imdb.com/title/tt2056785/",
+    "rating": 8.6
   },
   {
     "title": "FOCKER IN LAW",
@@ -2857,9 +2587,18 @@
     "start": "2026-12-05T12:45:00-08:00",
     "theater": "Cinema 21",
     "url": "https://www.cinema21.com/movie/behemoth",
-    "poster": "https://cdn.uswest.veezi.com/Media/data/v2/get/k1t9gykph5aa9ybg4pdrtkgcx8/0000009459",
+    "poster": "https://img.vwassets.com/cinema21.com/vertical_b53c1b18-b3ea-428d-a61f-5d707c1286de.jpg",
     "imdb": "https://www.imdb.com/title/tt36415529/",
-    "rating": 7.2
+    "rating": 7.1
+  },
+  {
+    "title": "ELSINORE",
+    "start": "2026-12-05T12:45:00-08:00",
+    "theater": "Laurelhurst Theater",
+    "url": "https://app.formovietickets.com/?id=laurelhurst&rtn=3677",
+    "poster": "https://app.formovietickets.com/schedules/graphics/6406B3034CD3C81A6264DB530D24507F28A7392F94138D94E24C4B55F696D283_200_300_85.jpg",
+    "imdb": "https://www.imdb.com/title/tt37363222/",
+    "rating": 7.8
   },
   {
     "title": "Wildwood",
@@ -2889,6 +2628,15 @@
     "rating": 8.1
   },
   {
+    "title": "Behemoth!",
+    "start": "2026-12-05T13:00:00-08:00",
+    "theater": "Living Room Theaters",
+    "url": "https://pdx.livingroomtheaters.com/movie/behemoth",
+    "poster": "https://indy-systems.imgix.net/kul88syitbqt0zjmrf7wcxsg9d6s?fit=crop&w=400&h=600&fm=jpeg&auto=format,compress",
+    "imdb": "https://www.imdb.com/title/tt36415529/",
+    "rating": 7.1
+  },
+  {
     "title": "Eyes Wide Shut (1999) 35mm",
     "start": "2026-12-05T14:00:00-07:00",
     "theater": "PAM CUT / Whitsell",
@@ -2907,13 +2655,22 @@
     "rating": 8.1
   },
   {
+    "title": "Minotaur",
+    "start": "2026-12-05T13:35:00-08:00",
+    "theater": "Living Room Theaters",
+    "url": "https://pdx.livingroomtheaters.com/movie/minotaur",
+    "poster": "https://indy-systems.imgix.net/johkr2sx1ivmyrg5dd7f75gmm1ov?fit=crop&w=400&h=600&fm=jpeg&auto=format,compress",
+    "imdb": "https://www.imdb.com/title/tt37118301/",
+    "rating": 7.6
+  },
+  {
     "title": "HUNGER GAMES SUNRISE  ON THE REAPING",
     "start": "2026-12-05T13:35:00-08:00",
     "theater": "Studio One",
     "url": "https://app.formovietickets.com/?id=studioone&rtn=895645",
     "poster": "https://app.formovietickets.com/schedules/graphics/C0E48E66DFBA42C29E8F690F32B98D780C21D24E2BA4F1D5CB5D41E26F341949_200_300_85.jpg",
     "imdb": "https://www.imdb.com/title/tt32558705/",
-    "rating": 7.5
+    "rating": 7.4
   },
   {
     "title": "I PLAY ROCKY",
@@ -2932,6 +2689,24 @@
     "poster": "https://indy-systems.imgix.net/fmqbckmamoddweyibx7ybxinevgl?fit=crop&w=400&h=600&fm=jpeg&auto=format,compress",
     "imdb": "https://www.imdb.com/title/tt15095848/",
     "rating": 6.9
+  },
+  {
+    "title": "Josephine",
+    "start": "2026-12-05T14:05:00-08:00",
+    "theater": "Living Room Theaters",
+    "url": "https://pdx.livingroomtheaters.com/movie/josephine",
+    "poster": "https://indy-systems.imgix.net/84w0cai16mlxgitq4r1elh6ltqs5?fit=crop&w=400&h=600&fm=jpeg&auto=format,compress",
+    "imdb": null,
+    "rating": null
+  },
+  {
+    "title": "Elsinore",
+    "start": "2026-12-05T14:20:00-08:00",
+    "theater": "Living Room Theaters",
+    "url": "https://pdx.livingroomtheaters.com/movie/elsinore",
+    "poster": "https://indy-systems.imgix.net/ua58lul68xcjf72eh0mxoipuhnav?fit=crop&w=400&h=600&fm=jpeg&auto=format,compress",
+    "imdb": "https://www.imdb.com/title/tt37363222/",
+    "rating": 7.8
   },
   {
     "title": "ELSINORE",
@@ -2959,6 +2734,15 @@
     "poster": "https://i0.wp.com/hollywoodtheatre.org/wp-content/uploads/2026/10/ray-gunn1.jpg?fit=800%2C450&ssl=1",
     "imdb": "https://www.imdb.com/title/tt18270542/",
     "rating": 7.5
+  },
+  {
+    "title": "Wild Horse Nine",
+    "start": "2026-12-05T14:30:00-08:00",
+    "theater": "Living Room Theaters",
+    "url": "https://pdx.livingroomtheaters.com/movie/wild-horse-nine",
+    "poster": "https://indy-systems.imgix.net/wsf7pzfjcfanco8l29kc2olpv2i5?fit=crop&w=400&h=600&fm=jpeg&auto=format,compress",
+    "imdb": "https://www.imdb.com/title/tt15799564/",
+    "rating": 8.1
   },
   {
     "title": "The Muppet Christmas Carol",
@@ -2997,6 +2781,15 @@
     "rating": 8.1
   },
   {
+    "title": "YOU CAN SEE EVERYTHING",
+    "start": "2026-12-05T15:00:00-08:00",
+    "theater": "Laurelhurst Theater",
+    "url": "https://app.formovietickets.com/?id=laurelhurst&rtn=3677",
+    "poster": "https://app.formovietickets.com/schedules/graphics/7A97023B70B861C598949CD85CAA7D8C550B66215206E416B8428912FB1664CA_200_300_85.jpg",
+    "imdb": "https://www.imdb.com/title/tt45368240/",
+    "rating": 8.8
+  },
+  {
     "title": "FOCKER IN LAW",
     "start": "2026-12-05T15:10:00-08:00",
     "theater": "Studio One",
@@ -3004,6 +2797,24 @@
     "poster": "https://app.formovietickets.com/schedules/graphics/4270FC5FA9B10F13DA539A295567A5B5D1B913E032CC89CDA062EAA575680D97_200_300_85.jpg",
     "imdb": "https://www.imdb.com/title/tt34966140/",
     "rating": 6.3
+  },
+  {
+    "title": "ELSINORE",
+    "start": "2026-12-05T15:15:00-08:00",
+    "theater": "Laurelhurst Theater",
+    "url": "https://app.formovietickets.com/?id=laurelhurst&rtn=3677",
+    "poster": "https://app.formovietickets.com/schedules/graphics/6406B3034CD3C81A6264DB530D24507F28A7392F94138D94E24C4B55F696D283_200_300_85.jpg",
+    "imdb": "https://www.imdb.com/title/tt37363222/",
+    "rating": 7.8
+  },
+  {
+    "title": "Wildwood",
+    "start": "2026-12-05T15:20:00-08:00",
+    "theater": "Living Room Theaters",
+    "url": "https://pdx.livingroomtheaters.com/movie/wildwood",
+    "poster": "https://indy-systems.imgix.net/nn9pf8dq1oivvs27l4mwcf21ei9a?fit=crop&w=400&h=600&fm=jpeg&auto=format,compress",
+    "imdb": "https://www.imdb.com/title/tt2056785/",
+    "rating": 8.6
   },
   {
     "title": "WILDWOOD",
@@ -3031,6 +2842,15 @@
     "poster": "https://i0.wp.com/hollywoodtheatre.org/wp-content/uploads/2026/11/arsenic1.jpg?fit=526%2C295&ssl=1",
     "imdb": "https://www.imdb.com/title/tt0036613/",
     "rating": 7.9
+  },
+  {
+    "title": "BEHEMOTH",
+    "start": "2026-12-05T15:30:00-08:00",
+    "theater": "Laurelhurst Theater",
+    "url": "https://app.formovietickets.com/?id=laurelhurst&rtn=3677",
+    "poster": "https://app.formovietickets.com/schedules/graphics/5AD5862CF33873594F9B941894A9B610A8E647750ED50A13CAF799DA80B1063E_200_300_85.jpg",
+    "imdb": "https://www.imdb.com/title/tt36415529/",
+    "rating": 7.1
   },
   {
     "title": "VIOLENT NIGHT 2",
@@ -3064,9 +2884,27 @@
     "start": "2026-12-05T15:45:00-08:00",
     "theater": "Cinema 21",
     "url": "https://www.cinema21.com/movie/behemoth",
-    "poster": "https://cdn.uswest.veezi.com/Media/data/v2/get/k1t9gykph5aa9ybg4pdrtkgcx8/0000009459",
+    "poster": "https://img.vwassets.com/cinema21.com/vertical_b53c1b18-b3ea-428d-a61f-5d707c1286de.jpg",
     "imdb": "https://www.imdb.com/title/tt36415529/",
-    "rating": 7.2
+    "rating": 7.1
+  },
+  {
+    "title": "RAY GUNN",
+    "start": "2026-12-05T15:45:00-08:00",
+    "theater": "Laurelhurst Theater",
+    "url": "https://app.formovietickets.com/?id=laurelhurst&rtn=3677",
+    "poster": "https://app.formovietickets.com/schedules/graphics/62A5A791572FE2219CF0A106C5CDDFE5418F048675EA597CD1BE098ECE3DBC15_200_300_85.jpg",
+    "imdb": "https://www.imdb.com/title/tt18270542/",
+    "rating": 7.5
+  },
+  {
+    "title": "Behemoth!",
+    "start": "2026-12-05T15:50:00-08:00",
+    "theater": "Living Room Theaters",
+    "url": "https://pdx.livingroomtheaters.com/movie/behemoth",
+    "poster": "https://indy-systems.imgix.net/kul88syitbqt0zjmrf7wcxsg9d6s?fit=crop&w=400&h=600&fm=jpeg&auto=format,compress",
+    "imdb": "https://www.imdb.com/title/tt36415529/",
+    "rating": 7.1
   },
   {
     "title": "FULL METAL JACKET (1987)",
@@ -3114,12 +2952,39 @@
     "rating": 8.1
   },
   {
+    "title": "Paper Tiger",
+    "start": "2026-12-05T16:20:00-08:00",
+    "theater": "Living Room Theaters",
+    "url": "https://pdx.livingroomtheaters.com/movie/paper-tiger",
+    "poster": "https://indy-systems.imgix.net/p10al13vei9xgnoyedyfbmkan5ha?fit=crop&w=400&h=600&fm=jpeg&auto=format,compress",
+    "imdb": "https://www.imdb.com/title/tt34385689/",
+    "rating": 7.0
+  },
+  {
+    "title": "Minotaur",
+    "start": "2026-12-05T16:30:00-08:00",
+    "theater": "Living Room Theaters",
+    "url": "https://pdx.livingroomtheaters.com/movie/minotaur",
+    "poster": "https://indy-systems.imgix.net/johkr2sx1ivmyrg5dd7f75gmm1ov?fit=crop&w=400&h=600&fm=jpeg&auto=format,compress",
+    "imdb": "https://www.imdb.com/title/tt37118301/",
+    "rating": 7.6
+  },
+  {
     "title": "Home Alone",
     "start": "2026-12-05T16:40:00-08:00",
     "theater": "Cinemagic",
     "url": "https://tickets.thecinemagictheater.com/movie/home-alone-2",
     "poster": "https://indy-systems.imgix.net/f278mq1ao07mm3nt5wc9qn49vjsi?fit=crop&w=400&h=600&fm=jpeg&auto=format,compress",
     "imdb": "https://www.imdb.com/title/tt0099785/",
+    "rating": 7.8
+  },
+  {
+    "title": "Elsinore",
+    "start": "2026-12-05T16:40:00-08:00",
+    "theater": "Living Room Theaters",
+    "url": "https://pdx.livingroomtheaters.com/movie/elsinore",
+    "poster": "https://indy-systems.imgix.net/ua58lul68xcjf72eh0mxoipuhnav?fit=crop&w=400&h=600&fm=jpeg&auto=format,compress",
+    "imdb": "https://www.imdb.com/title/tt37363222/",
     "rating": 7.8
   },
   {
@@ -3141,6 +3006,15 @@
     "rating": 6.6
   },
   {
+    "title": "Wild Horse Nine",
+    "start": "2026-12-05T17:00:00-08:00",
+    "theater": "Living Room Theaters",
+    "url": "https://pdx.livingroomtheaters.com/movie/wild-horse-nine",
+    "poster": "https://indy-systems.imgix.net/wsf7pzfjcfanco8l29kc2olpv2i5?fit=crop&w=400&h=600&fm=jpeg&auto=format,compress",
+    "imdb": "https://www.imdb.com/title/tt15799564/",
+    "rating": 8.1
+  },
+  {
     "title": "I PLAY ROCKY",
     "start": "2026-12-05T17:00:00-08:00",
     "theater": "Studio One",
@@ -3156,7 +3030,7 @@
     "url": "https://app.formovietickets.com/?id=studioone&rtn=895645",
     "poster": "https://app.formovietickets.com/schedules/graphics/C0E48E66DFBA42C29E8F690F32B98D780C21D24E2BA4F1D5CB5D41E26F341949_200_300_85.jpg",
     "imdb": "https://www.imdb.com/title/tt32558705/",
-    "rating": 7.5
+    "rating": 7.4
   },
   {
     "title": "HEXED",
@@ -3186,6 +3060,24 @@
     "rating": 6.3
   },
   {
+    "title": "ELSINORE",
+    "start": "2026-12-05T18:15:00-08:00",
+    "theater": "Laurelhurst Theater",
+    "url": "https://app.formovietickets.com/?id=laurelhurst&rtn=3677",
+    "poster": "https://app.formovietickets.com/schedules/graphics/6406B3034CD3C81A6264DB530D24507F28A7392F94138D94E24C4B55F696D283_200_300_85.jpg",
+    "imdb": "https://www.imdb.com/title/tt37363222/",
+    "rating": 7.8
+  },
+  {
+    "title": "Wildwood",
+    "start": "2026-12-05T18:15:00-08:00",
+    "theater": "Living Room Theaters",
+    "url": "https://pdx.livingroomtheaters.com/movie/wildwood",
+    "poster": "https://indy-systems.imgix.net/nn9pf8dq1oivvs27l4mwcf21ei9a?fit=crop&w=400&h=600&fm=jpeg&auto=format,compress",
+    "imdb": "https://www.imdb.com/title/tt2056785/",
+    "rating": 8.6
+  },
+  {
     "title": "YOU CAN SEE EVERYTHING",
     "start": "2026-12-05T18:15:00-08:00",
     "theater": "Studio One",
@@ -3213,13 +3105,22 @@
     "rating": 7.8
   },
   {
+    "title": "WILDWOOD",
+    "start": "2026-12-05T18:30:00-08:00",
+    "theater": "Laurelhurst Theater",
+    "url": "https://app.formovietickets.com/?id=laurelhurst&rtn=3677",
+    "poster": "https://app.formovietickets.com/schedules/graphics/973EFC45DFE2F07EB4E70D4C835010018611C4E6A3200087D820FEC10C3FBEC4_200_300_85.jpg",
+    "imdb": "https://www.imdb.com/title/tt2056785/",
+    "rating": 8.6
+  },
+  {
     "title": "Behemoth!",
     "start": "2026-12-05T18:30:00-08:00",
     "theater": "Living Room Theaters",
     "url": "https://pdx.livingroomtheaters.com/movie/behemoth",
     "poster": "https://indy-systems.imgix.net/kul88syitbqt0zjmrf7wcxsg9d6s?fit=crop&w=400&h=600&fm=jpeg&auto=format,compress",
     "imdb": "https://www.imdb.com/title/tt36415529/",
-    "rating": 7.2
+    "rating": 7.1
   },
   {
     "title": "VIOLENT NIGHT 2",
@@ -3244,9 +3145,18 @@
     "start": "2026-12-05T18:45:00-08:00",
     "theater": "Cinema 21",
     "url": "https://www.cinema21.com/movie/behemoth",
-    "poster": "https://cdn.uswest.veezi.com/Media/data/v2/get/k1t9gykph5aa9ybg4pdrtkgcx8/0000009459",
+    "poster": "https://img.vwassets.com/cinema21.com/vertical_b53c1b18-b3ea-428d-a61f-5d707c1286de.jpg",
     "imdb": "https://www.imdb.com/title/tt36415529/",
-    "rating": 7.2
+    "rating": 7.1
+  },
+  {
+    "title": "RAY GUNN",
+    "start": "2026-12-05T18:45:00-08:00",
+    "theater": "Laurelhurst Theater",
+    "url": "https://app.formovietickets.com/?id=laurelhurst&rtn=3677",
+    "poster": "https://app.formovietickets.com/schedules/graphics/62A5A791572FE2219CF0A106C5CDDFE5418F048675EA597CD1BE098ECE3DBC15_200_300_85.jpg",
+    "imdb": "https://www.imdb.com/title/tt18270542/",
+    "rating": 7.5
   },
   {
     "title": "Minotaur",
@@ -3303,6 +3213,24 @@
     "rating": 6.8
   },
   {
+    "title": "BEHEMOTH",
+    "start": "2026-12-05T19:00:00-08:00",
+    "theater": "Laurelhurst Theater",
+    "url": "https://app.formovietickets.com/?id=laurelhurst&rtn=3677",
+    "poster": "https://app.formovietickets.com/schedules/graphics/5AD5862CF33873594F9B941894A9B610A8E647750ED50A13CAF799DA80B1063E_200_300_85.jpg",
+    "imdb": "https://www.imdb.com/title/tt36415529/",
+    "rating": 7.1
+  },
+  {
+    "title": "Elsinore",
+    "start": "2026-12-05T19:00:00-08:00",
+    "theater": "Living Room Theaters",
+    "url": "https://pdx.livingroomtheaters.com/movie/elsinore",
+    "poster": "https://indy-systems.imgix.net/ua58lul68xcjf72eh0mxoipuhnav?fit=crop&w=400&h=600&fm=jpeg&auto=format,compress",
+    "imdb": "https://www.imdb.com/title/tt37363222/",
+    "rating": 7.8
+  },
+  {
     "title": "ELSINORE",
     "start": "2026-12-05T19:00:00-08:00",
     "theater": "Moreland Theater",
@@ -3355,6 +3283,15 @@
     "poster": "https://indy-systems.imgix.net/12tjy4j0ls92e2q7txn5kxs36fy3?fit=crop&w=400&h=600&fm=jpeg&auto=format,compress",
     "imdb": "https://www.imdb.com/title/tt0193524/",
     "rating": 2.2
+  },
+  {
+    "title": "Wild Horse Nine",
+    "start": "2026-12-05T19:30:00-08:00",
+    "theater": "Living Room Theaters",
+    "url": "https://pdx.livingroomtheaters.com/movie/wild-horse-nine",
+    "poster": "https://indy-systems.imgix.net/wsf7pzfjcfanco8l29kc2olpv2i5?fit=crop&w=400&h=600&fm=jpeg&auto=format,compress",
+    "imdb": "https://www.imdb.com/title/tt15799564/",
+    "rating": 8.1
   },
   {
     "title": "Wild Horse Nine",
@@ -3417,7 +3354,16 @@
     "url": "https://app.formovietickets.com/?id=studioone&rtn=895645",
     "poster": "https://app.formovietickets.com/schedules/graphics/C0E48E66DFBA42C29E8F690F32B98D780C21D24E2BA4F1D5CB5D41E26F341949_200_300_85.jpg",
     "imdb": "https://www.imdb.com/title/tt32558705/",
-    "rating": 7.5
+    "rating": 7.4
+  },
+  {
+    "title": "ELSINORE",
+    "start": "2026-12-05T21:00:00-08:00",
+    "theater": "Laurelhurst Theater",
+    "url": "https://app.formovietickets.com/?id=laurelhurst&rtn=3677",
+    "poster": "https://app.formovietickets.com/schedules/graphics/6406B3034CD3C81A6264DB530D24507F28A7392F94138D94E24C4B55F696D283_200_300_85.jpg",
+    "imdb": "https://www.imdb.com/title/tt37363222/",
+    "rating": 7.8
   },
   {
     "title": "Gremlins",
@@ -3435,7 +3381,7 @@
     "url": "https://pdx.livingroomtheaters.com/movie/behemoth",
     "poster": "https://indy-systems.imgix.net/kul88syitbqt0zjmrf7wcxsg9d6s?fit=crop&w=400&h=600&fm=jpeg&auto=format,compress",
     "imdb": "https://www.imdb.com/title/tt36415529/",
-    "rating": 7.2
+    "rating": 7.1
   },
   {
     "title": "RAY GUNN",
@@ -3447,6 +3393,33 @@
     "rating": 7.5
   },
   {
+    "title": "Wildwood",
+    "start": "2026-12-05T21:15:00-08:00",
+    "theater": "Living Room Theaters",
+    "url": "https://pdx.livingroomtheaters.com/movie/wildwood",
+    "poster": "https://indy-systems.imgix.net/nn9pf8dq1oivvs27l4mwcf21ei9a?fit=crop&w=400&h=600&fm=jpeg&auto=format,compress",
+    "imdb": "https://www.imdb.com/title/tt2056785/",
+    "rating": 8.6
+  },
+  {
+    "title": "WILDWOOD",
+    "start": "2026-12-05T21:20:00-08:00",
+    "theater": "Laurelhurst Theater",
+    "url": "https://app.formovietickets.com/?id=laurelhurst&rtn=3677",
+    "poster": "https://app.formovietickets.com/schedules/graphics/973EFC45DFE2F07EB4E70D4C835010018611C4E6A3200087D820FEC10C3FBEC4_200_300_85.jpg",
+    "imdb": "https://www.imdb.com/title/tt2056785/",
+    "rating": 8.6
+  },
+  {
+    "title": "Elsinore",
+    "start": "2026-12-05T21:25:00-08:00",
+    "theater": "Living Room Theaters",
+    "url": "https://pdx.livingroomtheaters.com/movie/elsinore",
+    "poster": "https://indy-systems.imgix.net/ua58lul68xcjf72eh0mxoipuhnav?fit=crop&w=400&h=600&fm=jpeg&auto=format,compress",
+    "imdb": "https://www.imdb.com/title/tt37363222/",
+    "rating": 7.8
+  },
+  {
     "title": "LARS AND THE REAL GIRL (2007)",
     "start": "2026-12-05T21:30:00-08:00",
     "theater": "Academy Theater",
@@ -3454,6 +3427,15 @@
     "poster": "https://m.media-amazon.com/images/M/MV5BZThiOTA4N2UtNzJiYS00MDI0LWI3OWItYzYxYzU3M2YwM2M4XkEyXkFqcGc@._V1_QL75_UX190_.jpg",
     "imdb": "https://www.imdb.com/title/tt0805564/",
     "rating": 7.3
+  },
+  {
+    "title": "BEHEMOTH",
+    "start": "2026-12-05T21:30:00-08:00",
+    "theater": "Laurelhurst Theater",
+    "url": "https://app.formovietickets.com/?id=laurelhurst&rtn=3677",
+    "poster": "https://app.formovietickets.com/schedules/graphics/5AD5862CF33873594F9B941894A9B610A8E647750ED50A13CAF799DA80B1063E_200_300_85.jpg",
+    "imdb": "https://www.imdb.com/title/tt36415529/",
+    "rating": 7.1
   },
   {
     "title": "SANTA CLAUS CONQUERS THE MARTIANS",
@@ -3478,9 +3460,9 @@
     "start": "2026-12-05T21:35:00-08:00",
     "theater": "Cinema 21",
     "url": "https://www.cinema21.com/movie/behemoth",
-    "poster": "https://cdn.uswest.veezi.com/Media/data/v2/get/k1t9gykph5aa9ybg4pdrtkgcx8/0000009459",
+    "poster": "https://img.vwassets.com/cinema21.com/vertical_b53c1b18-b3ea-428d-a61f-5d707c1286de.jpg",
     "imdb": "https://www.imdb.com/title/tt36415529/",
-    "rating": 7.2
+    "rating": 7.1
   },
   {
     "title": "Minotaur",
@@ -3501,6 +3483,15 @@
     "rating": 7.8
   },
   {
+    "title": "RAY GUNN",
+    "start": "2026-12-05T21:40:00-08:00",
+    "theater": "Laurelhurst Theater",
+    "url": "https://app.formovietickets.com/?id=laurelhurst&rtn=3677",
+    "poster": "https://app.formovietickets.com/schedules/graphics/62A5A791572FE2219CF0A106C5CDDFE5418F048675EA597CD1BE098ECE3DBC15_200_300_85.jpg",
+    "imdb": "https://www.imdb.com/title/tt18270542/",
+    "rating": 7.5
+  },
+  {
     "title": "WILDWOOD",
     "start": "2026-12-05T21:45:00-08:00",
     "theater": "Academy Theater",
@@ -3516,6 +3507,24 @@
     "url": "https://www.cinema21.com/movie/club-kid",
     "poster": "https://img.vwassets.com/cinema21.com/vertical_52e28a3e-9d09-42a2-91cd-44c780187823.jpg",
     "imdb": "https://www.imdb.com/title/tt38058097/",
+    "rating": 8.1
+  },
+  {
+    "title": "The Only Living Pickpocket In New York",
+    "start": "2026-12-05T21:45:00-08:00",
+    "theater": "Living Room Theaters",
+    "url": "https://pdx.livingroomtheaters.com/movie/the-only-living-pickpocket-in-new-york",
+    "poster": "https://indy-systems.imgix.net/cc68fqmdn3ao8pqh94wr0zxinbg1?fit=crop&w=400&h=600&fm=jpeg&auto=format,compress",
+    "imdb": "https://www.imdb.com/title/tt36482679/",
+    "rating": 7.3
+  },
+  {
+    "title": "Wild Horse Nine",
+    "start": "2026-12-05T22:00:00-08:00",
+    "theater": "Living Room Theaters",
+    "url": "https://pdx.livingroomtheaters.com/movie/wild-horse-nine",
+    "poster": "https://indy-systems.imgix.net/wsf7pzfjcfanco8l29kc2olpv2i5?fit=crop&w=400&h=600&fm=jpeg&auto=format,compress",
+    "imdb": "https://www.imdb.com/title/tt15799564/",
     "rating": 8.1
   },
   {
@@ -3561,7 +3570,7 @@
     "url": "https://app.formovietickets.com/?id=studioone&rtn=895645",
     "poster": "https://app.formovietickets.com/schedules/graphics/C0E48E66DFBA42C29E8F690F32B98D780C21D24E2BA4F1D5CB5D41E26F341949_200_300_85.jpg",
     "imdb": "https://www.imdb.com/title/tt32558705/",
-    "rating": 7.5
+    "rating": 7.4
   },
   {
     "title": "I PLAY ROCKY",
@@ -3591,6 +3600,51 @@
     "rating": 8.6
   },
   {
+    "title": "The Only Living Pickpocket In New York",
+    "start": "2026-12-06T11:45:00-08:00",
+    "theater": "Living Room Theaters",
+    "url": "https://pdx.livingroomtheaters.com/movie/the-only-living-pickpocket-in-new-york",
+    "poster": "https://indy-systems.imgix.net/cc68fqmdn3ao8pqh94wr0zxinbg1?fit=crop&w=400&h=600&fm=jpeg&auto=format,compress",
+    "imdb": "https://www.imdb.com/title/tt36482679/",
+    "rating": 7.3
+  },
+  {
+    "title": "Paper Tiger",
+    "start": "2026-12-06T11:50:00-08:00",
+    "theater": "Living Room Theaters",
+    "url": "https://pdx.livingroomtheaters.com/movie/paper-tiger",
+    "poster": "https://indy-systems.imgix.net/p10al13vei9xgnoyedyfbmkan5ha?fit=crop&w=400&h=600&fm=jpeg&auto=format,compress",
+    "imdb": "https://www.imdb.com/title/tt34385689/",
+    "rating": 7.0
+  },
+  {
+    "title": "WILDWOOD",
+    "start": "2026-12-06T12:00:00-08:00",
+    "theater": "Laurelhurst Theater",
+    "url": "https://app.formovietickets.com/?id=laurelhurst&rtn=3677",
+    "poster": "https://app.formovietickets.com/schedules/graphics/973EFC45DFE2F07EB4E70D4C835010018611C4E6A3200087D820FEC10C3FBEC4_200_300_85.jpg",
+    "imdb": "https://www.imdb.com/title/tt2056785/",
+    "rating": 8.6
+  },
+  {
+    "title": "Elsinore",
+    "start": "2026-12-06T12:00:00-08:00",
+    "theater": "Living Room Theaters",
+    "url": "https://pdx.livingroomtheaters.com/movie/elsinore",
+    "poster": "https://indy-systems.imgix.net/ua58lul68xcjf72eh0mxoipuhnav?fit=crop&w=400&h=600&fm=jpeg&auto=format,compress",
+    "imdb": "https://www.imdb.com/title/tt37363222/",
+    "rating": 7.8
+  },
+  {
+    "title": "Wild Horse Nine",
+    "start": "2026-12-06T12:00:00-08:00",
+    "theater": "Living Room Theaters",
+    "url": "https://pdx.livingroomtheaters.com/movie/wild-horse-nine",
+    "poster": "https://indy-systems.imgix.net/wsf7pzfjcfanco8l29kc2olpv2i5?fit=crop&w=400&h=600&fm=jpeg&auto=format,compress",
+    "imdb": "https://www.imdb.com/title/tt15799564/",
+    "rating": 8.1
+  },
+  {
     "title": "HEXED",
     "start": "2026-12-06T12:00:00-08:00",
     "theater": "Studio One",
@@ -3607,6 +3661,15 @@
     "poster": "https://img.vwassets.com/cinema21.com/vertical_52e28a3e-9d09-42a2-91cd-44c780187823.jpg",
     "imdb": "https://www.imdb.com/title/tt38058097/",
     "rating": 8.1
+  },
+  {
+    "title": "BEHEMOTH",
+    "start": "2026-12-06T12:15:00-08:00",
+    "theater": "Laurelhurst Theater",
+    "url": "https://app.formovietickets.com/?id=laurelhurst&rtn=3677",
+    "poster": "https://app.formovietickets.com/schedules/graphics/5AD5862CF33873594F9B941894A9B610A8E647750ED50A13CAF799DA80B1063E_200_300_85.jpg",
+    "imdb": "https://www.imdb.com/title/tt36415529/",
+    "rating": 7.1
   },
   {
     "title": "WILDWOOD",
@@ -3634,6 +3697,24 @@
     "poster": "https://img.vwassets.com/cinema21.com/vertical_38b01bfa-d26b-4f67-9698-ce9a98dc9082.jpg",
     "imdb": "https://www.imdb.com/title/tt37363222/",
     "rating": 7.8
+  },
+  {
+    "title": "RAY GUNN",
+    "start": "2026-12-06T12:30:00-08:00",
+    "theater": "Laurelhurst Theater",
+    "url": "https://app.formovietickets.com/?id=laurelhurst&rtn=3677",
+    "poster": "https://app.formovietickets.com/schedules/graphics/62A5A791572FE2219CF0A106C5CDDFE5418F048675EA597CD1BE098ECE3DBC15_200_300_85.jpg",
+    "imdb": "https://www.imdb.com/title/tt18270542/",
+    "rating": 7.5
+  },
+  {
+    "title": "Wildwood",
+    "start": "2026-12-06T12:30:00-08:00",
+    "theater": "Living Room Theaters",
+    "url": "https://pdx.livingroomtheaters.com/movie/wildwood",
+    "poster": "https://indy-systems.imgix.net/nn9pf8dq1oivvs27l4mwcf21ei9a?fit=crop&w=400&h=600&fm=jpeg&auto=format,compress",
+    "imdb": "https://www.imdb.com/title/tt2056785/",
+    "rating": 8.6
   },
   {
     "title": "FOCKER IN LAW",
@@ -3667,9 +3748,9 @@
     "start": "2026-12-06T12:45:00-08:00",
     "theater": "Cinema 21",
     "url": "https://www.cinema21.com/movie/behemoth",
-    "poster": "https://cdn.uswest.veezi.com/Media/data/v2/get/k1t9gykph5aa9ybg4pdrtkgcx8/0000009459",
+    "poster": "https://img.vwassets.com/cinema21.com/vertical_b53c1b18-b3ea-428d-a61f-5d707c1286de.jpg",
     "imdb": "https://www.imdb.com/title/tt36415529/",
-    "rating": 7.2
+    "rating": 7.1
   },
   {
     "title": "The Muppet Christmas Carol",
@@ -3678,6 +3759,15 @@
     "url": "https://tickets.thecinemagictheater.com/movie/the-muppet-christmas-carol",
     "poster": "https://indy-systems.imgix.net/c94umxxls1ndzzd2e7bqhvopkxd0?fit=crop&w=400&h=600&fm=jpeg&auto=format,compress",
     "imdb": "https://www.imdb.com/title/tt0104940/",
+    "rating": 7.8
+  },
+  {
+    "title": "ELSINORE",
+    "start": "2026-12-06T12:45:00-08:00",
+    "theater": "Laurelhurst Theater",
+    "url": "https://app.formovietickets.com/?id=laurelhurst&rtn=3677",
+    "poster": "https://app.formovietickets.com/schedules/graphics/6406B3034CD3C81A6264DB530D24507F28A7392F94138D94E24C4B55F696D283_200_300_85.jpg",
+    "imdb": "https://www.imdb.com/title/tt37363222/",
     "rating": 7.8
   },
   {
@@ -3697,6 +3787,15 @@
     "poster": "https://app.formovietickets.com/schedules/graphics/F8F4AB9D3C4CE8EE09E2603B018D057404973BF4A88960C33E7E5C474E43780D_200_300_85.jpg",
     "imdb": "https://www.imdb.com/title/tt0117731/",
     "rating": 7.6
+  },
+  {
+    "title": "Behemoth!",
+    "start": "2026-12-06T13:00:00-08:00",
+    "theater": "Living Room Theaters",
+    "url": "https://pdx.livingroomtheaters.com/movie/behemoth",
+    "poster": "https://indy-systems.imgix.net/kul88syitbqt0zjmrf7wcxsg9d6s?fit=crop&w=400&h=600&fm=jpeg&auto=format,compress",
+    "imdb": "https://www.imdb.com/title/tt36415529/",
+    "rating": 7.1
   },
   {
     "title": "Harold and Maude (1971)",
@@ -3726,13 +3825,22 @@
     "rating": 6.9
   },
   {
+    "title": "Minotaur",
+    "start": "2026-12-06T13:35:00-08:00",
+    "theater": "Living Room Theaters",
+    "url": "https://pdx.livingroomtheaters.com/movie/minotaur",
+    "poster": "https://indy-systems.imgix.net/johkr2sx1ivmyrg5dd7f75gmm1ov?fit=crop&w=400&h=600&fm=jpeg&auto=format,compress",
+    "imdb": "https://www.imdb.com/title/tt37118301/",
+    "rating": 7.6
+  },
+  {
     "title": "HUNGER GAMES SUNRISE  ON THE REAPING",
     "start": "2026-12-06T13:35:00-08:00",
     "theater": "Studio One",
     "url": "https://app.formovietickets.com/?id=studioone&rtn=895645",
     "poster": "https://app.formovietickets.com/schedules/graphics/C0E48E66DFBA42C29E8F690F32B98D780C21D24E2BA4F1D5CB5D41E26F341949_200_300_85.jpg",
     "imdb": "https://www.imdb.com/title/tt32558705/",
-    "rating": 7.5
+    "rating": 7.4
   },
   {
     "title": "I PLAY ROCKY",
@@ -3762,6 +3870,24 @@
     "rating": null
   },
   {
+    "title": "Josephine",
+    "start": "2026-12-06T14:05:00-08:00",
+    "theater": "Living Room Theaters",
+    "url": "https://pdx.livingroomtheaters.com/movie/josephine",
+    "poster": "https://indy-systems.imgix.net/84w0cai16mlxgitq4r1elh6ltqs5?fit=crop&w=400&h=600&fm=jpeg&auto=format,compress",
+    "imdb": null,
+    "rating": null
+  },
+  {
+    "title": "Elsinore",
+    "start": "2026-12-06T14:20:00-08:00",
+    "theater": "Living Room Theaters",
+    "url": "https://pdx.livingroomtheaters.com/movie/elsinore",
+    "poster": "https://indy-systems.imgix.net/ua58lul68xcjf72eh0mxoipuhnav?fit=crop&w=400&h=600&fm=jpeg&auto=format,compress",
+    "imdb": "https://www.imdb.com/title/tt37363222/",
+    "rating": 7.8
+  },
+  {
     "title": "ELSINORE",
     "start": "2026-12-06T14:20:00-08:00",
     "theater": "Moreland Theater",
@@ -3787,6 +3913,15 @@
     "poster": "https://i0.wp.com/hollywoodtheatre.org/wp-content/uploads/2026/10/ray-gunn1.jpg?fit=800%2C450&ssl=1",
     "imdb": "https://www.imdb.com/title/tt18270542/",
     "rating": 7.5
+  },
+  {
+    "title": "Wild Horse Nine",
+    "start": "2026-12-06T14:30:00-08:00",
+    "theater": "Living Room Theaters",
+    "url": "https://pdx.livingroomtheaters.com/movie/wild-horse-nine",
+    "poster": "https://indy-systems.imgix.net/wsf7pzfjcfanco8l29kc2olpv2i5?fit=crop&w=400&h=600&fm=jpeg&auto=format,compress",
+    "imdb": "https://www.imdb.com/title/tt15799564/",
+    "rating": 8.1
   },
   {
     "title": "The Shining x Movie Book Club",
@@ -3825,6 +3960,15 @@
     "rating": 8.1
   },
   {
+    "title": "YOU CAN SEE EVERYTHING",
+    "start": "2026-12-06T15:00:00-08:00",
+    "theater": "Laurelhurst Theater",
+    "url": "https://app.formovietickets.com/?id=laurelhurst&rtn=3677",
+    "poster": "https://app.formovietickets.com/schedules/graphics/7A97023B70B861C598949CD85CAA7D8C550B66215206E416B8428912FB1664CA_200_300_85.jpg",
+    "imdb": "https://www.imdb.com/title/tt45368240/",
+    "rating": 8.8
+  },
+  {
     "title": "FOCKER IN LAW",
     "start": "2026-12-06T15:10:00-08:00",
     "theater": "Studio One",
@@ -3832,6 +3976,24 @@
     "poster": "https://app.formovietickets.com/schedules/graphics/4270FC5FA9B10F13DA539A295567A5B5D1B913E032CC89CDA062EAA575680D97_200_300_85.jpg",
     "imdb": "https://www.imdb.com/title/tt34966140/",
     "rating": 6.3
+  },
+  {
+    "title": "ELSINORE",
+    "start": "2026-12-06T15:15:00-08:00",
+    "theater": "Laurelhurst Theater",
+    "url": "https://app.formovietickets.com/?id=laurelhurst&rtn=3677",
+    "poster": "https://app.formovietickets.com/schedules/graphics/6406B3034CD3C81A6264DB530D24507F28A7392F94138D94E24C4B55F696D283_200_300_85.jpg",
+    "imdb": "https://www.imdb.com/title/tt37363222/",
+    "rating": 7.8
+  },
+  {
+    "title": "Wildwood",
+    "start": "2026-12-06T15:20:00-08:00",
+    "theater": "Living Room Theaters",
+    "url": "https://pdx.livingroomtheaters.com/movie/wildwood",
+    "poster": "https://indy-systems.imgix.net/nn9pf8dq1oivvs27l4mwcf21ei9a?fit=crop&w=400&h=600&fm=jpeg&auto=format,compress",
+    "imdb": "https://www.imdb.com/title/tt2056785/",
+    "rating": 8.6
   },
   {
     "title": "2026 Fungi Film Fest",
@@ -3850,6 +4012,15 @@
     "poster": "https://i0.wp.com/hollywoodtheatre.org/wp-content/uploads/2026/11/arsenic1.jpg?fit=526%2C295&ssl=1",
     "imdb": "https://www.imdb.com/title/tt0036613/",
     "rating": 7.9
+  },
+  {
+    "title": "BEHEMOTH",
+    "start": "2026-12-06T15:30:00-08:00",
+    "theater": "Laurelhurst Theater",
+    "url": "https://app.formovietickets.com/?id=laurelhurst&rtn=3677",
+    "poster": "https://app.formovietickets.com/schedules/graphics/5AD5862CF33873594F9B941894A9B610A8E647750ED50A13CAF799DA80B1063E_200_300_85.jpg",
+    "imdb": "https://www.imdb.com/title/tt36415529/",
+    "rating": 7.1
   },
   {
     "title": "VIOLENT NIGHT 2",
@@ -3874,9 +4045,27 @@
     "start": "2026-12-06T15:45:00-08:00",
     "theater": "Cinema 21",
     "url": "https://www.cinema21.com/movie/behemoth",
-    "poster": "https://cdn.uswest.veezi.com/Media/data/v2/get/k1t9gykph5aa9ybg4pdrtkgcx8/0000009459",
+    "poster": "https://img.vwassets.com/cinema21.com/vertical_b53c1b18-b3ea-428d-a61f-5d707c1286de.jpg",
     "imdb": "https://www.imdb.com/title/tt36415529/",
-    "rating": 7.2
+    "rating": 7.1
+  },
+  {
+    "title": "RAY GUNN",
+    "start": "2026-12-06T15:45:00-08:00",
+    "theater": "Laurelhurst Theater",
+    "url": "https://app.formovietickets.com/?id=laurelhurst&rtn=3677",
+    "poster": "https://app.formovietickets.com/schedules/graphics/62A5A791572FE2219CF0A106C5CDDFE5418F048675EA597CD1BE098ECE3DBC15_200_300_85.jpg",
+    "imdb": "https://www.imdb.com/title/tt18270542/",
+    "rating": 7.5
+  },
+  {
+    "title": "Behemoth!",
+    "start": "2026-12-06T15:50:00-08:00",
+    "theater": "Living Room Theaters",
+    "url": "https://pdx.livingroomtheaters.com/movie/behemoth",
+    "poster": "https://indy-systems.imgix.net/kul88syitbqt0zjmrf7wcxsg9d6s?fit=crop&w=400&h=600&fm=jpeg&auto=format,compress",
+    "imdb": "https://www.imdb.com/title/tt36415529/",
+    "rating": 7.1
   },
   {
     "title": "RAY GUNN",
@@ -3951,6 +4140,24 @@
     "rating": 7.8
   },
   {
+    "title": "Minotaur",
+    "start": "2026-12-06T16:30:00-08:00",
+    "theater": "Living Room Theaters",
+    "url": "https://pdx.livingroomtheaters.com/movie/minotaur",
+    "poster": "https://indy-systems.imgix.net/johkr2sx1ivmyrg5dd7f75gmm1ov?fit=crop&w=400&h=600&fm=jpeg&auto=format,compress",
+    "imdb": "https://www.imdb.com/title/tt37118301/",
+    "rating": 7.6
+  },
+  {
+    "title": "Elsinore",
+    "start": "2026-12-06T16:40:00-08:00",
+    "theater": "Living Room Theaters",
+    "url": "https://pdx.livingroomtheaters.com/movie/elsinore",
+    "poster": "https://indy-systems.imgix.net/ua58lul68xcjf72eh0mxoipuhnav?fit=crop&w=400&h=600&fm=jpeg&auto=format,compress",
+    "imdb": "https://www.imdb.com/title/tt37363222/",
+    "rating": 7.8
+  },
+  {
     "title": "ELSINORE",
     "start": "2026-12-06T16:40:00-08:00",
     "theater": "Moreland Theater",
@@ -3969,13 +4176,22 @@
     "rating": 7.8
   },
   {
+    "title": "Wild Horse Nine",
+    "start": "2026-12-06T17:00:00-08:00",
+    "theater": "Living Room Theaters",
+    "url": "https://pdx.livingroomtheaters.com/movie/wild-horse-nine",
+    "poster": "https://indy-systems.imgix.net/wsf7pzfjcfanco8l29kc2olpv2i5?fit=crop&w=400&h=600&fm=jpeg&auto=format,compress",
+    "imdb": "https://www.imdb.com/title/tt15799564/",
+    "rating": 8.1
+  },
+  {
     "title": "HUNGER GAMES SUNRISE  ON THE REAPING",
     "start": "2026-12-06T17:10:00-08:00",
     "theater": "Studio One",
     "url": "https://app.formovietickets.com/?id=studioone&rtn=895645",
     "poster": "https://app.formovietickets.com/schedules/graphics/C0E48E66DFBA42C29E8F690F32B98D780C21D24E2BA4F1D5CB5D41E26F341949_200_300_85.jpg",
     "imdb": "https://www.imdb.com/title/tt32558705/",
-    "rating": 7.5
+    "rating": 7.4
   },
   {
     "title": "VIOLENT NIGHT 2",
@@ -4023,6 +4239,24 @@
     "rating": 6.3
   },
   {
+    "title": "ELSINORE",
+    "start": "2026-12-06T18:15:00-08:00",
+    "theater": "Laurelhurst Theater",
+    "url": "https://app.formovietickets.com/?id=laurelhurst&rtn=3677",
+    "poster": "https://app.formovietickets.com/schedules/graphics/6406B3034CD3C81A6264DB530D24507F28A7392F94138D94E24C4B55F696D283_200_300_85.jpg",
+    "imdb": "https://www.imdb.com/title/tt37363222/",
+    "rating": 7.8
+  },
+  {
+    "title": "Wildwood",
+    "start": "2026-12-06T18:15:00-08:00",
+    "theater": "Living Room Theaters",
+    "url": "https://pdx.livingroomtheaters.com/movie/wildwood",
+    "poster": "https://indy-systems.imgix.net/nn9pf8dq1oivvs27l4mwcf21ei9a?fit=crop&w=400&h=600&fm=jpeg&auto=format,compress",
+    "imdb": "https://www.imdb.com/title/tt2056785/",
+    "rating": 8.6
+  },
+  {
     "title": "YOU CAN SEE EVERYTHING",
     "start": "2026-12-06T18:15:00-08:00",
     "theater": "Studio One",
@@ -4041,22 +4275,40 @@
     "rating": 6.9
   },
   {
+    "title": "WILDWOOD",
+    "start": "2026-12-06T18:30:00-08:00",
+    "theater": "Laurelhurst Theater",
+    "url": "https://app.formovietickets.com/?id=laurelhurst&rtn=3677",
+    "poster": "https://app.formovietickets.com/schedules/graphics/973EFC45DFE2F07EB4E70D4C835010018611C4E6A3200087D820FEC10C3FBEC4_200_300_85.jpg",
+    "imdb": "https://www.imdb.com/title/tt2056785/",
+    "rating": 8.6
+  },
+  {
     "title": "Behemoth!",
     "start": "2026-12-06T18:30:00-08:00",
     "theater": "Living Room Theaters",
     "url": "https://pdx.livingroomtheaters.com/movie/behemoth",
     "poster": "https://indy-systems.imgix.net/kul88syitbqt0zjmrf7wcxsg9d6s?fit=crop&w=400&h=600&fm=jpeg&auto=format,compress",
     "imdb": "https://www.imdb.com/title/tt36415529/",
-    "rating": 7.2
+    "rating": 7.1
   },
   {
     "title": "Behemoth!",
     "start": "2026-12-06T18:45:00-08:00",
     "theater": "Cinema 21",
     "url": "https://www.cinema21.com/movie/behemoth",
-    "poster": "https://cdn.uswest.veezi.com/Media/data/v2/get/k1t9gykph5aa9ybg4pdrtkgcx8/0000009459",
+    "poster": "https://img.vwassets.com/cinema21.com/vertical_b53c1b18-b3ea-428d-a61f-5d707c1286de.jpg",
     "imdb": "https://www.imdb.com/title/tt36415529/",
-    "rating": 7.2
+    "rating": 7.1
+  },
+  {
+    "title": "RAY GUNN",
+    "start": "2026-12-06T18:45:00-08:00",
+    "theater": "Laurelhurst Theater",
+    "url": "https://app.formovietickets.com/?id=laurelhurst&rtn=3677",
+    "poster": "https://app.formovietickets.com/schedules/graphics/62A5A791572FE2219CF0A106C5CDDFE5418F048675EA597CD1BE098ECE3DBC15_200_300_85.jpg",
+    "imdb": "https://www.imdb.com/title/tt18270542/",
+    "rating": 7.5
   },
   {
     "title": "RAY GUNN",
@@ -4095,6 +4347,15 @@
     "rating": null
   },
   {
+    "title": "BEHEMOTH",
+    "start": "2026-12-06T19:00:00-08:00",
+    "theater": "Laurelhurst Theater",
+    "url": "https://app.formovietickets.com/?id=laurelhurst&rtn=3677",
+    "poster": "https://app.formovietickets.com/schedules/graphics/5AD5862CF33873594F9B941894A9B610A8E647750ED50A13CAF799DA80B1063E_200_300_85.jpg",
+    "imdb": "https://www.imdb.com/title/tt36415529/",
+    "rating": 7.1
+  },
+  {
     "title": "Minotaur",
     "start": "2026-12-06T19:00:00-08:00",
     "theater": "Living Room Theaters",
@@ -4102,6 +4363,15 @@
     "poster": "https://indy-systems.imgix.net/johkr2sx1ivmyrg5dd7f75gmm1ov?fit=crop&w=400&h=600&fm=jpeg&auto=format,compress",
     "imdb": "https://www.imdb.com/title/tt37118301/",
     "rating": 7.6
+  },
+  {
+    "title": "Elsinore",
+    "start": "2026-12-06T19:00:00-08:00",
+    "theater": "Living Room Theaters",
+    "url": "https://pdx.livingroomtheaters.com/movie/elsinore",
+    "poster": "https://indy-systems.imgix.net/ua58lul68xcjf72eh0mxoipuhnav?fit=crop&w=400&h=600&fm=jpeg&auto=format,compress",
+    "imdb": "https://www.imdb.com/title/tt37363222/",
+    "rating": 7.8
   },
   {
     "title": "ELSINORE",
@@ -4186,6 +4456,15 @@
   },
   {
     "title": "Wild Horse Nine",
+    "start": "2026-12-06T19:30:00-08:00",
+    "theater": "Living Room Theaters",
+    "url": "https://pdx.livingroomtheaters.com/movie/wild-horse-nine",
+    "poster": "https://indy-systems.imgix.net/wsf7pzfjcfanco8l29kc2olpv2i5?fit=crop&w=400&h=600&fm=jpeg&auto=format,compress",
+    "imdb": "https://www.imdb.com/title/tt15799564/",
+    "rating": 8.1
+  },
+  {
+    "title": "Wild Horse Nine",
     "start": "2026-12-06T19:45:00-08:00",
     "theater": "St. Johns Cinema",
     "url": "https://ticketing.useast.veezi.com/purchase/19860?siteToken=wa27tvhkay8eqf8wswr30vk6xg",
@@ -4236,7 +4515,7 @@
     "url": "https://app.formovietickets.com/?id=studioone&rtn=895645",
     "poster": "https://app.formovietickets.com/schedules/graphics/C0E48E66DFBA42C29E8F690F32B98D780C21D24E2BA4F1D5CB5D41E26F341949_200_300_85.jpg",
     "imdb": "https://www.imdb.com/title/tt32558705/",
-    "rating": 7.5
+    "rating": 7.4
   },
   {
     "title": "VIOLENT NIGHT 2",
@@ -4248,11 +4527,56 @@
     "rating": null
   },
   {
+    "title": "The Only Living Pickpocket In New York",
+    "start": "2026-12-07T11:45:00-08:00",
+    "theater": "Living Room Theaters",
+    "url": "https://pdx.livingroomtheaters.com/movie/the-only-living-pickpocket-in-new-york",
+    "poster": "https://indy-systems.imgix.net/cc68fqmdn3ao8pqh94wr0zxinbg1?fit=crop&w=400&h=600&fm=jpeg&auto=format,compress",
+    "imdb": "https://www.imdb.com/title/tt36482679/",
+    "rating": 7.3
+  },
+  {
+    "title": "Paper Tiger",
+    "start": "2026-12-07T11:50:00-08:00",
+    "theater": "Living Room Theaters",
+    "url": "https://pdx.livingroomtheaters.com/movie/paper-tiger",
+    "poster": "https://indy-systems.imgix.net/p10al13vei9xgnoyedyfbmkan5ha?fit=crop&w=400&h=600&fm=jpeg&auto=format,compress",
+    "imdb": "https://www.imdb.com/title/tt34385689/",
+    "rating": 7.0
+  },
+  {
+    "title": "Elsinore",
+    "start": "2026-12-07T12:00:00-08:00",
+    "theater": "Living Room Theaters",
+    "url": "https://pdx.livingroomtheaters.com/movie/elsinore",
+    "poster": "https://indy-systems.imgix.net/ua58lul68xcjf72eh0mxoipuhnav?fit=crop&w=400&h=600&fm=jpeg&auto=format,compress",
+    "imdb": "https://www.imdb.com/title/tt37363222/",
+    "rating": 7.8
+  },
+  {
+    "title": "Wild Horse Nine",
+    "start": "2026-12-07T12:00:00-08:00",
+    "theater": "Living Room Theaters",
+    "url": "https://pdx.livingroomtheaters.com/movie/wild-horse-nine",
+    "poster": "https://indy-systems.imgix.net/wsf7pzfjcfanco8l29kc2olpv2i5?fit=crop&w=400&h=600&fm=jpeg&auto=format,compress",
+    "imdb": "https://www.imdb.com/title/tt15799564/",
+    "rating": 8.1
+  },
+  {
     "title": "WILDWOOD",
     "start": "2026-12-07T12:30:00-08:00",
     "theater": "Academy Theater",
     "url": "https://app.formovietickets.com/?id=academytheater&rtn=862660",
     "poster": "https://app.formovietickets.com/schedules/graphics/973EFC45DFE2F07EB4E70D4C835010018611C4E6A3200087D820FEC10C3FBEC4_200_300_85.jpg",
+    "imdb": "https://www.imdb.com/title/tt2056785/",
+    "rating": 8.6
+  },
+  {
+    "title": "Wildwood",
+    "start": "2026-12-07T12:30:00-08:00",
+    "theater": "Living Room Theaters",
+    "url": "https://pdx.livingroomtheaters.com/movie/wildwood",
+    "poster": "https://indy-systems.imgix.net/nn9pf8dq1oivvs27l4mwcf21ei9a?fit=crop&w=400&h=600&fm=jpeg&auto=format,compress",
     "imdb": "https://www.imdb.com/title/tt2056785/",
     "rating": 8.6
   },
@@ -4275,6 +4599,60 @@
     "rating": 7.3
   },
   {
+    "title": "Behemoth!",
+    "start": "2026-12-07T13:00:00-08:00",
+    "theater": "Living Room Theaters",
+    "url": "https://pdx.livingroomtheaters.com/movie/behemoth",
+    "poster": "https://indy-systems.imgix.net/kul88syitbqt0zjmrf7wcxsg9d6s?fit=crop&w=400&h=600&fm=jpeg&auto=format,compress",
+    "imdb": "https://www.imdb.com/title/tt36415529/",
+    "rating": 7.1
+  },
+  {
+    "title": "Minotaur",
+    "start": "2026-12-07T13:35:00-08:00",
+    "theater": "Living Room Theaters",
+    "url": "https://pdx.livingroomtheaters.com/movie/minotaur",
+    "poster": "https://indy-systems.imgix.net/johkr2sx1ivmyrg5dd7f75gmm1ov?fit=crop&w=400&h=600&fm=jpeg&auto=format,compress",
+    "imdb": "https://www.imdb.com/title/tt37118301/",
+    "rating": 7.6
+  },
+  {
+    "title": "Josephine",
+    "start": "2026-12-07T14:05:00-08:00",
+    "theater": "Living Room Theaters",
+    "url": "https://pdx.livingroomtheaters.com/movie/josephine",
+    "poster": "https://indy-systems.imgix.net/84w0cai16mlxgitq4r1elh6ltqs5?fit=crop&w=400&h=600&fm=jpeg&auto=format,compress",
+    "imdb": null,
+    "rating": null
+  },
+  {
+    "title": "Elsinore",
+    "start": "2026-12-07T14:20:00-08:00",
+    "theater": "Living Room Theaters",
+    "url": "https://pdx.livingroomtheaters.com/movie/elsinore",
+    "poster": "https://indy-systems.imgix.net/ua58lul68xcjf72eh0mxoipuhnav?fit=crop&w=400&h=600&fm=jpeg&auto=format,compress",
+    "imdb": "https://www.imdb.com/title/tt37363222/",
+    "rating": 7.8
+  },
+  {
+    "title": "Wild Horse Nine",
+    "start": "2026-12-07T14:30:00-08:00",
+    "theater": "Living Room Theaters",
+    "url": "https://pdx.livingroomtheaters.com/movie/wild-horse-nine",
+    "poster": "https://indy-systems.imgix.net/wsf7pzfjcfanco8l29kc2olpv2i5?fit=crop&w=400&h=600&fm=jpeg&auto=format,compress",
+    "imdb": "https://www.imdb.com/title/tt15799564/",
+    "rating": 8.1
+  },
+  {
+    "title": "YOU CAN SEE EVERYTHING",
+    "start": "2026-12-07T15:00:00-08:00",
+    "theater": "Laurelhurst Theater",
+    "url": "https://app.formovietickets.com/?id=laurelhurst&rtn=3677",
+    "poster": "https://app.formovietickets.com/schedules/graphics/7A97023B70B861C598949CD85CAA7D8C550B66215206E416B8428912FB1664CA_200_300_85.jpg",
+    "imdb": "https://www.imdb.com/title/tt45368240/",
+    "rating": 8.8
+  },
+  {
     "title": "HEXED",
     "start": "2026-12-07T15:00:00-08:00",
     "theater": "Studio One",
@@ -4282,6 +4660,15 @@
     "poster": "https://app.formovietickets.com/schedules/graphics/F26F82AD52BE533770B6ADF4572B8AF991CA2420995DB39D0A723AC489574ED0_200_300_85.jpg",
     "imdb": "https://www.imdb.com/title/tt38077943/",
     "rating": 6.7
+  },
+  {
+    "title": "ELSINORE",
+    "start": "2026-12-07T15:15:00-08:00",
+    "theater": "Laurelhurst Theater",
+    "url": "https://app.formovietickets.com/?id=laurelhurst&rtn=3677",
+    "poster": "https://app.formovietickets.com/schedules/graphics/6406B3034CD3C81A6264DB530D24507F28A7392F94138D94E24C4B55F696D283_200_300_85.jpg",
+    "imdb": "https://www.imdb.com/title/tt37363222/",
+    "rating": 7.8
   },
   {
     "title": "FOCKER IN LAW",
@@ -4293,6 +4680,15 @@
     "rating": 6.3
   },
   {
+    "title": "Wildwood",
+    "start": "2026-12-07T15:20:00-08:00",
+    "theater": "Living Room Theaters",
+    "url": "https://pdx.livingroomtheaters.com/movie/wildwood",
+    "poster": "https://indy-systems.imgix.net/nn9pf8dq1oivvs27l4mwcf21ei9a?fit=crop&w=400&h=600&fm=jpeg&auto=format,compress",
+    "imdb": "https://www.imdb.com/title/tt2056785/",
+    "rating": 8.6
+  },
+  {
     "title": "I PLAY ROCKY",
     "start": "2026-12-07T15:25:00-08:00",
     "theater": "Studio One",
@@ -4300,6 +4696,15 @@
     "poster": "https://app.formovietickets.com/schedules/graphics/4425AE8612FD021BF68F6E354B78669ED18BB3EB8050F468490F8489BABC0CC0_200_300_85.jpg",
     "imdb": "https://www.imdb.com/title/tt11995650/",
     "rating": 8.2
+  },
+  {
+    "title": "BEHEMOTH",
+    "start": "2026-12-07T15:30:00-08:00",
+    "theater": "Laurelhurst Theater",
+    "url": "https://app.formovietickets.com/?id=laurelhurst&rtn=3677",
+    "poster": "https://app.formovietickets.com/schedules/graphics/5AD5862CF33873594F9B941894A9B610A8E647750ED50A13CAF799DA80B1063E_200_300_85.jpg",
+    "imdb": "https://www.imdb.com/title/tt36415529/",
+    "rating": 7.1
   },
   {
     "title": "WILDWOOD",
@@ -4315,9 +4720,27 @@
     "start": "2026-12-07T15:45:00-08:00",
     "theater": "Cinema 21",
     "url": "https://www.cinema21.com/movie/behemoth",
-    "poster": "https://cdn.uswest.veezi.com/Media/data/v2/get/k1t9gykph5aa9ybg4pdrtkgcx8/0000009459",
+    "poster": "https://img.vwassets.com/cinema21.com/vertical_b53c1b18-b3ea-428d-a61f-5d707c1286de.jpg",
     "imdb": "https://www.imdb.com/title/tt36415529/",
-    "rating": 7.2
+    "rating": 7.1
+  },
+  {
+    "title": "RAY GUNN",
+    "start": "2026-12-07T15:45:00-08:00",
+    "theater": "Laurelhurst Theater",
+    "url": "https://app.formovietickets.com/?id=laurelhurst&rtn=3677",
+    "poster": "https://app.formovietickets.com/schedules/graphics/62A5A791572FE2219CF0A106C5CDDFE5418F048675EA597CD1BE098ECE3DBC15_200_300_85.jpg",
+    "imdb": "https://www.imdb.com/title/tt18270542/",
+    "rating": 7.5
+  },
+  {
+    "title": "Behemoth!",
+    "start": "2026-12-07T15:50:00-08:00",
+    "theater": "Living Room Theaters",
+    "url": "https://pdx.livingroomtheaters.com/movie/behemoth",
+    "poster": "https://indy-systems.imgix.net/kul88syitbqt0zjmrf7wcxsg9d6s?fit=crop&w=400&h=600&fm=jpeg&auto=format,compress",
+    "imdb": "https://www.imdb.com/title/tt36415529/",
+    "rating": 7.1
   },
   {
     "title": "RAY GUNN",
@@ -4374,12 +4797,30 @@
     "rating": 8.1
   },
   {
+    "title": "Paper Tiger",
+    "start": "2026-12-07T16:20:00-08:00",
+    "theater": "Living Room Theaters",
+    "url": "https://pdx.livingroomtheaters.com/movie/paper-tiger",
+    "poster": "https://indy-systems.imgix.net/p10al13vei9xgnoyedyfbmkan5ha?fit=crop&w=400&h=600&fm=jpeg&auto=format,compress",
+    "imdb": "https://www.imdb.com/title/tt34385689/",
+    "rating": 7.0
+  },
+  {
     "title": "STAR TREK: FIRST CONTACT",
     "start": "2026-12-07T16:30:00-08:00",
     "theater": "Academy Theater",
     "url": "https://app.formovietickets.com/?id=academytheater&rtn=862660",
     "poster": "https://app.formovietickets.com/schedules/graphics/F8F4AB9D3C4CE8EE09E2603B018D057404973BF4A88960C33E7E5C474E43780D_200_300_85.jpg",
     "imdb": "https://www.imdb.com/title/tt0117731/",
+    "rating": 7.6
+  },
+  {
+    "title": "Minotaur",
+    "start": "2026-12-07T16:30:00-08:00",
+    "theater": "Living Room Theaters",
+    "url": "https://pdx.livingroomtheaters.com/movie/minotaur",
+    "poster": "https://indy-systems.imgix.net/johkr2sx1ivmyrg5dd7f75gmm1ov?fit=crop&w=400&h=600&fm=jpeg&auto=format,compress",
+    "imdb": "https://www.imdb.com/title/tt37118301/",
     "rating": 7.6
   },
   {
@@ -4390,6 +4831,15 @@
     "poster": "https://indy-systems.imgix.net/fmqbckmamoddweyibx7ybxinevgl?fit=crop&w=400&h=600&fm=jpeg&auto=format,compress",
     "imdb": "https://www.imdb.com/title/tt15095848/",
     "rating": 6.9
+  },
+  {
+    "title": "Elsinore",
+    "start": "2026-12-07T16:40:00-08:00",
+    "theater": "Living Room Theaters",
+    "url": "https://pdx.livingroomtheaters.com/movie/elsinore",
+    "poster": "https://indy-systems.imgix.net/ua58lul68xcjf72eh0mxoipuhnav?fit=crop&w=400&h=600&fm=jpeg&auto=format,compress",
+    "imdb": "https://www.imdb.com/title/tt37363222/",
+    "rating": 7.8
   },
   {
     "title": "ELSINORE",
@@ -4408,6 +4858,15 @@
     "poster": "https://indy-systems.imgix.net/2jo8o7hv6hmm307al4rx3j0y6uwu?fit=crop&w=400&h=600&fm=jpeg&auto=format,compress",
     "imdb": "https://www.imdb.com/title/tt0097958/",
     "rating": 7.5
+  },
+  {
+    "title": "Wild Horse Nine",
+    "start": "2026-12-07T17:00:00-08:00",
+    "theater": "Living Room Theaters",
+    "url": "https://pdx.livingroomtheaters.com/movie/wild-horse-nine",
+    "poster": "https://indy-systems.imgix.net/wsf7pzfjcfanco8l29kc2olpv2i5?fit=crop&w=400&h=600&fm=jpeg&auto=format,compress",
+    "imdb": "https://www.imdb.com/title/tt15799564/",
+    "rating": 8.1
   },
   {
     "title": "I PLAY ROCKY",
@@ -4434,7 +4893,7 @@
     "url": "https://app.formovietickets.com/?id=studioone&rtn=895645",
     "poster": "https://app.formovietickets.com/schedules/graphics/C0E48E66DFBA42C29E8F690F32B98D780C21D24E2BA4F1D5CB5D41E26F341949_200_300_85.jpg",
     "imdb": "https://www.imdb.com/title/tt32558705/",
-    "rating": 7.5
+    "rating": 7.4
   },
   {
     "title": "RAY GUNN",
@@ -4464,6 +4923,42 @@
     "rating": 6.3
   },
   {
+    "title": "ELSINORE",
+    "start": "2026-12-07T18:15:00-08:00",
+    "theater": "Laurelhurst Theater",
+    "url": "https://app.formovietickets.com/?id=laurelhurst&rtn=3677",
+    "poster": "https://app.formovietickets.com/schedules/graphics/6406B3034CD3C81A6264DB530D24507F28A7392F94138D94E24C4B55F696D283_200_300_85.jpg",
+    "imdb": "https://www.imdb.com/title/tt37363222/",
+    "rating": 7.8
+  },
+  {
+    "title": "Wildwood",
+    "start": "2026-12-07T18:15:00-08:00",
+    "theater": "Living Room Theaters",
+    "url": "https://pdx.livingroomtheaters.com/movie/wildwood",
+    "poster": "https://indy-systems.imgix.net/nn9pf8dq1oivvs27l4mwcf21ei9a?fit=crop&w=400&h=600&fm=jpeg&auto=format,compress",
+    "imdb": "https://www.imdb.com/title/tt2056785/",
+    "rating": 8.6
+  },
+  {
+    "title": "WILDWOOD",
+    "start": "2026-12-07T18:30:00-08:00",
+    "theater": "Laurelhurst Theater",
+    "url": "https://app.formovietickets.com/?id=laurelhurst&rtn=3677",
+    "poster": "https://app.formovietickets.com/schedules/graphics/973EFC45DFE2F07EB4E70D4C835010018611C4E6A3200087D820FEC10C3FBEC4_200_300_85.jpg",
+    "imdb": "https://www.imdb.com/title/tt2056785/",
+    "rating": 8.6
+  },
+  {
+    "title": "Behemoth!",
+    "start": "2026-12-07T18:30:00-08:00",
+    "theater": "Living Room Theaters",
+    "url": "https://pdx.livingroomtheaters.com/movie/behemoth",
+    "poster": "https://indy-systems.imgix.net/kul88syitbqt0zjmrf7wcxsg9d6s?fit=crop&w=400&h=600&fm=jpeg&auto=format,compress",
+    "imdb": "https://www.imdb.com/title/tt36415529/",
+    "rating": 7.1
+  },
+  {
     "title": "YOU CAN SEE EVERYTHING",
     "start": "2026-12-07T18:30:00-08:00",
     "theater": "Studio One",
@@ -4477,9 +4972,27 @@
     "start": "2026-12-07T18:45:00-08:00",
     "theater": "Cinema 21",
     "url": "https://www.cinema21.com/movie/behemoth",
-    "poster": "https://cdn.uswest.veezi.com/Media/data/v2/get/k1t9gykph5aa9ybg4pdrtkgcx8/0000009459",
+    "poster": "https://img.vwassets.com/cinema21.com/vertical_b53c1b18-b3ea-428d-a61f-5d707c1286de.jpg",
     "imdb": "https://www.imdb.com/title/tt36415529/",
-    "rating": 7.2
+    "rating": 7.1
+  },
+  {
+    "title": "RAY GUNN",
+    "start": "2026-12-07T18:45:00-08:00",
+    "theater": "Laurelhurst Theater",
+    "url": "https://app.formovietickets.com/?id=laurelhurst&rtn=3677",
+    "poster": "https://app.formovietickets.com/schedules/graphics/62A5A791572FE2219CF0A106C5CDDFE5418F048675EA597CD1BE098ECE3DBC15_200_300_85.jpg",
+    "imdb": "https://www.imdb.com/title/tt18270542/",
+    "rating": 7.5
+  },
+  {
+    "title": "Minotaur",
+    "start": "2026-12-07T18:45:00-08:00",
+    "theater": "Living Room Theaters",
+    "url": "https://pdx.livingroomtheaters.com/movie/minotaur",
+    "poster": "https://indy-systems.imgix.net/johkr2sx1ivmyrg5dd7f75gmm1ov?fit=crop&w=400&h=600&fm=jpeg&auto=format,compress",
+    "imdb": "https://www.imdb.com/title/tt37118301/",
+    "rating": 7.6
   },
   {
     "title": "VIOLENT NIGHT 2",
@@ -4534,6 +5047,24 @@
     "poster": "https://i0.wp.com/hollywoodtheatre.org/wp-content/uploads/2026/10/wild-horse-nine1.jpg?fit=1280%2C683&ssl=1",
     "imdb": "https://www.imdb.com/title/tt15799564/",
     "rating": 8.1
+  },
+  {
+    "title": "BEHEMOTH",
+    "start": "2026-12-07T19:00:00-08:00",
+    "theater": "Laurelhurst Theater",
+    "url": "https://app.formovietickets.com/?id=laurelhurst&rtn=3677",
+    "poster": "https://app.formovietickets.com/schedules/graphics/5AD5862CF33873594F9B941894A9B610A8E647750ED50A13CAF799DA80B1063E_200_300_85.jpg",
+    "imdb": "https://www.imdb.com/title/tt36415529/",
+    "rating": 7.1
+  },
+  {
+    "title": "Elsinore",
+    "start": "2026-12-07T19:00:00-08:00",
+    "theater": "Living Room Theaters",
+    "url": "https://pdx.livingroomtheaters.com/movie/elsinore",
+    "poster": "https://indy-systems.imgix.net/ua58lul68xcjf72eh0mxoipuhnav?fit=crop&w=400&h=600&fm=jpeg&auto=format,compress",
+    "imdb": "https://www.imdb.com/title/tt37363222/",
+    "rating": 7.8
   },
   {
     "title": "ELSINORE",
@@ -4609,6 +5140,15 @@
   },
   {
     "title": "Wild Horse Nine",
+    "start": "2026-12-07T19:30:00-08:00",
+    "theater": "Living Room Theaters",
+    "url": "https://pdx.livingroomtheaters.com/movie/wild-horse-nine",
+    "poster": "https://indy-systems.imgix.net/wsf7pzfjcfanco8l29kc2olpv2i5?fit=crop&w=400&h=600&fm=jpeg&auto=format,compress",
+    "imdb": "https://www.imdb.com/title/tt15799564/",
+    "rating": 8.1
+  },
+  {
+    "title": "Wild Horse Nine",
     "start": "2026-12-07T19:45:00-08:00",
     "theater": "St. Johns Cinema",
     "url": "https://ticketing.useast.veezi.com/purchase/19861?siteToken=wa27tvhkay8eqf8wswr30vk6xg",
@@ -4668,7 +5208,7 @@
     "url": "https://app.formovietickets.com/?id=studioone&rtn=895645",
     "poster": "https://app.formovietickets.com/schedules/graphics/C0E48E66DFBA42C29E8F690F32B98D780C21D24E2BA4F1D5CB5D41E26F341949_200_300_85.jpg",
     "imdb": "https://www.imdb.com/title/tt32558705/",
-    "rating": 7.5
+    "rating": 7.4
   },
   {
     "title": "Black Christmas",
@@ -4689,11 +5229,56 @@
     "rating": null
   },
   {
+    "title": "The Only Living Pickpocket In New York",
+    "start": "2026-12-08T11:45:00-08:00",
+    "theater": "Living Room Theaters",
+    "url": "https://pdx.livingroomtheaters.com/movie/the-only-living-pickpocket-in-new-york",
+    "poster": "https://indy-systems.imgix.net/cc68fqmdn3ao8pqh94wr0zxinbg1?fit=crop&w=400&h=600&fm=jpeg&auto=format,compress",
+    "imdb": "https://www.imdb.com/title/tt36482679/",
+    "rating": 7.3
+  },
+  {
+    "title": "Paper Tiger",
+    "start": "2026-12-08T11:50:00-08:00",
+    "theater": "Living Room Theaters",
+    "url": "https://pdx.livingroomtheaters.com/movie/paper-tiger",
+    "poster": "https://indy-systems.imgix.net/p10al13vei9xgnoyedyfbmkan5ha?fit=crop&w=400&h=600&fm=jpeg&auto=format,compress",
+    "imdb": "https://www.imdb.com/title/tt34385689/",
+    "rating": 7.0
+  },
+  {
+    "title": "Elsinore",
+    "start": "2026-12-08T12:00:00-08:00",
+    "theater": "Living Room Theaters",
+    "url": "https://pdx.livingroomtheaters.com/movie/elsinore",
+    "poster": "https://indy-systems.imgix.net/ua58lul68xcjf72eh0mxoipuhnav?fit=crop&w=400&h=600&fm=jpeg&auto=format,compress",
+    "imdb": "https://www.imdb.com/title/tt37363222/",
+    "rating": 7.8
+  },
+  {
+    "title": "Wild Horse Nine",
+    "start": "2026-12-08T12:00:00-08:00",
+    "theater": "Living Room Theaters",
+    "url": "https://pdx.livingroomtheaters.com/movie/wild-horse-nine",
+    "poster": "https://indy-systems.imgix.net/wsf7pzfjcfanco8l29kc2olpv2i5?fit=crop&w=400&h=600&fm=jpeg&auto=format,compress",
+    "imdb": "https://www.imdb.com/title/tt15799564/",
+    "rating": 8.1
+  },
+  {
     "title": "WILDWOOD",
     "start": "2026-12-08T12:30:00-08:00",
     "theater": "Academy Theater",
     "url": "https://app.formovietickets.com/?id=academytheater&rtn=862660",
     "poster": "https://app.formovietickets.com/schedules/graphics/973EFC45DFE2F07EB4E70D4C835010018611C4E6A3200087D820FEC10C3FBEC4_200_300_85.jpg",
+    "imdb": "https://www.imdb.com/title/tt2056785/",
+    "rating": 8.6
+  },
+  {
+    "title": "Wildwood",
+    "start": "2026-12-08T12:30:00-08:00",
+    "theater": "Living Room Theaters",
+    "url": "https://pdx.livingroomtheaters.com/movie/wildwood",
+    "poster": "https://indy-systems.imgix.net/nn9pf8dq1oivvs27l4mwcf21ei9a?fit=crop&w=400&h=600&fm=jpeg&auto=format,compress",
     "imdb": "https://www.imdb.com/title/tt2056785/",
     "rating": 8.6
   },
@@ -4716,6 +5301,60 @@
     "rating": 8.2
   },
   {
+    "title": "Behemoth!",
+    "start": "2026-12-08T13:00:00-08:00",
+    "theater": "Living Room Theaters",
+    "url": "https://pdx.livingroomtheaters.com/movie/behemoth",
+    "poster": "https://indy-systems.imgix.net/kul88syitbqt0zjmrf7wcxsg9d6s?fit=crop&w=400&h=600&fm=jpeg&auto=format,compress",
+    "imdb": "https://www.imdb.com/title/tt36415529/",
+    "rating": 7.1
+  },
+  {
+    "title": "Minotaur",
+    "start": "2026-12-08T13:35:00-08:00",
+    "theater": "Living Room Theaters",
+    "url": "https://pdx.livingroomtheaters.com/movie/minotaur",
+    "poster": "https://indy-systems.imgix.net/johkr2sx1ivmyrg5dd7f75gmm1ov?fit=crop&w=400&h=600&fm=jpeg&auto=format,compress",
+    "imdb": "https://www.imdb.com/title/tt37118301/",
+    "rating": 7.6
+  },
+  {
+    "title": "Josephine",
+    "start": "2026-12-08T14:05:00-08:00",
+    "theater": "Living Room Theaters",
+    "url": "https://pdx.livingroomtheaters.com/movie/josephine",
+    "poster": "https://indy-systems.imgix.net/84w0cai16mlxgitq4r1elh6ltqs5?fit=crop&w=400&h=600&fm=jpeg&auto=format,compress",
+    "imdb": null,
+    "rating": null
+  },
+  {
+    "title": "Elsinore",
+    "start": "2026-12-08T14:20:00-08:00",
+    "theater": "Living Room Theaters",
+    "url": "https://pdx.livingroomtheaters.com/movie/elsinore",
+    "poster": "https://indy-systems.imgix.net/ua58lul68xcjf72eh0mxoipuhnav?fit=crop&w=400&h=600&fm=jpeg&auto=format,compress",
+    "imdb": "https://www.imdb.com/title/tt37363222/",
+    "rating": 7.8
+  },
+  {
+    "title": "Wild Horse Nine",
+    "start": "2026-12-08T14:30:00-08:00",
+    "theater": "Living Room Theaters",
+    "url": "https://pdx.livingroomtheaters.com/movie/wild-horse-nine",
+    "poster": "https://indy-systems.imgix.net/wsf7pzfjcfanco8l29kc2olpv2i5?fit=crop&w=400&h=600&fm=jpeg&auto=format,compress",
+    "imdb": "https://www.imdb.com/title/tt15799564/",
+    "rating": 8.1
+  },
+  {
+    "title": "YOU CAN SEE EVERYTHING",
+    "start": "2026-12-08T15:00:00-08:00",
+    "theater": "Laurelhurst Theater",
+    "url": "https://app.formovietickets.com/?id=laurelhurst&rtn=3677",
+    "poster": "https://app.formovietickets.com/schedules/graphics/7A97023B70B861C598949CD85CAA7D8C550B66215206E416B8428912FB1664CA_200_300_85.jpg",
+    "imdb": "https://www.imdb.com/title/tt45368240/",
+    "rating": 8.8
+  },
+  {
     "title": "HEXED",
     "start": "2026-12-08T15:00:00-08:00",
     "theater": "Studio One",
@@ -4723,6 +5362,15 @@
     "poster": "https://app.formovietickets.com/schedules/graphics/F26F82AD52BE533770B6ADF4572B8AF991CA2420995DB39D0A723AC489574ED0_200_300_85.jpg",
     "imdb": "https://www.imdb.com/title/tt38077943/",
     "rating": 6.7
+  },
+  {
+    "title": "ELSINORE",
+    "start": "2026-12-08T15:15:00-08:00",
+    "theater": "Laurelhurst Theater",
+    "url": "https://app.formovietickets.com/?id=laurelhurst&rtn=3677",
+    "poster": "https://app.formovietickets.com/schedules/graphics/6406B3034CD3C81A6264DB530D24507F28A7392F94138D94E24C4B55F696D283_200_300_85.jpg",
+    "imdb": "https://www.imdb.com/title/tt37363222/",
+    "rating": 7.8
   },
   {
     "title": "FOCKER IN LAW",
@@ -4734,6 +5382,15 @@
     "rating": 6.3
   },
   {
+    "title": "Wildwood",
+    "start": "2026-12-08T15:20:00-08:00",
+    "theater": "Living Room Theaters",
+    "url": "https://pdx.livingroomtheaters.com/movie/wildwood",
+    "poster": "https://indy-systems.imgix.net/nn9pf8dq1oivvs27l4mwcf21ei9a?fit=crop&w=400&h=600&fm=jpeg&auto=format,compress",
+    "imdb": "https://www.imdb.com/title/tt2056785/",
+    "rating": 8.6
+  },
+  {
     "title": "I PLAY ROCKY",
     "start": "2026-12-08T15:25:00-08:00",
     "theater": "Studio One",
@@ -4741,6 +5398,15 @@
     "poster": "https://app.formovietickets.com/schedules/graphics/4425AE8612FD021BF68F6E354B78669ED18BB3EB8050F468490F8489BABC0CC0_200_300_85.jpg",
     "imdb": "https://www.imdb.com/title/tt11995650/",
     "rating": 8.2
+  },
+  {
+    "title": "BEHEMOTH",
+    "start": "2026-12-08T15:30:00-08:00",
+    "theater": "Laurelhurst Theater",
+    "url": "https://app.formovietickets.com/?id=laurelhurst&rtn=3677",
+    "poster": "https://app.formovietickets.com/schedules/graphics/5AD5862CF33873594F9B941894A9B610A8E647750ED50A13CAF799DA80B1063E_200_300_85.jpg",
+    "imdb": "https://www.imdb.com/title/tt36415529/",
+    "rating": 7.1
   },
   {
     "title": "WILDWOOD",
@@ -4756,9 +5422,27 @@
     "start": "2026-12-08T15:45:00-08:00",
     "theater": "Cinema 21",
     "url": "https://www.cinema21.com/movie/behemoth",
-    "poster": "https://cdn.uswest.veezi.com/Media/data/v2/get/k1t9gykph5aa9ybg4pdrtkgcx8/0000009459",
+    "poster": "https://img.vwassets.com/cinema21.com/vertical_b53c1b18-b3ea-428d-a61f-5d707c1286de.jpg",
     "imdb": "https://www.imdb.com/title/tt36415529/",
-    "rating": 7.2
+    "rating": 7.1
+  },
+  {
+    "title": "RAY GUNN",
+    "start": "2026-12-08T15:45:00-08:00",
+    "theater": "Laurelhurst Theater",
+    "url": "https://app.formovietickets.com/?id=laurelhurst&rtn=3677",
+    "poster": "https://app.formovietickets.com/schedules/graphics/62A5A791572FE2219CF0A106C5CDDFE5418F048675EA597CD1BE098ECE3DBC15_200_300_85.jpg",
+    "imdb": "https://www.imdb.com/title/tt18270542/",
+    "rating": 7.5
+  },
+  {
+    "title": "Behemoth!",
+    "start": "2026-12-08T15:50:00-08:00",
+    "theater": "Living Room Theaters",
+    "url": "https://pdx.livingroomtheaters.com/movie/behemoth",
+    "poster": "https://indy-systems.imgix.net/kul88syitbqt0zjmrf7wcxsg9d6s?fit=crop&w=400&h=600&fm=jpeg&auto=format,compress",
+    "imdb": "https://www.imdb.com/title/tt36415529/",
+    "rating": 7.1
   },
   {
     "title": "RAY GUNN",
@@ -4824,6 +5508,15 @@
     "rating": 8.1
   },
   {
+    "title": "Paper Tiger",
+    "start": "2026-12-08T16:20:00-08:00",
+    "theater": "Living Room Theaters",
+    "url": "https://pdx.livingroomtheaters.com/movie/paper-tiger",
+    "poster": "https://indy-systems.imgix.net/p10al13vei9xgnoyedyfbmkan5ha?fit=crop&w=400&h=600&fm=jpeg&auto=format,compress",
+    "imdb": "https://www.imdb.com/title/tt34385689/",
+    "rating": 7.0
+  },
+  {
     "title": "LARS AND THE REAL GIRL (2007)",
     "start": "2026-12-08T16:30:00-08:00",
     "theater": "Academy Theater",
@@ -4831,6 +5524,24 @@
     "poster": "https://m.media-amazon.com/images/M/MV5BZThiOTA4N2UtNzJiYS00MDI0LWI3OWItYzYxYzU3M2YwM2M4XkEyXkFqcGc@._V1_QL75_UX190_.jpg",
     "imdb": "https://www.imdb.com/title/tt0805564/",
     "rating": 7.3
+  },
+  {
+    "title": "Minotaur",
+    "start": "2026-12-08T16:30:00-08:00",
+    "theater": "Living Room Theaters",
+    "url": "https://pdx.livingroomtheaters.com/movie/minotaur",
+    "poster": "https://indy-systems.imgix.net/johkr2sx1ivmyrg5dd7f75gmm1ov?fit=crop&w=400&h=600&fm=jpeg&auto=format,compress",
+    "imdb": "https://www.imdb.com/title/tt37118301/",
+    "rating": 7.6
+  },
+  {
+    "title": "Elsinore",
+    "start": "2026-12-08T16:40:00-08:00",
+    "theater": "Living Room Theaters",
+    "url": "https://pdx.livingroomtheaters.com/movie/elsinore",
+    "poster": "https://indy-systems.imgix.net/ua58lul68xcjf72eh0mxoipuhnav?fit=crop&w=400&h=600&fm=jpeg&auto=format,compress",
+    "imdb": "https://www.imdb.com/title/tt37363222/",
+    "rating": 7.8
   },
   {
     "title": "ELSINORE",
@@ -4851,6 +5562,15 @@
     "rating": 7.8
   },
   {
+    "title": "Wild Horse Nine",
+    "start": "2026-12-08T17:00:00-08:00",
+    "theater": "Living Room Theaters",
+    "url": "https://pdx.livingroomtheaters.com/movie/wild-horse-nine",
+    "poster": "https://indy-systems.imgix.net/wsf7pzfjcfanco8l29kc2olpv2i5?fit=crop&w=400&h=600&fm=jpeg&auto=format,compress",
+    "imdb": "https://www.imdb.com/title/tt15799564/",
+    "rating": 8.1
+  },
+  {
     "title": "THE POLAR EXPRESS",
     "start": "2026-12-08T17:10:00-08:00",
     "theater": "Kiggins Theatre",
@@ -4858,15 +5578,6 @@
     "poster": "https://indy-systems.imgix.net/8b6em7xaqd2enb5eofct8vtondiw?fit=crop&w=400&h=600&fm=jpeg&auto=format,compress",
     "imdb": "https://www.imdb.com/title/tt0338348/",
     "rating": 6.6
-  },
-  {
-    "title": "I PLAY ROCKY",
-    "start": "2026-12-08T17:20:00-08:00",
-    "theater": "Studio One",
-    "url": "https://app.formovietickets.com/?id=studioone&rtn=895645",
-    "poster": "https://app.formovietickets.com/schedules/graphics/4425AE8612FD021BF68F6E354B78669ED18BB3EB8050F468490F8489BABC0CC0_200_300_85.jpg",
-    "imdb": "https://www.imdb.com/title/tt11995650/",
-    "rating": 8.2
   },
   {
     "title": "HEXED",
@@ -4884,7 +5595,7 @@
     "url": "https://app.formovietickets.com/?id=studioone&rtn=895645",
     "poster": "https://app.formovietickets.com/schedules/graphics/C0E48E66DFBA42C29E8F690F32B98D780C21D24E2BA4F1D5CB5D41E26F341949_200_300_85.jpg",
     "imdb": "https://www.imdb.com/title/tt32558705/",
-    "rating": 7.5
+    "rating": 7.4
   },
   {
     "title": "Fly Fusion\u2019s Trout Tour",
@@ -4914,6 +5625,24 @@
     "rating": 6.3
   },
   {
+    "title": "ELSINORE",
+    "start": "2026-12-08T18:15:00-08:00",
+    "theater": "Laurelhurst Theater",
+    "url": "https://app.formovietickets.com/?id=laurelhurst&rtn=3677",
+    "poster": "https://app.formovietickets.com/schedules/graphics/6406B3034CD3C81A6264DB530D24507F28A7392F94138D94E24C4B55F696D283_200_300_85.jpg",
+    "imdb": "https://www.imdb.com/title/tt37363222/",
+    "rating": 7.8
+  },
+  {
+    "title": "Wildwood",
+    "start": "2026-12-08T18:15:00-08:00",
+    "theater": "Living Room Theaters",
+    "url": "https://pdx.livingroomtheaters.com/movie/wildwood",
+    "poster": "https://indy-systems.imgix.net/nn9pf8dq1oivvs27l4mwcf21ei9a?fit=crop&w=400&h=600&fm=jpeg&auto=format,compress",
+    "imdb": "https://www.imdb.com/title/tt2056785/",
+    "rating": 8.6
+  },
+  {
     "title": "Why Pee Wee\u2019s Big Adventure Matters",
     "start": "2026-12-08T18:30:00-08:00",
     "theater": "Hollywood Theatre",
@@ -4921,6 +5650,24 @@
     "poster": "https://i0.wp.com/hollywoodtheatre.org/wp-content/uploads/2026/11/PEE_WEE.jpg?fit=960%2C540&ssl=1",
     "imdb": null,
     "rating": null
+  },
+  {
+    "title": "WILDWOOD",
+    "start": "2026-12-08T18:30:00-08:00",
+    "theater": "Laurelhurst Theater",
+    "url": "https://app.formovietickets.com/?id=laurelhurst&rtn=3677",
+    "poster": "https://app.formovietickets.com/schedules/graphics/973EFC45DFE2F07EB4E70D4C835010018611C4E6A3200087D820FEC10C3FBEC4_200_300_85.jpg",
+    "imdb": "https://www.imdb.com/title/tt2056785/",
+    "rating": 8.6
+  },
+  {
+    "title": "Behemoth!",
+    "start": "2026-12-08T18:30:00-08:00",
+    "theater": "Living Room Theaters",
+    "url": "https://pdx.livingroomtheaters.com/movie/behemoth",
+    "poster": "https://indy-systems.imgix.net/kul88syitbqt0zjmrf7wcxsg9d6s?fit=crop&w=400&h=600&fm=jpeg&auto=format,compress",
+    "imdb": "https://www.imdb.com/title/tt36415529/",
+    "rating": 7.1
   },
   {
     "title": "Reel Science: Snail Hunters",
@@ -4945,9 +5692,27 @@
     "start": "2026-12-08T18:45:00-08:00",
     "theater": "Cinema 21",
     "url": "https://www.cinema21.com/movie/behemoth",
-    "poster": "https://cdn.uswest.veezi.com/Media/data/v2/get/k1t9gykph5aa9ybg4pdrtkgcx8/0000009459",
+    "poster": "https://img.vwassets.com/cinema21.com/vertical_b53c1b18-b3ea-428d-a61f-5d707c1286de.jpg",
     "imdb": "https://www.imdb.com/title/tt36415529/",
-    "rating": 7.2
+    "rating": 7.1
+  },
+  {
+    "title": "RAY GUNN",
+    "start": "2026-12-08T18:45:00-08:00",
+    "theater": "Laurelhurst Theater",
+    "url": "https://app.formovietickets.com/?id=laurelhurst&rtn=3677",
+    "poster": "https://app.formovietickets.com/schedules/graphics/62A5A791572FE2219CF0A106C5CDDFE5418F048675EA597CD1BE098ECE3DBC15_200_300_85.jpg",
+    "imdb": "https://www.imdb.com/title/tt18270542/",
+    "rating": 7.5
+  },
+  {
+    "title": "Minotaur",
+    "start": "2026-12-08T18:45:00-08:00",
+    "theater": "Living Room Theaters",
+    "url": "https://pdx.livingroomtheaters.com/movie/minotaur",
+    "poster": "https://indy-systems.imgix.net/johkr2sx1ivmyrg5dd7f75gmm1ov?fit=crop&w=400&h=600&fm=jpeg&auto=format,compress",
+    "imdb": "https://www.imdb.com/title/tt37118301/",
+    "rating": 7.6
   },
   {
     "title": "VIOLENT NIGHT 2",
@@ -4986,6 +5751,24 @@
     "rating": 8.1
   },
   {
+    "title": "BEHEMOTH",
+    "start": "2026-12-08T19:00:00-08:00",
+    "theater": "Laurelhurst Theater",
+    "url": "https://app.formovietickets.com/?id=laurelhurst&rtn=3677",
+    "poster": "https://app.formovietickets.com/schedules/graphics/5AD5862CF33873594F9B941894A9B610A8E647750ED50A13CAF799DA80B1063E_200_300_85.jpg",
+    "imdb": "https://www.imdb.com/title/tt36415529/",
+    "rating": 7.1
+  },
+  {
+    "title": "Elsinore",
+    "start": "2026-12-08T19:00:00-08:00",
+    "theater": "Living Room Theaters",
+    "url": "https://pdx.livingroomtheaters.com/movie/elsinore",
+    "poster": "https://indy-systems.imgix.net/ua58lul68xcjf72eh0mxoipuhnav?fit=crop&w=400&h=600&fm=jpeg&auto=format,compress",
+    "imdb": "https://www.imdb.com/title/tt37363222/",
+    "rating": 7.8
+  },
+  {
     "title": "ELSINORE",
     "start": "2026-12-08T19:00:00-08:00",
     "theater": "Moreland Theater",
@@ -5022,6 +5805,15 @@
     "rating": 7.8
   },
   {
+    "title": "Josephine",
+    "start": "2026-12-08T19:15:00-08:00",
+    "theater": "Living Room Theaters",
+    "url": "https://pdx.livingroomtheaters.com/movie/josephine",
+    "poster": "https://indy-systems.imgix.net/84w0cai16mlxgitq4r1elh6ltqs5?fit=crop&w=400&h=600&fm=jpeg&auto=format,compress",
+    "imdb": null,
+    "rating": null
+  },
+  {
     "title": "Wildwood",
     "start": "2026-12-08T19:15:00-08:00",
     "theater": "St. Johns Cinema",
@@ -5056,6 +5848,15 @@
     "poster": "https://indy-systems.imgix.net/fmqbckmamoddweyibx7ybxinevgl?fit=crop&w=400&h=600&fm=jpeg&auto=format,compress",
     "imdb": "https://www.imdb.com/title/tt15095848/",
     "rating": 6.9
+  },
+  {
+    "title": "Wild Horse Nine",
+    "start": "2026-12-08T19:30:00-08:00",
+    "theater": "Living Room Theaters",
+    "url": "https://pdx.livingroomtheaters.com/movie/wild-horse-nine",
+    "poster": "https://indy-systems.imgix.net/wsf7pzfjcfanco8l29kc2olpv2i5?fit=crop&w=400&h=600&fm=jpeg&auto=format,compress",
+    "imdb": "https://www.imdb.com/title/tt15799564/",
+    "rating": 8.1
   },
   {
     "title": "Wild Horse Nine",
@@ -5109,7 +5910,7 @@
     "url": "https://app.formovietickets.com/?id=studioone&rtn=895645",
     "poster": "https://app.formovietickets.com/schedules/graphics/C0E48E66DFBA42C29E8F690F32B98D780C21D24E2BA4F1D5CB5D41E26F341949_200_300_85.jpg",
     "imdb": "https://www.imdb.com/title/tt32558705/",
-    "rating": 7.5
+    "rating": 7.4
   },
   {
     "title": "VIOLENT NIGHT 2",
@@ -5121,11 +5922,47 @@
     "rating": null
   },
   {
+    "title": "The Only Living Pickpocket In New York",
+    "start": "2026-12-09T11:45:00-08:00",
+    "theater": "Living Room Theaters",
+    "url": "https://pdx.livingroomtheaters.com/movie/the-only-living-pickpocket-in-new-york",
+    "poster": "https://indy-systems.imgix.net/cc68fqmdn3ao8pqh94wr0zxinbg1?fit=crop&w=400&h=600&fm=jpeg&auto=format,compress",
+    "imdb": "https://www.imdb.com/title/tt36482679/",
+    "rating": 7.3
+  },
+  {
+    "title": "Elsinore",
+    "start": "2026-12-09T12:00:00-08:00",
+    "theater": "Living Room Theaters",
+    "url": "https://pdx.livingroomtheaters.com/movie/elsinore",
+    "poster": "https://indy-systems.imgix.net/ua58lul68xcjf72eh0mxoipuhnav?fit=crop&w=400&h=600&fm=jpeg&auto=format,compress",
+    "imdb": "https://www.imdb.com/title/tt37363222/",
+    "rating": 7.8
+  },
+  {
+    "title": "Wild Horse Nine",
+    "start": "2026-12-09T12:00:00-08:00",
+    "theater": "Living Room Theaters",
+    "url": "https://pdx.livingroomtheaters.com/movie/wild-horse-nine",
+    "poster": "https://indy-systems.imgix.net/wsf7pzfjcfanco8l29kc2olpv2i5?fit=crop&w=400&h=600&fm=jpeg&auto=format,compress",
+    "imdb": "https://www.imdb.com/title/tt15799564/",
+    "rating": 8.1
+  },
+  {
     "title": "WILDWOOD",
     "start": "2026-12-09T12:30:00-08:00",
     "theater": "Academy Theater",
     "url": "https://app.formovietickets.com/?id=academytheater&rtn=862660",
     "poster": "https://app.formovietickets.com/schedules/graphics/973EFC45DFE2F07EB4E70D4C835010018611C4E6A3200087D820FEC10C3FBEC4_200_300_85.jpg",
+    "imdb": "https://www.imdb.com/title/tt2056785/",
+    "rating": 8.6
+  },
+  {
+    "title": "Wildwood",
+    "start": "2026-12-09T12:30:00-08:00",
+    "theater": "Living Room Theaters",
+    "url": "https://pdx.livingroomtheaters.com/movie/wildwood",
+    "poster": "https://indy-systems.imgix.net/nn9pf8dq1oivvs27l4mwcf21ei9a?fit=crop&w=400&h=600&fm=jpeg&auto=format,compress",
     "imdb": "https://www.imdb.com/title/tt2056785/",
     "rating": 8.6
   },
@@ -5148,6 +5985,51 @@
     "rating": 7.6
   },
   {
+    "title": "Behemoth!",
+    "start": "2026-12-09T13:00:00-08:00",
+    "theater": "Living Room Theaters",
+    "url": "https://pdx.livingroomtheaters.com/movie/behemoth",
+    "poster": "https://indy-systems.imgix.net/kul88syitbqt0zjmrf7wcxsg9d6s?fit=crop&w=400&h=600&fm=jpeg&auto=format,compress",
+    "imdb": "https://www.imdb.com/title/tt36415529/",
+    "rating": 7.1
+  },
+  {
+    "title": "Minotaur",
+    "start": "2026-12-09T13:35:00-08:00",
+    "theater": "Living Room Theaters",
+    "url": "https://pdx.livingroomtheaters.com/movie/minotaur",
+    "poster": "https://indy-systems.imgix.net/johkr2sx1ivmyrg5dd7f75gmm1ov?fit=crop&w=400&h=600&fm=jpeg&auto=format,compress",
+    "imdb": "https://www.imdb.com/title/tt37118301/",
+    "rating": 7.6
+  },
+  {
+    "title": "Elsinore",
+    "start": "2026-12-09T14:20:00-08:00",
+    "theater": "Living Room Theaters",
+    "url": "https://pdx.livingroomtheaters.com/movie/elsinore",
+    "poster": "https://indy-systems.imgix.net/ua58lul68xcjf72eh0mxoipuhnav?fit=crop&w=400&h=600&fm=jpeg&auto=format,compress",
+    "imdb": "https://www.imdb.com/title/tt37363222/",
+    "rating": 7.8
+  },
+  {
+    "title": "Wild Horse Nine",
+    "start": "2026-12-09T14:30:00-08:00",
+    "theater": "Living Room Theaters",
+    "url": "https://pdx.livingroomtheaters.com/movie/wild-horse-nine",
+    "poster": "https://indy-systems.imgix.net/wsf7pzfjcfanco8l29kc2olpv2i5?fit=crop&w=400&h=600&fm=jpeg&auto=format,compress",
+    "imdb": "https://www.imdb.com/title/tt15799564/",
+    "rating": 8.1
+  },
+  {
+    "title": "YOU CAN SEE EVERYTHING (OPEN CAPTION)",
+    "start": "2026-12-09T15:00:00-08:00",
+    "theater": "Laurelhurst Theater",
+    "url": "https://app.formovietickets.com/?id=laurelhurst&rtn=3677",
+    "poster": "https://m.media-amazon.com/images/M/MV5BZDUwOWFlMWMtZjFkOC00YmE2LWI2MmUtNGFiMGE2MGUzZmNlXkEyXkFqcGc@._V1_QL75_UX190_.jpg",
+    "imdb": "https://www.imdb.com/title/tt45368240/",
+    "rating": 8.8
+  },
+  {
     "title": "HEXED",
     "start": "2026-12-09T15:00:00-08:00",
     "theater": "Studio One",
@@ -5157,6 +6039,15 @@
     "rating": 6.7
   },
   {
+    "title": "ELSINORE (OPEN CAPTION)",
+    "start": "2026-12-09T15:15:00-08:00",
+    "theater": "Laurelhurst Theater",
+    "url": "https://app.formovietickets.com/?id=laurelhurst&rtn=3677",
+    "poster": "https://m.media-amazon.com/images/M/MV5BNDczMTRhNTItOTlmOC00MmE2LWEzODMtNGViMDE3NWE1NDY0XkEyXkFqcGc@._V1_QL75_UX190_.jpg",
+    "imdb": "https://www.imdb.com/title/tt37363222/",
+    "rating": 7.8
+  },
+  {
     "title": "FOCKER IN LAW",
     "start": "2026-12-09T15:15:00-08:00",
     "theater": "Studio One",
@@ -5164,6 +6055,15 @@
     "poster": "https://app.formovietickets.com/schedules/graphics/4270FC5FA9B10F13DA539A295567A5B5D1B913E032CC89CDA062EAA575680D97_200_300_85.jpg",
     "imdb": "https://www.imdb.com/title/tt34966140/",
     "rating": 6.3
+  },
+  {
+    "title": "Wildwood",
+    "start": "2026-12-09T15:20:00-08:00",
+    "theater": "Living Room Theaters",
+    "url": "https://pdx.livingroomtheaters.com/movie/wildwood",
+    "poster": "https://indy-systems.imgix.net/nn9pf8dq1oivvs27l4mwcf21ei9a?fit=crop&w=400&h=600&fm=jpeg&auto=format,compress",
+    "imdb": "https://www.imdb.com/title/tt2056785/",
+    "rating": 8.6
   },
   {
     "title": "I PLAY ROCKY",
@@ -5184,6 +6084,15 @@
     "rating": 7.8
   },
   {
+    "title": "BEHEMOTH (OPEN CAPTION)",
+    "start": "2026-12-09T15:30:00-08:00",
+    "theater": "Laurelhurst Theater",
+    "url": "https://app.formovietickets.com/?id=laurelhurst&rtn=3677",
+    "poster": "https://m.media-amazon.com/images/M/MV5BMDMzOGVkMDktZDg3Zi00MDk2LWJjN2QtZjdmMTg3NDE0YjdlXkEyXkFqcGc@._V1_QL75_UX190_.jpg",
+    "imdb": "https://www.imdb.com/title/tt36415529/",
+    "rating": 7.1
+  },
+  {
     "title": "WILDWOOD",
     "start": "2026-12-09T15:40:00-08:00",
     "theater": "Studio One",
@@ -5197,9 +6106,27 @@
     "start": "2026-12-09T15:45:00-08:00",
     "theater": "Cinema 21",
     "url": "https://www.cinema21.com/movie/behemoth",
-    "poster": "https://cdn.uswest.veezi.com/Media/data/v2/get/k1t9gykph5aa9ybg4pdrtkgcx8/0000009459",
+    "poster": "https://img.vwassets.com/cinema21.com/vertical_b53c1b18-b3ea-428d-a61f-5d707c1286de.jpg",
     "imdb": "https://www.imdb.com/title/tt36415529/",
-    "rating": 7.2
+    "rating": 7.1
+  },
+  {
+    "title": "RAY GUNN (OPEN CAPTION)",
+    "start": "2026-12-09T15:45:00-08:00",
+    "theater": "Laurelhurst Theater",
+    "url": "https://app.formovietickets.com/?id=laurelhurst&rtn=3677",
+    "poster": "https://m.media-amazon.com/images/M/MV5BYWVjYTliYzQtNTNiMi00NGM2LTk4Y2UtOTNiN2I2ZWNjNTI4XkEyXkFqcGc@._V1_QL75_UX190_.jpg",
+    "imdb": "https://www.imdb.com/title/tt18270542/",
+    "rating": 7.5
+  },
+  {
+    "title": "Behemoth!",
+    "start": "2026-12-09T15:50:00-08:00",
+    "theater": "Living Room Theaters",
+    "url": "https://pdx.livingroomtheaters.com/movie/behemoth",
+    "poster": "https://indy-systems.imgix.net/kul88syitbqt0zjmrf7wcxsg9d6s?fit=crop&w=400&h=600&fm=jpeg&auto=format,compress",
+    "imdb": "https://www.imdb.com/title/tt36415529/",
+    "rating": 7.1
   },
   {
     "title": "RAY GUNN",
@@ -5256,6 +6183,15 @@
     "rating": 8.1
   },
   {
+    "title": "Paper Tiger",
+    "start": "2026-12-09T16:20:00-08:00",
+    "theater": "Living Room Theaters",
+    "url": "https://pdx.livingroomtheaters.com/movie/paper-tiger",
+    "poster": "https://indy-systems.imgix.net/p10al13vei9xgnoyedyfbmkan5ha?fit=crop&w=400&h=600&fm=jpeg&auto=format,compress",
+    "imdb": "https://www.imdb.com/title/tt34385689/",
+    "rating": 7.0
+  },
+  {
     "title": "LARS AND THE REAL GIRL (2007)",
     "start": "2026-12-09T16:30:00-08:00",
     "theater": "Academy Theater",
@@ -5265,12 +6201,30 @@
     "rating": 7.3
   },
   {
+    "title": "Minotaur",
+    "start": "2026-12-09T16:30:00-08:00",
+    "theater": "Living Room Theaters",
+    "url": "https://pdx.livingroomtheaters.com/movie/minotaur",
+    "poster": "https://indy-systems.imgix.net/johkr2sx1ivmyrg5dd7f75gmm1ov?fit=crop&w=400&h=600&fm=jpeg&auto=format,compress",
+    "imdb": "https://www.imdb.com/title/tt37118301/",
+    "rating": 7.6
+  },
+  {
     "title": "Home Alone",
     "start": "2026-12-09T16:40:00-08:00",
     "theater": "Cinemagic",
     "url": "https://tickets.thecinemagictheater.com/movie/home-alone-2",
     "poster": "https://indy-systems.imgix.net/f278mq1ao07mm3nt5wc9qn49vjsi?fit=crop&w=400&h=600&fm=jpeg&auto=format,compress",
     "imdb": "https://www.imdb.com/title/tt0099785/",
+    "rating": 7.8
+  },
+  {
+    "title": "Elsinore",
+    "start": "2026-12-09T16:40:00-08:00",
+    "theater": "Living Room Theaters",
+    "url": "https://pdx.livingroomtheaters.com/movie/elsinore",
+    "poster": "https://indy-systems.imgix.net/ua58lul68xcjf72eh0mxoipuhnav?fit=crop&w=400&h=600&fm=jpeg&auto=format,compress",
+    "imdb": "https://www.imdb.com/title/tt37363222/",
     "rating": 7.8
   },
   {
@@ -5290,6 +6244,15 @@
     "poster": "https://indy-systems.imgix.net/fmqbckmamoddweyibx7ybxinevgl?fit=crop&w=400&h=600&fm=jpeg&auto=format,compress",
     "imdb": "https://www.imdb.com/title/tt15095848/",
     "rating": 6.9
+  },
+  {
+    "title": "Wild Horse Nine",
+    "start": "2026-12-09T17:00:00-08:00",
+    "theater": "Living Room Theaters",
+    "url": "https://pdx.livingroomtheaters.com/movie/wild-horse-nine",
+    "poster": "https://indy-systems.imgix.net/wsf7pzfjcfanco8l29kc2olpv2i5?fit=crop&w=400&h=600&fm=jpeg&auto=format,compress",
+    "imdb": "https://www.imdb.com/title/tt15799564/",
+    "rating": 8.1
   },
   {
     "title": "I PLAY ROCKY",
@@ -5316,7 +6279,7 @@
     "url": "https://app.formovietickets.com/?id=studioone&rtn=895645",
     "poster": "https://app.formovietickets.com/schedules/graphics/C0E48E66DFBA42C29E8F690F32B98D780C21D24E2BA4F1D5CB5D41E26F341949_200_300_85.jpg",
     "imdb": "https://www.imdb.com/title/tt32558705/",
-    "rating": 7.5
+    "rating": 7.4
   },
   {
     "title": "RAY GUNN",
@@ -5337,6 +6300,24 @@
     "rating": 6.3
   },
   {
+    "title": "Wildwood",
+    "start": "2026-12-09T18:15:00-08:00",
+    "theater": "Living Room Theaters",
+    "url": "https://pdx.livingroomtheaters.com/movie/wildwood",
+    "poster": "https://indy-systems.imgix.net/nn9pf8dq1oivvs27l4mwcf21ei9a?fit=crop&w=400&h=600&fm=jpeg&auto=format,compress",
+    "imdb": "https://www.imdb.com/title/tt2056785/",
+    "rating": 8.6
+  },
+  {
+    "title": "Behemoth!",
+    "start": "2026-12-09T18:30:00-08:00",
+    "theater": "Living Room Theaters",
+    "url": "https://pdx.livingroomtheaters.com/movie/behemoth",
+    "poster": "https://indy-systems.imgix.net/kul88syitbqt0zjmrf7wcxsg9d6s?fit=crop&w=400&h=600&fm=jpeg&auto=format,compress",
+    "imdb": "https://www.imdb.com/title/tt36415529/",
+    "rating": 7.1
+  },
+  {
     "title": "YOU CAN SEE EVERYTHING",
     "start": "2026-12-09T18:30:00-08:00",
     "theater": "Studio One",
@@ -5350,9 +6331,9 @@
     "start": "2026-12-09T18:45:00-08:00",
     "theater": "Cinema 21",
     "url": "https://www.cinema21.com/movie/behemoth",
-    "poster": "https://cdn.uswest.veezi.com/Media/data/v2/get/k1t9gykph5aa9ybg4pdrtkgcx8/0000009459",
+    "poster": "https://img.vwassets.com/cinema21.com/vertical_b53c1b18-b3ea-428d-a61f-5d707c1286de.jpg",
     "imdb": "https://www.imdb.com/title/tt36415529/",
-    "rating": 7.2
+    "rating": 7.1
   },
   {
     "title": "Coroner to the Stars",
@@ -5418,6 +6399,15 @@
     "rating": 8.1
   },
   {
+    "title": "Minotaur",
+    "start": "2026-12-09T19:00:00-08:00",
+    "theater": "Living Room Theaters",
+    "url": "https://pdx.livingroomtheaters.com/movie/minotaur",
+    "poster": "https://indy-systems.imgix.net/johkr2sx1ivmyrg5dd7f75gmm1ov?fit=crop&w=400&h=600&fm=jpeg&auto=format,compress",
+    "imdb": "https://www.imdb.com/title/tt37118301/",
+    "rating": 7.6
+  },
+  {
     "title": "ELSINORE",
     "start": "2026-12-09T19:00:00-08:00",
     "theater": "Moreland Theater",
@@ -5443,6 +6433,15 @@
     "poster": "https://app.formovietickets.com/schedules/graphics/0663F1B24C3D21F17588C4BCDD680F939A3B7B2691AAC9E317FE15A907612B01_200_300_85.jpg",
     "imdb": "https://www.imdb.com/title/tt0093058/",
     "rating": 8.2
+  },
+  {
+    "title": "Josephine",
+    "start": "2026-12-09T19:15:00-08:00",
+    "theater": "Living Room Theaters",
+    "url": "https://pdx.livingroomtheaters.com/movie/josephine",
+    "poster": "https://indy-systems.imgix.net/84w0cai16mlxgitq4r1elh6ltqs5?fit=crop&w=400&h=600&fm=jpeg&auto=format,compress",
+    "imdb": null,
+    "rating": null
   },
   {
     "title": "Wildwood",
@@ -5479,6 +6478,15 @@
     "poster": "https://indy-systems.imgix.net/8b6em7xaqd2enb5eofct8vtondiw?fit=crop&w=400&h=600&fm=jpeg&auto=format,compress",
     "imdb": "https://www.imdb.com/title/tt0338348/",
     "rating": 6.6
+  },
+  {
+    "title": "Wild Horse Nine",
+    "start": "2026-12-09T19:30:00-08:00",
+    "theater": "Living Room Theaters",
+    "url": "https://pdx.livingroomtheaters.com/movie/wild-horse-nine",
+    "poster": "https://indy-systems.imgix.net/wsf7pzfjcfanco8l29kc2olpv2i5?fit=crop&w=400&h=600&fm=jpeg&auto=format,compress",
+    "imdb": "https://www.imdb.com/title/tt15799564/",
+    "rating": 8.1
   },
   {
     "title": "Wild Horse Nine",
@@ -5532,7 +6540,7 @@
     "url": "https://app.formovietickets.com/?id=studioone&rtn=895645",
     "poster": "https://app.formovietickets.com/schedules/graphics/C0E48E66DFBA42C29E8F690F32B98D780C21D24E2BA4F1D5CB5D41E26F341949_200_300_85.jpg",
     "imdb": "https://www.imdb.com/title/tt32558705/",
-    "rating": 7.5
+    "rating": 7.4
   },
   {
     "title": "VIOLENT NIGHT 2",
@@ -5544,11 +6552,56 @@
     "rating": null
   },
   {
+    "title": "The Only Living Pickpocket In New York",
+    "start": "2026-12-10T11:45:00-08:00",
+    "theater": "Living Room Theaters",
+    "url": "https://pdx.livingroomtheaters.com/movie/the-only-living-pickpocket-in-new-york",
+    "poster": "https://indy-systems.imgix.net/cc68fqmdn3ao8pqh94wr0zxinbg1?fit=crop&w=400&h=600&fm=jpeg&auto=format,compress",
+    "imdb": "https://www.imdb.com/title/tt36482679/",
+    "rating": 7.3
+  },
+  {
+    "title": "Paper Tiger",
+    "start": "2026-12-10T11:50:00-08:00",
+    "theater": "Living Room Theaters",
+    "url": "https://pdx.livingroomtheaters.com/movie/paper-tiger",
+    "poster": "https://indy-systems.imgix.net/p10al13vei9xgnoyedyfbmkan5ha?fit=crop&w=400&h=600&fm=jpeg&auto=format,compress",
+    "imdb": "https://www.imdb.com/title/tt34385689/",
+    "rating": 7.0
+  },
+  {
+    "title": "Elsinore",
+    "start": "2026-12-10T12:00:00-08:00",
+    "theater": "Living Room Theaters",
+    "url": "https://pdx.livingroomtheaters.com/movie/elsinore",
+    "poster": "https://indy-systems.imgix.net/ua58lul68xcjf72eh0mxoipuhnav?fit=crop&w=400&h=600&fm=jpeg&auto=format,compress",
+    "imdb": "https://www.imdb.com/title/tt37363222/",
+    "rating": 7.8
+  },
+  {
+    "title": "Wild Horse Nine",
+    "start": "2026-12-10T12:00:00-08:00",
+    "theater": "Living Room Theaters",
+    "url": "https://pdx.livingroomtheaters.com/movie/wild-horse-nine",
+    "poster": "https://indy-systems.imgix.net/wsf7pzfjcfanco8l29kc2olpv2i5?fit=crop&w=400&h=600&fm=jpeg&auto=format,compress",
+    "imdb": "https://www.imdb.com/title/tt15799564/",
+    "rating": 8.1
+  },
+  {
     "title": "WILDWOOD",
     "start": "2026-12-10T12:30:00-08:00",
     "theater": "Academy Theater",
     "url": "https://app.formovietickets.com/?id=academytheater&rtn=862660",
     "poster": "https://app.formovietickets.com/schedules/graphics/973EFC45DFE2F07EB4E70D4C835010018611C4E6A3200087D820FEC10C3FBEC4_200_300_85.jpg",
+    "imdb": "https://www.imdb.com/title/tt2056785/",
+    "rating": 8.6
+  },
+  {
+    "title": "Wildwood",
+    "start": "2026-12-10T12:30:00-08:00",
+    "theater": "Living Room Theaters",
+    "url": "https://pdx.livingroomtheaters.com/movie/wildwood",
+    "poster": "https://indy-systems.imgix.net/nn9pf8dq1oivvs27l4mwcf21ei9a?fit=crop&w=400&h=600&fm=jpeg&auto=format,compress",
     "imdb": "https://www.imdb.com/title/tt2056785/",
     "rating": 8.6
   },
@@ -5571,6 +6624,51 @@
     "rating": 8.2
   },
   {
+    "title": "Behemoth!",
+    "start": "2026-12-10T13:00:00-08:00",
+    "theater": "Living Room Theaters",
+    "url": "https://pdx.livingroomtheaters.com/movie/behemoth",
+    "poster": "https://indy-systems.imgix.net/kul88syitbqt0zjmrf7wcxsg9d6s?fit=crop&w=400&h=600&fm=jpeg&auto=format,compress",
+    "imdb": "https://www.imdb.com/title/tt36415529/",
+    "rating": 7.1
+  },
+  {
+    "title": "Minotaur",
+    "start": "2026-12-10T13:35:00-08:00",
+    "theater": "Living Room Theaters",
+    "url": "https://pdx.livingroomtheaters.com/movie/minotaur",
+    "poster": "https://indy-systems.imgix.net/johkr2sx1ivmyrg5dd7f75gmm1ov?fit=crop&w=400&h=600&fm=jpeg&auto=format,compress",
+    "imdb": "https://www.imdb.com/title/tt37118301/",
+    "rating": 7.6
+  },
+  {
+    "title": "Elsinore",
+    "start": "2026-12-10T14:20:00-08:00",
+    "theater": "Living Room Theaters",
+    "url": "https://pdx.livingroomtheaters.com/movie/elsinore",
+    "poster": "https://indy-systems.imgix.net/ua58lul68xcjf72eh0mxoipuhnav?fit=crop&w=400&h=600&fm=jpeg&auto=format,compress",
+    "imdb": "https://www.imdb.com/title/tt37363222/",
+    "rating": 7.8
+  },
+  {
+    "title": "Wild Horse Nine",
+    "start": "2026-12-10T14:30:00-08:00",
+    "theater": "Living Room Theaters",
+    "url": "https://pdx.livingroomtheaters.com/movie/wild-horse-nine",
+    "poster": "https://indy-systems.imgix.net/wsf7pzfjcfanco8l29kc2olpv2i5?fit=crop&w=400&h=600&fm=jpeg&auto=format,compress",
+    "imdb": "https://www.imdb.com/title/tt15799564/",
+    "rating": 8.1
+  },
+  {
+    "title": "YOU CAN SEE EVERYTHING",
+    "start": "2026-12-10T15:00:00-08:00",
+    "theater": "Laurelhurst Theater",
+    "url": "https://app.formovietickets.com/?id=laurelhurst&rtn=3677",
+    "poster": "https://app.formovietickets.com/schedules/graphics/7A97023B70B861C598949CD85CAA7D8C550B66215206E416B8428912FB1664CA_200_300_85.jpg",
+    "imdb": "https://www.imdb.com/title/tt45368240/",
+    "rating": 8.8
+  },
+  {
     "title": "HEXED",
     "start": "2026-12-10T15:00:00-08:00",
     "theater": "Studio One",
@@ -5580,6 +6678,15 @@
     "rating": 6.7
   },
   {
+    "title": "ELSINORE",
+    "start": "2026-12-10T15:15:00-08:00",
+    "theater": "Laurelhurst Theater",
+    "url": "https://app.formovietickets.com/?id=laurelhurst&rtn=3677",
+    "poster": "https://app.formovietickets.com/schedules/graphics/6406B3034CD3C81A6264DB530D24507F28A7392F94138D94E24C4B55F696D283_200_300_85.jpg",
+    "imdb": "https://www.imdb.com/title/tt37363222/",
+    "rating": 7.8
+  },
+  {
     "title": "FOCKER IN LAW",
     "start": "2026-12-10T15:15:00-08:00",
     "theater": "Studio One",
@@ -5587,6 +6694,15 @@
     "poster": "https://app.formovietickets.com/schedules/graphics/4270FC5FA9B10F13DA539A295567A5B5D1B913E032CC89CDA062EAA575680D97_200_300_85.jpg",
     "imdb": "https://www.imdb.com/title/tt34966140/",
     "rating": 6.3
+  },
+  {
+    "title": "Wildwood",
+    "start": "2026-12-10T15:20:00-08:00",
+    "theater": "Living Room Theaters",
+    "url": "https://pdx.livingroomtheaters.com/movie/wildwood",
+    "poster": "https://indy-systems.imgix.net/nn9pf8dq1oivvs27l4mwcf21ei9a?fit=crop&w=400&h=600&fm=jpeg&auto=format,compress",
+    "imdb": "https://www.imdb.com/title/tt2056785/",
+    "rating": 8.6
   },
   {
     "title": "I PLAY ROCKY",
@@ -5605,6 +6721,15 @@
     "poster": "https://app.formovietickets.com/schedules/graphics/973EFC45DFE2F07EB4E70D4C835010018611C4E6A3200087D820FEC10C3FBEC4_200_300_85.jpg",
     "imdb": "https://www.imdb.com/title/tt2056785/",
     "rating": 8.6
+  },
+  {
+    "title": "BEHEMOTH",
+    "start": "2026-12-10T15:30:00-08:00",
+    "theater": "Laurelhurst Theater",
+    "url": "https://app.formovietickets.com/?id=laurelhurst&rtn=3677",
+    "poster": "https://app.formovietickets.com/schedules/graphics/5AD5862CF33873594F9B941894A9B610A8E647750ED50A13CAF799DA80B1063E_200_300_85.jpg",
+    "imdb": "https://www.imdb.com/title/tt36415529/",
+    "rating": 7.1
   },
   {
     "title": "WILDWOOD",
@@ -5629,9 +6754,27 @@
     "start": "2026-12-10T15:45:00-08:00",
     "theater": "Cinema 21",
     "url": "https://www.cinema21.com/movie/behemoth",
-    "poster": "https://cdn.uswest.veezi.com/Media/data/v2/get/k1t9gykph5aa9ybg4pdrtkgcx8/0000009459",
+    "poster": "https://img.vwassets.com/cinema21.com/vertical_b53c1b18-b3ea-428d-a61f-5d707c1286de.jpg",
     "imdb": "https://www.imdb.com/title/tt36415529/",
-    "rating": 7.2
+    "rating": 7.1
+  },
+  {
+    "title": "RAY GUNN",
+    "start": "2026-12-10T15:45:00-08:00",
+    "theater": "Laurelhurst Theater",
+    "url": "https://app.formovietickets.com/?id=laurelhurst&rtn=3677",
+    "poster": "https://app.formovietickets.com/schedules/graphics/62A5A791572FE2219CF0A106C5CDDFE5418F048675EA597CD1BE098ECE3DBC15_200_300_85.jpg",
+    "imdb": "https://www.imdb.com/title/tt18270542/",
+    "rating": 7.5
+  },
+  {
+    "title": "Behemoth!",
+    "start": "2026-12-10T15:50:00-08:00",
+    "theater": "Living Room Theaters",
+    "url": "https://pdx.livingroomtheaters.com/movie/behemoth",
+    "poster": "https://indy-systems.imgix.net/kul88syitbqt0zjmrf7wcxsg9d6s?fit=crop&w=400&h=600&fm=jpeg&auto=format,compress",
+    "imdb": "https://www.imdb.com/title/tt36415529/",
+    "rating": 7.1
   },
   {
     "title": "STAR TREK: FIRST CONTACT",
@@ -5670,6 +6813,15 @@
     "rating": 7.8
   },
   {
+    "title": "Paper Tiger",
+    "start": "2026-12-10T16:20:00-08:00",
+    "theater": "Living Room Theaters",
+    "url": "https://pdx.livingroomtheaters.com/movie/paper-tiger",
+    "poster": "https://indy-systems.imgix.net/p10al13vei9xgnoyedyfbmkan5ha?fit=crop&w=400&h=600&fm=jpeg&auto=format,compress",
+    "imdb": "https://www.imdb.com/title/tt34385689/",
+    "rating": 7.0
+  },
+  {
     "title": "Gremlins",
     "start": "2026-12-10T16:40:00-08:00",
     "theater": "Cinemagic",
@@ -5677,6 +6829,24 @@
     "poster": "https://indy-systems.imgix.net/h3j0efgk5mgkhsndtdka2t7cai5g?fit=crop&w=400&h=600&fm=jpeg&auto=format,compress",
     "imdb": "https://www.imdb.com/title/tt0087363/",
     "rating": 7.3
+  },
+  {
+    "title": "Elsinore",
+    "start": "2026-12-10T16:40:00-08:00",
+    "theater": "Living Room Theaters",
+    "url": "https://pdx.livingroomtheaters.com/movie/elsinore",
+    "poster": "https://indy-systems.imgix.net/ua58lul68xcjf72eh0mxoipuhnav?fit=crop&w=400&h=600&fm=jpeg&auto=format,compress",
+    "imdb": "https://www.imdb.com/title/tt37363222/",
+    "rating": 7.8
+  },
+  {
+    "title": "Wild Horse Nine",
+    "start": "2026-12-10T17:00:00-08:00",
+    "theater": "Living Room Theaters",
+    "url": "https://pdx.livingroomtheaters.com/movie/wild-horse-nine",
+    "poster": "https://indy-systems.imgix.net/wsf7pzfjcfanco8l29kc2olpv2i5?fit=crop&w=400&h=600&fm=jpeg&auto=format,compress",
+    "imdb": "https://www.imdb.com/title/tt15799564/",
+    "rating": 8.1
   },
   {
     "title": "I PLAY ROCKY",
@@ -5703,7 +6873,7 @@
     "url": "https://app.formovietickets.com/?id=studioone&rtn=895645",
     "poster": "https://app.formovietickets.com/schedules/graphics/C0E48E66DFBA42C29E8F690F32B98D780C21D24E2BA4F1D5CB5D41E26F341949_200_300_85.jpg",
     "imdb": "https://www.imdb.com/title/tt32558705/",
-    "rating": 7.5
+    "rating": 7.4
   },
   {
     "title": "RAY GUNN",
@@ -5724,6 +6894,24 @@
     "rating": 6.3
   },
   {
+    "title": "ELSINORE",
+    "start": "2026-12-10T18:15:00-08:00",
+    "theater": "Laurelhurst Theater",
+    "url": "https://app.formovietickets.com/?id=laurelhurst&rtn=3677",
+    "poster": "https://app.formovietickets.com/schedules/graphics/6406B3034CD3C81A6264DB530D24507F28A7392F94138D94E24C4B55F696D283_200_300_85.jpg",
+    "imdb": "https://www.imdb.com/title/tt37363222/",
+    "rating": 7.8
+  },
+  {
+    "title": "Wildwood",
+    "start": "2026-12-10T18:15:00-08:00",
+    "theater": "Living Room Theaters",
+    "url": "https://pdx.livingroomtheaters.com/movie/wildwood",
+    "poster": "https://indy-systems.imgix.net/nn9pf8dq1oivvs27l4mwcf21ei9a?fit=crop&w=400&h=600&fm=jpeg&auto=format,compress",
+    "imdb": "https://www.imdb.com/title/tt2056785/",
+    "rating": 8.6
+  },
+  {
     "title": "RAY GUNN",
     "start": "2026-12-10T18:30:00-08:00",
     "theater": "Academy Theater",
@@ -5740,6 +6928,15 @@
     "poster": "https://i0.wp.com/hollywoodtheatre.org/wp-content/uploads/2026/11/KIYOSHI.jpg?fit=960%2C540&ssl=1",
     "imdb": null,
     "rating": null
+  },
+  {
+    "title": "Behemoth!",
+    "start": "2026-12-10T18:30:00-08:00",
+    "theater": "Living Room Theaters",
+    "url": "https://pdx.livingroomtheaters.com/movie/behemoth",
+    "poster": "https://indy-systems.imgix.net/kul88syitbqt0zjmrf7wcxsg9d6s?fit=crop&w=400&h=600&fm=jpeg&auto=format,compress",
+    "imdb": "https://www.imdb.com/title/tt36415529/",
+    "rating": 7.1
   },
   {
     "title": "YOU CAN SEE EVERYTHING",
@@ -5764,9 +6961,27 @@
     "start": "2026-12-10T18:45:00-08:00",
     "theater": "Cinema 21",
     "url": "https://www.cinema21.com/movie/behemoth",
-    "poster": "https://cdn.uswest.veezi.com/Media/data/v2/get/k1t9gykph5aa9ybg4pdrtkgcx8/0000009459",
+    "poster": "https://img.vwassets.com/cinema21.com/vertical_b53c1b18-b3ea-428d-a61f-5d707c1286de.jpg",
     "imdb": "https://www.imdb.com/title/tt36415529/",
-    "rating": 7.2
+    "rating": 7.1
+  },
+  {
+    "title": "RAY GUNN",
+    "start": "2026-12-10T18:45:00-08:00",
+    "theater": "Laurelhurst Theater",
+    "url": "https://app.formovietickets.com/?id=laurelhurst&rtn=3677",
+    "poster": "https://app.formovietickets.com/schedules/graphics/62A5A791572FE2219CF0A106C5CDDFE5418F048675EA597CD1BE098ECE3DBC15_200_300_85.jpg",
+    "imdb": "https://www.imdb.com/title/tt18270542/",
+    "rating": 7.5
+  },
+  {
+    "title": "Minotaur",
+    "start": "2026-12-10T18:45:00-08:00",
+    "theater": "Living Room Theaters",
+    "url": "https://pdx.livingroomtheaters.com/movie/minotaur",
+    "poster": "https://indy-systems.imgix.net/johkr2sx1ivmyrg5dd7f75gmm1ov?fit=crop&w=400&h=600&fm=jpeg&auto=format,compress",
+    "imdb": "https://www.imdb.com/title/tt37118301/",
+    "rating": 7.6
   },
   {
     "title": "VIOLENT NIGHT 2",
@@ -5832,6 +7047,24 @@
     "rating": 7.8
   },
   {
+    "title": "BEHEMOTH",
+    "start": "2026-12-10T19:00:00-08:00",
+    "theater": "Laurelhurst Theater",
+    "url": "https://app.formovietickets.com/?id=laurelhurst&rtn=3677",
+    "poster": "https://app.formovietickets.com/schedules/graphics/5AD5862CF33873594F9B941894A9B610A8E647750ED50A13CAF799DA80B1063E_200_300_85.jpg",
+    "imdb": "https://www.imdb.com/title/tt36415529/",
+    "rating": 7.1
+  },
+  {
+    "title": "Elsinore",
+    "start": "2026-12-10T19:00:00-08:00",
+    "theater": "Living Room Theaters",
+    "url": "https://pdx.livingroomtheaters.com/movie/elsinore",
+    "poster": "https://indy-systems.imgix.net/ua58lul68xcjf72eh0mxoipuhnav?fit=crop&w=400&h=600&fm=jpeg&auto=format,compress",
+    "imdb": "https://www.imdb.com/title/tt37363222/",
+    "rating": 7.8
+  },
+  {
     "title": "WILDWOOD",
     "start": "2026-12-10T19:05:00-08:00",
     "theater": "Studio One",
@@ -5850,6 +7083,15 @@
     "rating": 7.8
   },
   {
+    "title": "Josephine",
+    "start": "2026-12-10T19:15:00-08:00",
+    "theater": "Living Room Theaters",
+    "url": "https://pdx.livingroomtheaters.com/movie/josephine",
+    "poster": "https://indy-systems.imgix.net/84w0cai16mlxgitq4r1elh6ltqs5?fit=crop&w=400&h=600&fm=jpeg&auto=format,compress",
+    "imdb": null,
+    "rating": null
+  },
+  {
     "title": "PARIS WAS A WOMAN with Andrea Weiss + Book Signing",
     "start": "2026-12-10T19:30:00-08:00",
     "theater": "Hollywood Theatre",
@@ -5857,6 +7099,15 @@
     "poster": "https://i0.wp.com/hollywoodtheatre.org/wp-content/uploads/2026/11/Paris-Was-a-Woman-poster-image.jpg?fit=540%2C303&ssl=1",
     "imdb": null,
     "rating": null
+  },
+  {
+    "title": "Wild Horse Nine",
+    "start": "2026-12-10T19:30:00-08:00",
+    "theater": "Living Room Theaters",
+    "url": "https://pdx.livingroomtheaters.com/movie/wild-horse-nine",
+    "poster": "https://indy-systems.imgix.net/wsf7pzfjcfanco8l29kc2olpv2i5?fit=crop&w=400&h=600&fm=jpeg&auto=format,compress",
+    "imdb": "https://www.imdb.com/title/tt15799564/",
+    "rating": 8.1
   },
   {
     "title": "HEXED",
@@ -5901,7 +7152,7 @@
     "url": "https://app.formovietickets.com/?id=studioone&rtn=895645",
     "poster": "https://app.formovietickets.com/schedules/graphics/C0E48E66DFBA42C29E8F690F32B98D780C21D24E2BA4F1D5CB5D41E26F341949_200_300_85.jpg",
     "imdb": "https://www.imdb.com/title/tt32558705/",
-    "rating": 7.5
+    "rating": 7.4
   },
   {
     "title": "FULL METAL JACKET (1987)",
@@ -5931,6 +7182,15 @@
     "rating": 8.6
   },
   {
+    "title": "RAY GUNN",
+    "start": "2026-12-11T12:45:00-08:00",
+    "theater": "Academy Theater",
+    "url": "https://app.formovietickets.com/?id=academytheater&rtn=862660",
+    "poster": "https://app.formovietickets.com/schedules/graphics/62A5A791572FE2219CF0A106C5CDDFE5418F048675EA597CD1BE098ECE3DBC15_200_300_85.jpg",
+    "imdb": "https://www.imdb.com/title/tt18270542/",
+    "rating": 7.5
+  },
+  {
     "title": "NATIONAL LAMPOON'S CHRISTMAS VACATION (1989)",
     "start": "2026-12-11T13:00:00-08:00",
     "theater": "Academy Theater",
@@ -5958,6 +7218,15 @@
     "rating": 7.6
   },
   {
+    "title": "RAY GUNN",
+    "start": "2026-12-11T15:45:00-08:00",
+    "theater": "Academy Theater",
+    "url": "https://app.formovietickets.com/?id=academytheater&rtn=862660",
+    "poster": "https://app.formovietickets.com/schedules/graphics/62A5A791572FE2219CF0A106C5CDDFE5418F048675EA597CD1BE098ECE3DBC15_200_300_85.jpg",
+    "imdb": "https://www.imdb.com/title/tt18270542/",
+    "rating": 7.5
+  },
+  {
     "title": "ELF",
     "start": "2026-12-11T17:10:00-08:00",
     "theater": "Kiggins Theatre",
@@ -5965,6 +7234,15 @@
     "poster": "https://indy-systems.imgix.net/alnhsw6w68vrvg2yzjwruo3ho2ki?fit=crop&w=400&h=600&fm=jpeg&auto=format,compress",
     "imdb": "https://www.imdb.com/title/tt0319343/",
     "rating": 7.1
+  },
+  {
+    "title": "RAY GUNN",
+    "start": "2026-12-11T18:30:00-08:00",
+    "theater": "Academy Theater",
+    "url": "https://app.formovietickets.com/?id=academytheater&rtn=862660",
+    "poster": "https://app.formovietickets.com/schedules/graphics/62A5A791572FE2219CF0A106C5CDDFE5418F048675EA597CD1BE098ECE3DBC15_200_300_85.jpg",
+    "imdb": "https://www.imdb.com/title/tt18270542/",
+    "rating": 7.5
   },
   {
     "title": "MEET ME IN ST LOUIS (1944)",
@@ -6030,6 +7308,15 @@
     "rating": null
   },
   {
+    "title": "RAY GUNN",
+    "start": "2026-12-11T21:15:00-08:00",
+    "theater": "Academy Theater",
+    "url": "https://app.formovietickets.com/?id=academytheater&rtn=862660",
+    "poster": "https://app.formovietickets.com/schedules/graphics/62A5A791572FE2219CF0A106C5CDDFE5418F048675EA597CD1BE098ECE3DBC15_200_300_85.jpg",
+    "imdb": "https://www.imdb.com/title/tt18270542/",
+    "rating": 7.5
+  },
+  {
     "title": "Godzilla Minus Zero",
     "start": "2026-12-11T21:15:00-08:00",
     "theater": "Cinemagic",
@@ -6066,6 +7353,15 @@
     "rating": 7.1
   },
   {
+    "title": "RAY GUNN",
+    "start": "2026-12-12T12:45:00-08:00",
+    "theater": "Academy Theater",
+    "url": "https://app.formovietickets.com/?id=academytheater&rtn=862660",
+    "poster": "https://app.formovietickets.com/schedules/graphics/62A5A791572FE2219CF0A106C5CDDFE5418F048675EA597CD1BE098ECE3DBC15_200_300_85.jpg",
+    "imdb": "https://www.imdb.com/title/tt18270542/",
+    "rating": 7.5
+  },
+  {
     "title": "THREE WISHES FOR CINDERELLA (1973)",
     "start": "2026-12-12T13:00:00-08:00",
     "theater": "Academy Theater",
@@ -6081,7 +7377,7 @@
     "url": "https://portlandartmuseum.org/event/once-upon-a-time-in-harlem-2026/",
     "poster": "https://portlandartmuseum.org/wp-content/uploads/2026/10/once-upon-a-time-in-harlem-scaled.jpg",
     "imdb": "https://www.imdb.com/title/tt39163347/",
-    "rating": 7.7
+    "rating": 7.8
   },
   {
     "title": "THE MUPPET CHRISTMAS CAROL",
@@ -6138,6 +7434,15 @@
     "rating": 7.5
   },
   {
+    "title": "RAY GUNN",
+    "start": "2026-12-12T15:45:00-08:00",
+    "theater": "Academy Theater",
+    "url": "https://app.formovietickets.com/?id=academytheater&rtn=862660",
+    "poster": "https://app.formovietickets.com/schedules/graphics/62A5A791572FE2219CF0A106C5CDDFE5418F048675EA597CD1BE098ECE3DBC15_200_300_85.jpg",
+    "imdb": "https://www.imdb.com/title/tt18270542/",
+    "rating": 7.5
+  },
+  {
     "title": "Nirvanna the Band the Show The First Season EP 5-8",
     "start": "2026-12-12T17:00:00-08:00",
     "theater": "Cinemagic",
@@ -6183,6 +7488,15 @@
     "rating": 7.8
   },
   {
+    "title": "RAY GUNN",
+    "start": "2026-12-12T18:30:00-08:00",
+    "theater": "Academy Theater",
+    "url": "https://app.formovietickets.com/?id=academytheater&rtn=862660",
+    "poster": "https://app.formovietickets.com/schedules/graphics/62A5A791572FE2219CF0A106C5CDDFE5418F048675EA597CD1BE098ECE3DBC15_200_300_85.jpg",
+    "imdb": "https://www.imdb.com/title/tt18270542/",
+    "rating": 7.5
+  },
+  {
     "title": "George Michael: The Faith Tour",
     "start": "2026-12-12T18:45:00-08:00",
     "theater": "Living Room Theaters",
@@ -6210,6 +7524,15 @@
     "rating": null
   },
   {
+    "title": "END OF THE CENTURY: THE STORY OF THE RAMONES",
+    "start": "2026-12-12T19:30:00-08:00",
+    "theater": "Hollywood Theatre",
+    "url": "https://hollywoodtheatre.org/show/end-of-the-century-the-story-of-the-ramones/",
+    "poster": "https://i0.wp.com/hollywoodtheatre.org/wp-content/uploads/2026/12/ramones2.jpg?fit=904%2C488&ssl=1",
+    "imdb": "https://www.imdb.com/title/tt0368711/",
+    "rating": 7.9
+  },
+  {
     "title": "ELF",
     "start": "2026-12-12T19:30:00-08:00",
     "theater": "Kiggins Theatre",
@@ -6217,6 +7540,15 @@
     "poster": "https://indy-systems.imgix.net/alnhsw6w68vrvg2yzjwruo3ho2ki?fit=crop&w=400&h=600&fm=jpeg&auto=format,compress",
     "imdb": "https://www.imdb.com/title/tt0319343/",
     "rating": 7.1
+  },
+  {
+    "title": "RAY GUNN",
+    "start": "2026-12-12T21:15:00-08:00",
+    "theater": "Academy Theater",
+    "url": "https://app.formovietickets.com/?id=academytheater&rtn=862660",
+    "poster": "https://app.formovietickets.com/schedules/graphics/62A5A791572FE2219CF0A106C5CDDFE5418F048675EA597CD1BE098ECE3DBC15_200_300_85.jpg",
+    "imdb": "https://www.imdb.com/title/tt18270542/",
+    "rating": 7.5
   },
   {
     "title": "NATIONAL LAMPOON'S CHRISTMAS VACATION (1989)",
@@ -6246,6 +7578,24 @@
     "rating": null
   },
   {
+    "title": "The Muppet Christmas Carol",
+    "start": "2026-12-13T12:00:00-08:00",
+    "theater": "Cinemagic",
+    "url": "https://tickets.thecinemagictheater.com/movie/the-muppet-christmas-carol",
+    "poster": "https://indy-systems.imgix.net/c94umxxls1ndzzd2e7bqhvopkxd0?fit=crop&w=400&h=600&fm=jpeg&auto=format,compress",
+    "imdb": "https://www.imdb.com/title/tt0104940/",
+    "rating": 7.8
+  },
+  {
+    "title": "RAY GUNN",
+    "start": "2026-12-13T12:45:00-08:00",
+    "theater": "Academy Theater",
+    "url": "https://app.formovietickets.com/?id=academytheater&rtn=862660",
+    "poster": "https://app.formovietickets.com/schedules/graphics/62A5A791572FE2219CF0A106C5CDDFE5418F048675EA597CD1BE098ECE3DBC15_200_300_85.jpg",
+    "imdb": "https://www.imdb.com/title/tt18270542/",
+    "rating": 7.5
+  },
+  {
     "title": "MEET ME IN ST LOUIS (1944)",
     "start": "2026-12-13T13:00:00-08:00",
     "theater": "Academy Theater",
@@ -6262,6 +7612,15 @@
     "poster": "https://portlandartmuseum.org/wp-content/uploads/2026/10/Little-Women-scaled.jpg",
     "imdb": null,
     "rating": null
+  },
+  {
+    "title": "The Muppet Christmas Carol",
+    "start": "2026-12-13T14:00:00-08:00",
+    "theater": "Cinemagic",
+    "url": "https://tickets.thecinemagictheater.com/movie/the-muppet-christmas-carol",
+    "poster": "https://indy-systems.imgix.net/c94umxxls1ndzzd2e7bqhvopkxd0?fit=crop&w=400&h=600&fm=jpeg&auto=format,compress",
+    "imdb": "https://www.imdb.com/title/tt0104940/",
+    "rating": 7.8
   },
   {
     "title": "My Own Private Miniplex",
@@ -6298,6 +7657,15 @@
     "poster": null,
     "imdb": null,
     "rating": null
+  },
+  {
+    "title": "RAY GUNN",
+    "start": "2026-12-13T16:00:00-08:00",
+    "theater": "Academy Theater",
+    "url": "https://app.formovietickets.com/?id=academytheater&rtn=862660",
+    "poster": "https://app.formovietickets.com/schedules/graphics/62A5A791572FE2219CF0A106C5CDDFE5418F048675EA597CD1BE098ECE3DBC15_200_300_85.jpg",
+    "imdb": "https://www.imdb.com/title/tt18270542/",
+    "rating": 7.5
   },
   {
     "title": "Pee-wee\u2019s Playhouse Christmas Special // 4PM Screening",
@@ -6372,6 +7740,15 @@
     "rating": 8.5
   },
   {
+    "title": "RAY GUNN",
+    "start": "2026-12-13T19:00:00-08:00",
+    "theater": "Academy Theater",
+    "url": "https://app.formovietickets.com/?id=academytheater&rtn=862660",
+    "poster": "https://app.formovietickets.com/schedules/graphics/62A5A791572FE2219CF0A106C5CDDFE5418F048675EA597CD1BE098ECE3DBC15_200_300_85.jpg",
+    "imdb": "https://www.imdb.com/title/tt18270542/",
+    "rating": 7.5
+  },
+  {
     "title": "Queens For A Day (w/ Chris Carter Q&A)",
     "start": "2026-12-13T19:00:00-08:00",
     "theater": "Cinema 21",
@@ -6417,6 +7794,24 @@
     "rating": 7.6
   },
   {
+    "title": "END OF THE CENTURY: THE STORY OF THE RAMONES",
+    "start": "2026-12-13T21:00:00-08:00",
+    "theater": "Hollywood Theatre",
+    "url": "https://hollywoodtheatre.org/show/end-of-the-century-the-story-of-the-ramones/",
+    "poster": "https://i0.wp.com/hollywoodtheatre.org/wp-content/uploads/2026/12/ramones2.jpg?fit=904%2C488&ssl=1",
+    "imdb": "https://www.imdb.com/title/tt0368711/",
+    "rating": 7.9
+  },
+  {
+    "title": "RAY GUNN",
+    "start": "2026-12-14T12:45:00-08:00",
+    "theater": "Academy Theater",
+    "url": "https://app.formovietickets.com/?id=academytheater&rtn=862660",
+    "poster": "https://app.formovietickets.com/schedules/graphics/62A5A791572FE2219CF0A106C5CDDFE5418F048675EA597CD1BE098ECE3DBC15_200_300_85.jpg",
+    "imdb": "https://www.imdb.com/title/tt18270542/",
+    "rating": 7.5
+  },
+  {
     "title": "THREE WISHES FOR CINDERELLA (1973)",
     "start": "2026-12-14T13:00:00-08:00",
     "theater": "Academy Theater",
@@ -6424,6 +7819,15 @@
     "poster": "https://m.media-amazon.com/images/M/MV5BODY1NjU3ZmEtNmI3NS00ODIwLWIzZmQtMGRhN2U0N2RkNzg2XkEyXkFqcGc@._V1_QL75_UX190_.jpg",
     "imdb": "https://www.imdb.com/title/tt0070832/",
     "rating": 7.6
+  },
+  {
+    "title": "RAY GUNN",
+    "start": "2026-12-14T16:00:00-08:00",
+    "theater": "Academy Theater",
+    "url": "https://app.formovietickets.com/?id=academytheater&rtn=862660",
+    "poster": "https://app.formovietickets.com/schedules/graphics/62A5A791572FE2219CF0A106C5CDDFE5418F048675EA597CD1BE098ECE3DBC15_200_300_85.jpg",
+    "imdb": "https://www.imdb.com/title/tt18270542/",
+    "rating": 7.5
   },
   {
     "title": "Godzilla Minus Zero",
@@ -6462,6 +7866,15 @@
     "rating": 4.5
   },
   {
+    "title": "RAY GUNN",
+    "start": "2026-12-14T19:00:00-08:00",
+    "theater": "Academy Theater",
+    "url": "https://app.formovietickets.com/?id=academytheater&rtn=862660",
+    "poster": "https://app.formovietickets.com/schedules/graphics/62A5A791572FE2219CF0A106C5CDDFE5418F048675EA597CD1BE098ECE3DBC15_200_300_85.jpg",
+    "imdb": "https://www.imdb.com/title/tt18270542/",
+    "rating": 7.5
+  },
+  {
     "title": "Queens For A Day (w/ Chris Carter Q&A)",
     "start": "2026-12-14T19:00:00-08:00",
     "theater": "Cinema 21",
@@ -6487,6 +7900,15 @@
     "poster": "https://cstpdx.com/wp-content/uploads/2024/01/hundreds-of-beavers.jpeg",
     "imdb": "https://www.imdb.com/title/tt12818328/",
     "rating": 7.5
+  },
+  {
+    "title": "END OF THE CENTURY: THE STORY OF THE RAMONES",
+    "start": "2026-12-14T19:00:00-08:00",
+    "theater": "Hollywood Theatre",
+    "url": "https://hollywoodtheatre.org/show/end-of-the-century-the-story-of-the-ramones/",
+    "poster": "https://i0.wp.com/hollywoodtheatre.org/wp-content/uploads/2026/12/ramones2.jpg?fit=904%2C488&ssl=1",
+    "imdb": "https://www.imdb.com/title/tt0368711/",
+    "rating": 7.9
   },
   {
     "title": "NATIONAL LAMPOON'S CHRISTMAS VACATION (1989)",
@@ -6525,12 +7947,30 @@
     "rating": 4.5
   },
   {
+    "title": "RAY GUNN",
+    "start": "2026-12-15T12:45:00-08:00",
+    "theater": "Academy Theater",
+    "url": "https://app.formovietickets.com/?id=academytheater&rtn=862660",
+    "poster": "https://app.formovietickets.com/schedules/graphics/62A5A791572FE2219CF0A106C5CDDFE5418F048675EA597CD1BE098ECE3DBC15_200_300_85.jpg",
+    "imdb": "https://www.imdb.com/title/tt18270542/",
+    "rating": 7.5
+  },
+  {
     "title": "MEET ME IN ST LOUIS (1944)",
     "start": "2026-12-15T13:00:00-08:00",
     "theater": "Academy Theater",
     "url": "https://app.formovietickets.com/?id=academytheater&rtn=862660",
     "poster": "https://app.formovietickets.com/schedules/graphics/7F975FA60A8683EA7818042244E0E333F6587909D99EE25E48BB3D5ABCA53778_200_300_85.jpg",
     "imdb": "https://www.imdb.com/title/tt0037059/",
+    "rating": 7.5
+  },
+  {
+    "title": "RAY GUNN",
+    "start": "2026-12-15T16:00:00-08:00",
+    "theater": "Academy Theater",
+    "url": "https://app.formovietickets.com/?id=academytheater&rtn=862660",
+    "poster": "https://app.formovietickets.com/schedules/graphics/62A5A791572FE2219CF0A106C5CDDFE5418F048675EA597CD1BE098ECE3DBC15_200_300_85.jpg",
+    "imdb": "https://www.imdb.com/title/tt18270542/",
     "rating": 7.5
   },
   {
@@ -6577,6 +8017,15 @@
     "poster": "https://i0.wp.com/hollywoodtheatre.org/wp-content/uploads/2026/11/MMU_Crash_Course_Another_You-_The_Plural_Self_in_Two_Science_Fiction_Films_IMAGE_Dec_2026.png?fit=1280%2C719&ssl=1",
     "imdb": null,
     "rating": null
+  },
+  {
+    "title": "RAY GUNN",
+    "start": "2026-12-15T19:00:00-08:00",
+    "theater": "Academy Theater",
+    "url": "https://app.formovietickets.com/?id=academytheater&rtn=862660",
+    "poster": "https://app.formovietickets.com/schedules/graphics/62A5A791572FE2219CF0A106C5CDDFE5418F048675EA597CD1BE098ECE3DBC15_200_300_85.jpg",
+    "imdb": "https://www.imdb.com/title/tt18270542/",
+    "rating": 7.5
   },
   {
     "title": "Godzilla Minus Zero",
@@ -6633,12 +8082,30 @@
     "rating": null
   },
   {
+    "title": "RAY GUNN",
+    "start": "2026-12-16T12:45:00-08:00",
+    "theater": "Academy Theater",
+    "url": "https://app.formovietickets.com/?id=academytheater&rtn=862660",
+    "poster": "https://app.formovietickets.com/schedules/graphics/62A5A791572FE2219CF0A106C5CDDFE5418F048675EA597CD1BE098ECE3DBC15_200_300_85.jpg",
+    "imdb": "https://www.imdb.com/title/tt18270542/",
+    "rating": 7.5
+  },
+  {
     "title": "NATIONAL LAMPOON'S CHRISTMAS VACATION (1989)",
     "start": "2026-12-16T13:00:00-08:00",
     "theater": "Academy Theater",
     "url": "https://app.formovietickets.com/?id=academytheater&rtn=862660",
     "poster": "https://m.media-amazon.com/images/M/MV5BZDgxYzI2YWItNmUyNS00ZWE4LWEzZDctYTk1M2VkYjhkOWVmXkEyXkFqcGc@._V1_QL75_UX190_.jpg",
     "imdb": "https://www.imdb.com/title/tt0097958/",
+    "rating": 7.5
+  },
+  {
+    "title": "RAY GUNN",
+    "start": "2026-12-16T16:00:00-08:00",
+    "theater": "Academy Theater",
+    "url": "https://app.formovietickets.com/?id=academytheater&rtn=862660",
+    "poster": "https://app.formovietickets.com/schedules/graphics/62A5A791572FE2219CF0A106C5CDDFE5418F048675EA597CD1BE098ECE3DBC15_200_300_85.jpg",
+    "imdb": "https://www.imdb.com/title/tt18270542/",
     "rating": 7.5
   },
   {
@@ -6658,6 +8125,15 @@
     "poster": "https://m.media-amazon.com/images/M/MV5BODY1NjU3ZmEtNmI3NS00ODIwLWIzZmQtMGRhN2U0N2RkNzg2XkEyXkFqcGc@._V1_QL75_UX190_.jpg",
     "imdb": "https://www.imdb.com/title/tt0070832/",
     "rating": 7.6
+  },
+  {
+    "title": "RAY GUNN",
+    "start": "2026-12-16T19:00:00-08:00",
+    "theater": "Academy Theater",
+    "url": "https://app.formovietickets.com/?id=academytheater&rtn=862660",
+    "poster": "https://app.formovietickets.com/schedules/graphics/62A5A791572FE2219CF0A106C5CDDFE5418F048675EA597CD1BE098ECE3DBC15_200_300_85.jpg",
+    "imdb": "https://www.imdb.com/title/tt18270542/",
+    "rating": 7.5
   },
   {
     "title": "Wild Search",
@@ -6714,6 +8190,15 @@
     "rating": null
   },
   {
+    "title": "RAY GUNN",
+    "start": "2026-12-17T12:45:00-08:00",
+    "theater": "Academy Theater",
+    "url": "https://app.formovietickets.com/?id=academytheater&rtn=862660",
+    "poster": "https://app.formovietickets.com/schedules/graphics/62A5A791572FE2219CF0A106C5CDDFE5418F048675EA597CD1BE098ECE3DBC15_200_300_85.jpg",
+    "imdb": "https://www.imdb.com/title/tt18270542/",
+    "rating": 7.5
+  },
+  {
     "title": "MEET ME IN ST LOUIS (1944)",
     "start": "2026-12-17T13:00:00-08:00",
     "theater": "Academy Theater",
@@ -6766,6 +8251,15 @@
     "poster": "https://ticketing.useast.veezi.com/Media/Poster?siteToken=wa27tvhkay8eqf8wswr30vk6xg&code=0000001664&isHighRes=true",
     "imdb": "https://www.imdb.com/title/tt21357150/",
     "rating": null
+  },
+  {
+    "title": "RAY GUNN",
+    "start": "2026-12-17T15:30:00-08:00",
+    "theater": "Academy Theater",
+    "url": "https://app.formovietickets.com/?id=academytheater&rtn=862660",
+    "poster": "https://app.formovietickets.com/schedules/graphics/62A5A791572FE2219CF0A106C5CDDFE5418F048675EA597CD1BE098ECE3DBC15_200_300_85.jpg",
+    "imdb": "https://www.imdb.com/title/tt18270542/",
+    "rating": 7.5
   },
   {
     "title": "Dune: Part Three",
@@ -7162,6 +8656,15 @@
     "poster": "https://app.formovietickets.com/schedules/graphics/C8D9E8DBF7E3A535CA309E4F16A4971039BFFCCFA8B8DA2DEE2FBAD47F8BAED1_200_300_85.jpg",
     "imdb": "https://www.imdb.com/title/tt21357150/",
     "rating": null
+  },
+  {
+    "title": "All of a Sudden",
+    "start": "2026-12-18T18:15:00-08:00",
+    "theater": "Living Room Theaters",
+    "url": "https://pdx.livingroomtheaters.com/movie/all-of-a-sudden",
+    "poster": "https://indy-systems.imgix.net/dkyah4144a7xc5ez16av8tipr77u?fit=crop&w=400&h=600&fm=jpeg&auto=format,compress",
+    "imdb": "https://www.imdb.com/title/tt36834996/",
+    "rating": 7.9
   },
   {
     "title": "Dune: Part Three",
@@ -7668,6 +9171,15 @@
     "rating": 8.6
   },
   {
+    "title": "All of a Sudden",
+    "start": "2026-12-19T18:15:00-08:00",
+    "theater": "Living Room Theaters",
+    "url": "https://pdx.livingroomtheaters.com/movie/all-of-a-sudden",
+    "poster": "https://indy-systems.imgix.net/dkyah4144a7xc5ez16av8tipr77u?fit=crop&w=400&h=600&fm=jpeg&auto=format,compress",
+    "imdb": "https://www.imdb.com/title/tt36834996/",
+    "rating": 7.9
+  },
+  {
     "title": "Dune: Part Three",
     "start": "2026-12-19T18:30:00-08:00",
     "theater": "Cinema 21",
@@ -7693,6 +9205,15 @@
     "poster": "https://app.formovietickets.com/schedules/graphics/1BCBCF26DE56025F33B742CBD236F386FF72E51085AC934DFD6A12FE5F45FE24_200_300_85.jpg",
     "imdb": "https://www.imdb.com/title/tt31378509/",
     "rating": null
+  },
+  {
+    "title": "The Muppet Christmas Carol",
+    "start": "2026-12-19T19:00:00-08:00",
+    "theater": "Cinemagic",
+    "url": "https://tickets.thecinemagictheater.com/movie/the-muppet-christmas-carol",
+    "poster": "https://indy-systems.imgix.net/c94umxxls1ndzzd2e7bqhvopkxd0?fit=crop&w=400&h=600&fm=jpeg&auto=format,compress",
+    "imdb": "https://www.imdb.com/title/tt0104940/",
+    "rating": 7.8
   },
   {
     "title": "Sean Jordan: Holiday Variety Show",
@@ -8152,6 +9673,15 @@
     "poster": "https://app.formovietickets.com/schedules/graphics/C8D9E8DBF7E3A535CA309E4F16A4971039BFFCCFA8B8DA2DEE2FBAD47F8BAED1_200_300_85.jpg",
     "imdb": "https://www.imdb.com/title/tt21357150/",
     "rating": null
+  },
+  {
+    "title": "All of a Sudden",
+    "start": "2026-12-20T18:15:00-08:00",
+    "theater": "Living Room Theaters",
+    "url": "https://pdx.livingroomtheaters.com/movie/all-of-a-sudden",
+    "poster": "https://indy-systems.imgix.net/dkyah4144a7xc5ez16av8tipr77u?fit=crop&w=400&h=600&fm=jpeg&auto=format,compress",
+    "imdb": "https://www.imdb.com/title/tt36834996/",
+    "rating": 7.9
   },
   {
     "title": "Dune: Part Three",
@@ -9018,6 +10548,15 @@
     "rating": 7.6
   },
   {
+    "title": "The Muppet Christmas Carol",
+    "start": "2026-12-23T17:00:00-08:00",
+    "theater": "Cinemagic",
+    "url": "https://tickets.thecinemagictheater.com/movie/the-muppet-christmas-carol",
+    "poster": "https://indy-systems.imgix.net/c94umxxls1ndzzd2e7bqhvopkxd0?fit=crop&w=400&h=600&fm=jpeg&auto=format,compress",
+    "imdb": "https://www.imdb.com/title/tt0104940/",
+    "rating": 7.8
+  },
+  {
     "title": "DUNE PART THREE",
     "start": "2026-12-23T17:20:00-08:00",
     "theater": "Studio One",
@@ -9261,6 +10800,15 @@
     "rating": null
   },
   {
+    "title": "The Muppet Christmas Carol",
+    "start": "2026-12-24T14:00:00-08:00",
+    "theater": "Cinemagic",
+    "url": "https://tickets.thecinemagictheater.com/movie/the-muppet-christmas-carol",
+    "poster": "https://indy-systems.imgix.net/c94umxxls1ndzzd2e7bqhvopkxd0?fit=crop&w=400&h=600&fm=jpeg&auto=format,compress",
+    "imdb": "https://www.imdb.com/title/tt0104940/",
+    "rating": 7.8
+  },
+  {
     "title": "Avengers: Doomsday",
     "start": "2026-12-24T14:15:00-08:00",
     "theater": "St. Johns Cinema",
@@ -9412,6 +10960,15 @@
     "poster": "https://app.formovietickets.com/schedules/graphics/76C62FED21CBA13DCD0C5B3B0731AEC8C2DCBB4BB17F66FD64190247B0495C9D_200_300_85.jpg",
     "imdb": "https://www.imdb.com/title/tt35514120/",
     "rating": null
+  },
+  {
+    "title": "The Muppet Christmas Carol",
+    "start": "2026-12-24T18:00:00-08:00",
+    "theater": "Cinemagic",
+    "url": "https://tickets.thecinemagictheater.com/movie/the-muppet-christmas-carol",
+    "poster": "https://indy-systems.imgix.net/c94umxxls1ndzzd2e7bqhvopkxd0?fit=crop&w=400&h=600&fm=jpeg&auto=format,compress",
+    "imdb": "https://www.imdb.com/title/tt0104940/",
+    "rating": 7.8
   },
   {
     "title": "AVENGERS: DOOMSDAY",
@@ -12417,6 +13974,123 @@
     "url": "https://app.formovietickets.com/?id=studioone&rtn=895645",
     "poster": "https://app.formovietickets.com/schedules/graphics/C8D9E8DBF7E3A535CA309E4F16A4971039BFFCCFA8B8DA2DEE2FBAD47F8BAED1_200_300_85.jpg",
     "imdb": "https://www.imdb.com/title/tt21357150/",
+    "rating": null
+  },
+  {
+    "title": "WERWULF",
+    "start": "2027-01-01T11:45:00-08:00",
+    "theater": "Academy Theater",
+    "url": "https://app.formovietickets.com/?id=academytheater&rtn=862660",
+    "poster": "https://app.formovietickets.com/schedules/graphics/F69866D03AD3227F2CCDC26197494A94DA0CC76EF16DAB6A201AB374643E3797_200_300_85.jpg",
+    "imdb": "https://www.imdb.com/title/tt35514120/",
+    "rating": null
+  },
+  {
+    "title": "Dune: Part Three",
+    "start": "2027-01-01T12:15:00-08:00",
+    "theater": "Living Room Theaters",
+    "url": "https://pdx.livingroomtheaters.com/movie/dune-part-three",
+    "poster": "https://indy-systems.imgix.net/9hj9px0aken5a9xfy5sy8m5mzcqi?fit=crop&w=400&h=600&fm=jpeg&auto=format,compress",
+    "imdb": "https://www.imdb.com/title/tt31378509/",
+    "rating": null
+  },
+  {
+    "title": "WERWULF in 35mm",
+    "start": "2027-01-01T13:00:00-08:00",
+    "theater": "Hollywood Theatre",
+    "url": "https://hollywoodtheatre.org/show/werwulf-in-35mm/",
+    "poster": "https://i0.wp.com/hollywoodtheatre.org/wp-content/uploads/2026/10/werwulf.jpg?fit=1280%2C809&ssl=1",
+    "imdb": "https://www.imdb.com/title/tt35514120/",
+    "rating": null
+  },
+  {
+    "title": "WERWULF",
+    "start": "2027-01-01T15:15:00-08:00",
+    "theater": "Academy Theater",
+    "url": "https://app.formovietickets.com/?id=academytheater&rtn=862660",
+    "poster": "https://app.formovietickets.com/schedules/graphics/F69866D03AD3227F2CCDC26197494A94DA0CC76EF16DAB6A201AB374643E3797_200_300_85.jpg",
+    "imdb": "https://www.imdb.com/title/tt35514120/",
+    "rating": null
+  },
+  {
+    "title": "Dune: Part Three",
+    "start": "2027-01-01T15:30:00-08:00",
+    "theater": "Living Room Theaters",
+    "url": "https://pdx.livingroomtheaters.com/movie/dune-part-three",
+    "poster": "https://indy-systems.imgix.net/9hj9px0aken5a9xfy5sy8m5mzcqi?fit=crop&w=400&h=600&fm=jpeg&auto=format,compress",
+    "imdb": "https://www.imdb.com/title/tt31378509/",
+    "rating": null
+  },
+  {
+    "title": "WERWULF in 35mm",
+    "start": "2027-01-01T16:15:00-08:00",
+    "theater": "Hollywood Theatre",
+    "url": "https://hollywoodtheatre.org/show/werwulf-in-35mm/",
+    "poster": "https://i0.wp.com/hollywoodtheatre.org/wp-content/uploads/2026/10/werwulf.jpg?fit=1280%2C809&ssl=1",
+    "imdb": "https://www.imdb.com/title/tt35514120/",
+    "rating": null
+  },
+  {
+    "title": "WERWULF",
+    "start": "2027-01-01T16:50:00-08:00",
+    "theater": "Kiggins Theatre",
+    "url": "https://www.kigginstheatre.com/movie/werwulf",
+    "poster": "https://indy-systems.imgix.net/emht4syqnpau8b81ovcyybodyvsx?fit=crop&w=400&h=600&fm=jpeg&auto=format,compress",
+    "imdb": "https://www.imdb.com/title/tt35514120/",
+    "rating": null
+  },
+  {
+    "title": "WERWULF",
+    "start": "2027-01-01T18:45:00-08:00",
+    "theater": "Academy Theater",
+    "url": "https://app.formovietickets.com/?id=academytheater&rtn=862660",
+    "poster": "https://app.formovietickets.com/schedules/graphics/F69866D03AD3227F2CCDC26197494A94DA0CC76EF16DAB6A201AB374643E3797_200_300_85.jpg",
+    "imdb": "https://www.imdb.com/title/tt35514120/",
+    "rating": null
+  },
+  {
+    "title": "Dune: Part Three",
+    "start": "2027-01-01T18:45:00-08:00",
+    "theater": "Living Room Theaters",
+    "url": "https://pdx.livingroomtheaters.com/movie/dune-part-three",
+    "poster": "https://indy-systems.imgix.net/9hj9px0aken5a9xfy5sy8m5mzcqi?fit=crop&w=400&h=600&fm=jpeg&auto=format,compress",
+    "imdb": "https://www.imdb.com/title/tt31378509/",
+    "rating": null
+  },
+  {
+    "title": "WERWULF in 35mm",
+    "start": "2027-01-01T19:30:00-08:00",
+    "theater": "Hollywood Theatre",
+    "url": "https://hollywoodtheatre.org/show/werwulf-in-35mm/",
+    "poster": "https://i0.wp.com/hollywoodtheatre.org/wp-content/uploads/2026/10/werwulf.jpg?fit=1280%2C809&ssl=1",
+    "imdb": "https://www.imdb.com/title/tt35514120/",
+    "rating": null
+  },
+  {
+    "title": "WERWULF",
+    "start": "2027-01-01T19:30:00-08:00",
+    "theater": "Kiggins Theatre",
+    "url": "https://www.kigginstheatre.com/movie/werwulf",
+    "poster": "https://indy-systems.imgix.net/emht4syqnpau8b81ovcyybodyvsx?fit=crop&w=400&h=600&fm=jpeg&auto=format,compress",
+    "imdb": "https://www.imdb.com/title/tt35514120/",
+    "rating": null
+  },
+  {
+    "title": "WERWULF",
+    "start": "2027-01-01T21:25:00-08:00",
+    "theater": "Academy Theater",
+    "url": "https://app.formovietickets.com/?id=academytheater&rtn=862660",
+    "poster": "https://app.formovietickets.com/schedules/graphics/F69866D03AD3227F2CCDC26197494A94DA0CC76EF16DAB6A201AB374643E3797_200_300_85.jpg",
+    "imdb": "https://www.imdb.com/title/tt35514120/",
+    "rating": null
+  },
+  {
+    "title": "Dune: Part Three",
+    "start": "2027-01-01T21:40:00-08:00",
+    "theater": "Living Room Theaters",
+    "url": "https://pdx.livingroomtheaters.com/movie/dune-part-three",
+    "poster": "https://indy-systems.imgix.net/9hj9px0aken5a9xfy5sy8m5mzcqi?fit=crop&w=400&h=600&fm=jpeg&auto=format,compress",
+    "imdb": "https://www.imdb.com/title/tt31378509/",
     "rating": null
   }
 ]

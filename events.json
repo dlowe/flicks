@@ -1,636 +1,6 @@
 [
   {
     "title": "The Only Living Pickpocket In New York",
-    "start": "2026-12-09T11:45:00-08:00",
-    "theater": "Living Room Theaters",
-    "url": "https://pdx.livingroomtheaters.com/movie/the-only-living-pickpocket-in-new-york",
-    "poster": "https://indy-systems.imgix.net/cc68fqmdn3ao8pqh94wr0zxinbg1?fit=crop&w=400&h=600&fm=jpeg&auto=format,compress",
-    "imdb": "https://www.imdb.com/title/tt36482679/",
-    "rating": 7.3
-  },
-  {
-    "title": "Elsinore",
-    "start": "2026-12-09T12:00:00-08:00",
-    "theater": "Living Room Theaters",
-    "url": "https://pdx.livingroomtheaters.com/movie/elsinore",
-    "poster": "https://indy-systems.imgix.net/ua58lul68xcjf72eh0mxoipuhnav?fit=crop&w=400&h=600&fm=jpeg&auto=format,compress",
-    "imdb": "https://www.imdb.com/title/tt37363222/",
-    "rating": 7.8
-  },
-  {
-    "title": "Wild Horse Nine",
-    "start": "2026-12-09T12:00:00-08:00",
-    "theater": "Living Room Theaters",
-    "url": "https://pdx.livingroomtheaters.com/movie/wild-horse-nine",
-    "poster": "https://indy-systems.imgix.net/wsf7pzfjcfanco8l29kc2olpv2i5?fit=crop&w=400&h=600&fm=jpeg&auto=format,compress",
-    "imdb": "https://www.imdb.com/title/tt15799564/",
-    "rating": 8.1
-  },
-  {
-    "title": "WILDWOOD",
-    "start": "2026-12-09T12:30:00-08:00",
-    "theater": "Academy Theater",
-    "url": "https://app.formovietickets.com/?id=academytheater&rtn=862660",
-    "poster": "https://app.formovietickets.com/schedules/graphics/973EFC45DFE2F07EB4E70D4C835010018611C4E6A3200087D820FEC10C3FBEC4_200_300_85.jpg",
-    "imdb": "https://www.imdb.com/title/tt2056785/",
-    "rating": 8.5
-  },
-  {
-    "title": "Wildwood",
-    "start": "2026-12-09T12:30:00-08:00",
-    "theater": "Living Room Theaters",
-    "url": "https://pdx.livingroomtheaters.com/movie/wildwood",
-    "poster": "https://indy-systems.imgix.net/nn9pf8dq1oivvs27l4mwcf21ei9a?fit=crop&w=400&h=600&fm=jpeg&auto=format,compress",
-    "imdb": "https://www.imdb.com/title/tt2056785/",
-    "rating": 8.5
-  },
-  {
-    "title": "RAY GUNN",
-    "start": "2026-12-09T12:45:00-08:00",
-    "theater": "Academy Theater",
-    "url": "https://app.formovietickets.com/?id=academytheater&rtn=862660",
-    "poster": "https://app.formovietickets.com/schedules/graphics/62A5A791572FE2219CF0A106C5CDDFE5418F048675EA597CD1BE098ECE3DBC15_200_300_85.jpg",
-    "imdb": "https://www.imdb.com/title/tt18270542/",
-    "rating": 7.6
-  },
-  {
-    "title": "STAR TREK: FIRST CONTACT",
-    "start": "2026-12-09T13:00:00-08:00",
-    "theater": "Academy Theater",
-    "url": "https://app.formovietickets.com/?id=academytheater&rtn=862660",
-    "poster": "https://app.formovietickets.com/schedules/graphics/F8F4AB9D3C4CE8EE09E2603B018D057404973BF4A88960C33E7E5C474E43780D_200_300_85.jpg",
-    "imdb": "https://www.imdb.com/title/tt0117731/",
-    "rating": 7.6
-  },
-  {
-    "title": "Behemoth!",
-    "start": "2026-12-09T13:00:00-08:00",
-    "theater": "Living Room Theaters",
-    "url": "https://pdx.livingroomtheaters.com/movie/behemoth",
-    "poster": "https://indy-systems.imgix.net/kul88syitbqt0zjmrf7wcxsg9d6s?fit=crop&w=400&h=600&fm=jpeg&auto=format,compress",
-    "imdb": "https://www.imdb.com/title/tt36415529/",
-    "rating": 7.2
-  },
-  {
-    "title": "Minotaur",
-    "start": "2026-12-09T13:35:00-08:00",
-    "theater": "Living Room Theaters",
-    "url": "https://pdx.livingroomtheaters.com/movie/minotaur",
-    "poster": "https://indy-systems.imgix.net/johkr2sx1ivmyrg5dd7f75gmm1ov?fit=crop&w=400&h=600&fm=jpeg&auto=format,compress",
-    "imdb": "https://www.imdb.com/title/tt37118301/",
-    "rating": 7.6
-  },
-  {
-    "title": "Elsinore",
-    "start": "2026-12-09T14:20:00-08:00",
-    "theater": "Living Room Theaters",
-    "url": "https://pdx.livingroomtheaters.com/movie/elsinore",
-    "poster": "https://indy-systems.imgix.net/ua58lul68xcjf72eh0mxoipuhnav?fit=crop&w=400&h=600&fm=jpeg&auto=format,compress",
-    "imdb": "https://www.imdb.com/title/tt37363222/",
-    "rating": 7.8
-  },
-  {
-    "title": "Wild Horse Nine",
-    "start": "2026-12-09T14:30:00-08:00",
-    "theater": "Living Room Theaters",
-    "url": "https://pdx.livingroomtheaters.com/movie/wild-horse-nine",
-    "poster": "https://indy-systems.imgix.net/wsf7pzfjcfanco8l29kc2olpv2i5?fit=crop&w=400&h=600&fm=jpeg&auto=format,compress",
-    "imdb": "https://www.imdb.com/title/tt15799564/",
-    "rating": 8.1
-  },
-  {
-    "title": "YOU CAN SEE EVERYTHING (OPEN CAPTION)",
-    "start": "2026-12-09T15:00:00-08:00",
-    "theater": "Laurelhurst Theater",
-    "url": "https://app.formovietickets.com/?id=laurelhurst&rtn=3677",
-    "poster": "https://m.media-amazon.com/images/M/MV5BZDUwOWFlMWMtZjFkOC00YmE2LWI2MmUtNGFiMGE2MGUzZmNlXkEyXkFqcGc@._V1_QL75_UX190_.jpg",
-    "imdb": "https://www.imdb.com/title/tt45368240/",
-    "rating": 8.7
-  },
-  {
-    "title": "HEXED",
-    "start": "2026-12-09T15:00:00-08:00",
-    "theater": "Studio One",
-    "url": "https://app.formovietickets.com/?id=studioone&rtn=895645",
-    "poster": "https://app.formovietickets.com/schedules/graphics/F26F82AD52BE533770B6ADF4572B8AF991CA2420995DB39D0A723AC489574ED0_200_300_85.jpg",
-    "imdb": "https://www.imdb.com/title/tt38077943/",
-    "rating": 6.6
-  },
-  {
-    "title": "ELSINORE (OPEN CAPTION)",
-    "start": "2026-12-09T15:15:00-08:00",
-    "theater": "Laurelhurst Theater",
-    "url": "https://app.formovietickets.com/?id=laurelhurst&rtn=3677",
-    "poster": "https://m.media-amazon.com/images/M/MV5BNDczMTRhNTItOTlmOC00MmE2LWEzODMtNGViMDE3NWE1NDY0XkEyXkFqcGc@._V1_QL75_UX190_.jpg",
-    "imdb": "https://www.imdb.com/title/tt37363222/",
-    "rating": 7.8
-  },
-  {
-    "title": "FOCKER IN LAW",
-    "start": "2026-12-09T15:15:00-08:00",
-    "theater": "Studio One",
-    "url": "https://app.formovietickets.com/?id=studioone&rtn=895645",
-    "poster": "https://app.formovietickets.com/schedules/graphics/4270FC5FA9B10F13DA539A295567A5B5D1B913E032CC89CDA062EAA575680D97_200_300_85.jpg",
-    "imdb": "https://www.imdb.com/title/tt34966140/",
-    "rating": 6.4
-  },
-  {
-    "title": "Wildwood",
-    "start": "2026-12-09T15:20:00-08:00",
-    "theater": "Living Room Theaters",
-    "url": "https://pdx.livingroomtheaters.com/movie/wildwood",
-    "poster": "https://indy-systems.imgix.net/nn9pf8dq1oivvs27l4mwcf21ei9a?fit=crop&w=400&h=600&fm=jpeg&auto=format,compress",
-    "imdb": "https://www.imdb.com/title/tt2056785/",
-    "rating": 8.5
-  },
-  {
-    "title": "I PLAY ROCKY",
-    "start": "2026-12-09T15:25:00-08:00",
-    "theater": "Studio One",
-    "url": "https://app.formovietickets.com/?id=studioone&rtn=895645",
-    "poster": "https://app.formovietickets.com/schedules/graphics/4425AE8612FD021BF68F6E354B78669ED18BB3EB8050F468490F8489BABC0CC0_200_300_85.jpg",
-    "imdb": "https://www.imdb.com/title/tt11995650/",
-    "rating": 8.2
-  },
-  {
-    "title": "Elsinore",
-    "start": "2026-12-09T15:30:00-08:00",
-    "theater": "Cinema 21",
-    "url": "https://www.cinema21.com/movie/elsinore",
-    "poster": "https://img.vwassets.com/cinema21.com/vertical_38b01bfa-d26b-4f67-9698-ce9a98dc9082.jpg",
-    "imdb": "https://www.imdb.com/title/tt37363222/",
-    "rating": 7.8
-  },
-  {
-    "title": "BEHEMOTH (OPEN CAPTION)",
-    "start": "2026-12-09T15:30:00-08:00",
-    "theater": "Laurelhurst Theater",
-    "url": "https://app.formovietickets.com/?id=laurelhurst&rtn=3677",
-    "poster": "https://m.media-amazon.com/images/M/MV5BMDMzOGVkMDktZDg3Zi00MDk2LWJjN2QtZjdmMTg3NDE0YjdlXkEyXkFqcGc@._V1_QL75_UX190_.jpg",
-    "imdb": "https://www.imdb.com/title/tt36415529/",
-    "rating": 7.2
-  },
-  {
-    "title": "WILDWOOD",
-    "start": "2026-12-09T15:40:00-08:00",
-    "theater": "Studio One",
-    "url": "https://app.formovietickets.com/?id=studioone&rtn=895645",
-    "poster": "https://app.formovietickets.com/schedules/graphics/22AEC3EF7F4480876CEA647FCCF6093E57D2133173DA6BCE3A1DF67574079DDB_200_300_85.jpg",
-    "imdb": "https://www.imdb.com/title/tt2056785/",
-    "rating": 8.5
-  },
-  {
-    "title": "Behemoth!",
-    "start": "2026-12-09T15:45:00-08:00",
-    "theater": "Cinema 21",
-    "url": "https://www.cinema21.com/movie/behemoth",
-    "poster": "https://img.vwassets.com/cinema21.com/vertical_b53c1b18-b3ea-428d-a61f-5d707c1286de.jpg",
-    "imdb": "https://www.imdb.com/title/tt36415529/",
-    "rating": 7.2
-  },
-  {
-    "title": "RAY GUNN (OPEN CAPTION)",
-    "start": "2026-12-09T15:45:00-08:00",
-    "theater": "Laurelhurst Theater",
-    "url": "https://app.formovietickets.com/?id=laurelhurst&rtn=3677",
-    "poster": "https://m.media-amazon.com/images/M/MV5BYWVjYTliYzQtNTNiMi00NGM2LTk4Y2UtOTNiN2I2ZWNjNTI4XkEyXkFqcGc@._V1_QL75_UX190_.jpg",
-    "imdb": "https://www.imdb.com/title/tt18270542/",
-    "rating": 7.6
-  },
-  {
-    "title": "Behemoth!",
-    "start": "2026-12-09T15:50:00-08:00",
-    "theater": "Living Room Theaters",
-    "url": "https://pdx.livingroomtheaters.com/movie/behemoth",
-    "poster": "https://indy-systems.imgix.net/kul88syitbqt0zjmrf7wcxsg9d6s?fit=crop&w=400&h=600&fm=jpeg&auto=format,compress",
-    "imdb": "https://www.imdb.com/title/tt36415529/",
-    "rating": 7.2
-  },
-  {
-    "title": "RAY GUNN",
-    "start": "2026-12-09T16:00:00-08:00",
-    "theater": "Academy Theater",
-    "url": "https://app.formovietickets.com/?id=academytheater&rtn=862660",
-    "poster": "https://app.formovietickets.com/schedules/graphics/62A5A791572FE2219CF0A106C5CDDFE5418F048675EA597CD1BE098ECE3DBC15_200_300_85.jpg",
-    "imdb": "https://www.imdb.com/title/tt18270542/",
-    "rating": 7.6
-  },
-  {
-    "title": "Club Kid",
-    "start": "2026-12-09T16:00:00-08:00",
-    "theater": "Cinema 21",
-    "url": "https://www.cinema21.com/movie/club-kid",
-    "poster": "https://img.vwassets.com/cinema21.com/vertical_52e28a3e-9d09-42a2-91cd-44c780187823.jpg",
-    "imdb": "https://www.imdb.com/title/tt38058097/",
-    "rating": 8.1
-  },
-  {
-    "title": "Wildwood",
-    "start": "2026-12-09T16:00:00-08:00",
-    "theater": "St. Johns Cinema",
-    "url": "https://ticketing.useast.veezi.com/purchase/19870?siteToken=wa27tvhkay8eqf8wswr30vk6xg",
-    "poster": "https://ticketing.useast.veezi.com/Media/Poster?siteToken=wa27tvhkay8eqf8wswr30vk6xg&code=0000001637&isHighRes=true",
-    "imdb": "https://www.imdb.com/title/tt2056785/",
-    "rating": 8.5
-  },
-  {
-    "title": "VIOLENT NIGHT 2",
-    "start": "2026-12-09T16:00:00-08:00",
-    "theater": "Studio One",
-    "url": "https://app.formovietickets.com/?id=studioone&rtn=895645",
-    "poster": "https://app.formovietickets.com/schedules/graphics/D4E4D0FDCB8BC1961F98893E3EC3EED890C2E72384825D040BAAA5F01991E74F_200_300_85.jpg",
-    "imdb": "https://www.imdb.com/title/tt32432428/",
-    "rating": 6.4
-  },
-  {
-    "title": "WILDWOOD",
-    "start": "2026-12-09T16:15:00-08:00",
-    "theater": "Academy Theater",
-    "url": "https://app.formovietickets.com/?id=academytheater&rtn=862660",
-    "poster": "https://app.formovietickets.com/schedules/graphics/973EFC45DFE2F07EB4E70D4C835010018611C4E6A3200087D820FEC10C3FBEC4_200_300_85.jpg",
-    "imdb": "https://www.imdb.com/title/tt2056785/",
-    "rating": 8.5
-  },
-  {
-    "title": "Wild Horse Nine",
-    "start": "2026-12-09T16:15:00-08:00",
-    "theater": "St. Johns Cinema",
-    "url": "https://ticketing.useast.veezi.com/purchase/19875?siteToken=wa27tvhkay8eqf8wswr30vk6xg",
-    "poster": "https://ticketing.useast.veezi.com/Media/Poster?siteToken=wa27tvhkay8eqf8wswr30vk6xg&code=0000001669&isHighRes=true",
-    "imdb": "https://www.imdb.com/title/tt15799564/",
-    "rating": 8.1
-  },
-  {
-    "title": "Paper Tiger",
-    "start": "2026-12-09T16:20:00-08:00",
-    "theater": "Living Room Theaters",
-    "url": "https://pdx.livingroomtheaters.com/movie/paper-tiger",
-    "poster": "https://indy-systems.imgix.net/p10al13vei9xgnoyedyfbmkan5ha?fit=crop&w=400&h=600&fm=jpeg&auto=format,compress",
-    "imdb": "https://www.imdb.com/title/tt34385689/",
-    "rating": 7.0
-  },
-  {
-    "title": "LARS AND THE REAL GIRL (2007)",
-    "start": "2026-12-09T16:30:00-08:00",
-    "theater": "Academy Theater",
-    "url": "https://app.formovietickets.com/?id=academytheater&rtn=862660",
-    "poster": "https://m.media-amazon.com/images/M/MV5BZThiOTA4N2UtNzJiYS00MDI0LWI3OWItYzYxYzU3M2YwM2M4XkEyXkFqcGc@._V1_QL75_UX190_.jpg",
-    "imdb": "https://www.imdb.com/title/tt0805564/",
-    "rating": 7.3
-  },
-  {
-    "title": "Minotaur",
-    "start": "2026-12-09T16:30:00-08:00",
-    "theater": "Living Room Theaters",
-    "url": "https://pdx.livingroomtheaters.com/movie/minotaur",
-    "poster": "https://indy-systems.imgix.net/johkr2sx1ivmyrg5dd7f75gmm1ov?fit=crop&w=400&h=600&fm=jpeg&auto=format,compress",
-    "imdb": "https://www.imdb.com/title/tt37118301/",
-    "rating": 7.6
-  },
-  {
-    "title": "Home Alone",
-    "start": "2026-12-09T16:40:00-08:00",
-    "theater": "Cinemagic",
-    "url": "https://tickets.thecinemagictheater.com/movie/home-alone-2",
-    "poster": "https://indy-systems.imgix.net/f278mq1ao07mm3nt5wc9qn49vjsi?fit=crop&w=400&h=600&fm=jpeg&auto=format,compress",
-    "imdb": "https://www.imdb.com/title/tt0099785/",
-    "rating": 7.8
-  },
-  {
-    "title": "Elsinore",
-    "start": "2026-12-09T16:40:00-08:00",
-    "theater": "Living Room Theaters",
-    "url": "https://pdx.livingroomtheaters.com/movie/elsinore",
-    "poster": "https://indy-systems.imgix.net/ua58lul68xcjf72eh0mxoipuhnav?fit=crop&w=400&h=600&fm=jpeg&auto=format,compress",
-    "imdb": "https://www.imdb.com/title/tt37363222/",
-    "rating": 7.8
-  },
-  {
-    "title": "ELSINORE",
-    "start": "2026-12-09T16:40:00-08:00",
-    "theater": "Moreland Theater",
-    "url": "https://app.formovietickets.com/?id=moreland&rtn=697452",
-    "poster": "https://app.formovietickets.com/schedules/graphics/BC1E509B7E46411E7788E68F981BEDBB19243BFA5407B52D3EE0787E75E58882_200_300_85.jpg",
-    "imdb": "https://www.imdb.com/title/tt37363222/",
-    "rating": 7.8
-  },
-  {
-    "title": "BEING HEUMANN",
-    "start": "2026-12-09T16:45:00-08:00",
-    "theater": "Kiggins Theatre",
-    "url": "https://www.kigginstheatre.com/movie/being-heumann",
-    "poster": "https://indy-systems.imgix.net/fmqbckmamoddweyibx7ybxinevgl?fit=crop&w=400&h=600&fm=jpeg&auto=format,compress",
-    "imdb": "https://www.imdb.com/title/tt15095848/",
-    "rating": 6.9
-  },
-  {
-    "title": "Wild Horse Nine",
-    "start": "2026-12-09T17:00:00-08:00",
-    "theater": "Living Room Theaters",
-    "url": "https://pdx.livingroomtheaters.com/movie/wild-horse-nine",
-    "poster": "https://indy-systems.imgix.net/wsf7pzfjcfanco8l29kc2olpv2i5?fit=crop&w=400&h=600&fm=jpeg&auto=format,compress",
-    "imdb": "https://www.imdb.com/title/tt15799564/",
-    "rating": 8.1
-  },
-  {
-    "title": "I PLAY ROCKY",
-    "start": "2026-12-09T17:20:00-08:00",
-    "theater": "Studio One",
-    "url": "https://app.formovietickets.com/?id=studioone&rtn=895645",
-    "poster": "https://app.formovietickets.com/schedules/graphics/4425AE8612FD021BF68F6E354B78669ED18BB3EB8050F468490F8489BABC0CC0_200_300_85.jpg",
-    "imdb": "https://www.imdb.com/title/tt11995650/",
-    "rating": 8.2
-  },
-  {
-    "title": "HEXED",
-    "start": "2026-12-09T17:30:00-08:00",
-    "theater": "Studio One",
-    "url": "https://app.formovietickets.com/?id=studioone&rtn=895645",
-    "poster": "https://app.formovietickets.com/schedules/graphics/F26F82AD52BE533770B6ADF4572B8AF991CA2420995DB39D0A723AC489574ED0_200_300_85.jpg",
-    "imdb": "https://www.imdb.com/title/tt38077943/",
-    "rating": 6.6
-  },
-  {
-    "title": "HUNGER GAMES SUNRISE  ON THE REAPING",
-    "start": "2026-12-09T17:45:00-08:00",
-    "theater": "Studio One",
-    "url": "https://app.formovietickets.com/?id=studioone&rtn=895645",
-    "poster": "https://app.formovietickets.com/schedules/graphics/C0E48E66DFBA42C29E8F690F32B98D780C21D24E2BA4F1D5CB5D41E26F341949_200_300_85.jpg",
-    "imdb": "https://www.imdb.com/title/tt32558705/",
-    "rating": 7.4
-  },
-  {
-    "title": "RAY GUNN",
-    "start": "2026-12-09T18:00:00-08:00",
-    "theater": "Hollywood Theatre",
-    "url": "https://hollywoodtheatre.org/show/ray-gunn/",
-    "poster": "https://i0.wp.com/hollywoodtheatre.org/wp-content/uploads/2026/10/ray-gunn1.jpg?fit=800%2C450&ssl=1",
-    "imdb": "https://www.imdb.com/title/tt18270542/",
-    "rating": 7.6
-  },
-  {
-    "title": "FOCKER IN LAW",
-    "start": "2026-12-09T18:00:00-08:00",
-    "theater": "Studio One",
-    "url": "https://app.formovietickets.com/?id=studioone&rtn=895645",
-    "poster": "https://app.formovietickets.com/schedules/graphics/4270FC5FA9B10F13DA539A295567A5B5D1B913E032CC89CDA062EAA575680D97_200_300_85.jpg",
-    "imdb": "https://www.imdb.com/title/tt34966140/",
-    "rating": 6.4
-  },
-  {
-    "title": "Wildwood",
-    "start": "2026-12-09T18:15:00-08:00",
-    "theater": "Living Room Theaters",
-    "url": "https://pdx.livingroomtheaters.com/movie/wildwood",
-    "poster": "https://indy-systems.imgix.net/nn9pf8dq1oivvs27l4mwcf21ei9a?fit=crop&w=400&h=600&fm=jpeg&auto=format,compress",
-    "imdb": "https://www.imdb.com/title/tt2056785/",
-    "rating": 8.5
-  },
-  {
-    "title": "Behemoth!",
-    "start": "2026-12-09T18:30:00-08:00",
-    "theater": "Living Room Theaters",
-    "url": "https://pdx.livingroomtheaters.com/movie/behemoth",
-    "poster": "https://indy-systems.imgix.net/kul88syitbqt0zjmrf7wcxsg9d6s?fit=crop&w=400&h=600&fm=jpeg&auto=format,compress",
-    "imdb": "https://www.imdb.com/title/tt36415529/",
-    "rating": 7.2
-  },
-  {
-    "title": "YOU CAN SEE EVERYTHING",
-    "start": "2026-12-09T18:30:00-08:00",
-    "theater": "Studio One",
-    "url": "https://app.formovietickets.com/?id=studioone&rtn=895645",
-    "poster": "https://app.formovietickets.com/schedules/graphics/D87D5BD97EB323BA120E987D7C6841B2988C75CDFED7727146F5A5284B5B5792_200_300_85.jpg",
-    "imdb": "https://www.imdb.com/title/tt45368240/",
-    "rating": 8.7
-  },
-  {
-    "title": "Behemoth!",
-    "start": "2026-12-09T18:45:00-08:00",
-    "theater": "Cinema 21",
-    "url": "https://www.cinema21.com/movie/behemoth",
-    "poster": "https://img.vwassets.com/cinema21.com/vertical_b53c1b18-b3ea-428d-a61f-5d707c1286de.jpg",
-    "imdb": "https://www.imdb.com/title/tt36415529/",
-    "rating": 7.2
-  },
-  {
-    "title": "Coroner to the Stars",
-    "start": "2026-12-09T18:45:00-08:00",
-    "theater": "Living Room Theaters",
-    "url": "https://pdx.livingroomtheaters.com/movie/coroner-to-the-stars",
-    "poster": "https://indy-systems.imgix.net/dxl22troldn5grsgxdk63v0me82u?fit=crop&w=400&h=600&fm=jpeg&auto=format,compress",
-    "imdb": "https://www.imdb.com/title/tt35186504/",
-    "rating": 7.8
-  },
-  {
-    "title": "VIOLENT NIGHT 2",
-    "start": "2026-12-09T18:45:00-08:00",
-    "theater": "Studio One",
-    "url": "https://app.formovietickets.com/?id=studioone&rtn=895645",
-    "poster": "https://app.formovietickets.com/schedules/graphics/D4E4D0FDCB8BC1961F98893E3EC3EED890C2E72384825D040BAAA5F01991E74F_200_300_85.jpg",
-    "imdb": "https://www.imdb.com/title/tt32432428/",
-    "rating": 6.4
-  },
-  {
-    "title": "RAY GUNN",
-    "start": "2026-12-09T19:00:00-08:00",
-    "theater": "Academy Theater",
-    "url": "https://app.formovietickets.com/?id=academytheater&rtn=862660",
-    "poster": "https://app.formovietickets.com/schedules/graphics/62A5A791572FE2219CF0A106C5CDDFE5418F048675EA597CD1BE098ECE3DBC15_200_300_85.jpg",
-    "imdb": "https://www.imdb.com/title/tt18270542/",
-    "rating": 7.6
-  },
-  {
-    "title": "Club Kid",
-    "start": "2026-12-09T19:00:00-08:00",
-    "theater": "Cinema 21",
-    "url": "https://www.cinema21.com/movie/club-kid",
-    "poster": "https://img.vwassets.com/cinema21.com/vertical_52e28a3e-9d09-42a2-91cd-44c780187823.jpg",
-    "imdb": "https://www.imdb.com/title/tt38058097/",
-    "rating": 8.1
-  },
-  {
-    "title": "Tokyo Godfathers",
-    "start": "2026-12-09T19:00:00-08:00",
-    "theater": "Cinemagic",
-    "url": "https://tickets.thecinemagictheater.com/movie/tokyo-godfathers",
-    "poster": "https://indy-systems.imgix.net/iuawz7sj6kib4jyemv2i7i0o1ivi?fit=crop&w=400&h=600&fm=jpeg&auto=format,compress",
-    "imdb": "https://www.imdb.com/title/tt0388473/",
-    "rating": 7.8
-  },
-  {
-    "title": "RUSSIAN FAIRY TALE ANIMATION (Church of Film)",
-    "start": "2026-12-09T19:00:00-08:00",
-    "theater": "Clinton Street Theater",
-    "url": "https://cstpdx.com/event/russian-fairy-tale-animation-church-of-film/",
-    "poster": "https://cstpdx.com/wp-content/uploads/2026/11/cof_russian-poster.png",
-    "imdb": null,
-    "rating": null
-  },
-  {
-    "title": "WILD HORSE NINE with Open Captions",
-    "start": "2026-12-09T19:00:00-08:00",
-    "theater": "Hollywood Theatre",
-    "url": "https://hollywoodtheatre.org/show/wild-horse-nine-with-open-captions/",
-    "poster": "https://i0.wp.com/hollywoodtheatre.org/wp-content/uploads/2026/10/wild-horse-nine1.jpg?fit=1280%2C683&ssl=1",
-    "imdb": "https://www.imdb.com/title/tt15799564/",
-    "rating": 8.1
-  },
-  {
-    "title": "Minotaur",
-    "start": "2026-12-09T19:00:00-08:00",
-    "theater": "Living Room Theaters",
-    "url": "https://pdx.livingroomtheaters.com/movie/minotaur",
-    "poster": "https://indy-systems.imgix.net/johkr2sx1ivmyrg5dd7f75gmm1ov?fit=crop&w=400&h=600&fm=jpeg&auto=format,compress",
-    "imdb": "https://www.imdb.com/title/tt37118301/",
-    "rating": 7.6
-  },
-  {
-    "title": "ELSINORE",
-    "start": "2026-12-09T19:00:00-08:00",
-    "theater": "Moreland Theater",
-    "url": "https://app.formovietickets.com/?id=moreland&rtn=697452",
-    "poster": "https://app.formovietickets.com/schedules/graphics/BC1E509B7E46411E7788E68F981BEDBB19243BFA5407B52D3EE0787E75E58882_200_300_85.jpg",
-    "imdb": "https://www.imdb.com/title/tt37363222/",
-    "rating": 7.8
-  },
-  {
-    "title": "WILDWOOD",
-    "start": "2026-12-09T19:05:00-08:00",
-    "theater": "Studio One",
-    "url": "https://app.formovietickets.com/?id=studioone&rtn=895645",
-    "poster": "https://app.formovietickets.com/schedules/graphics/22AEC3EF7F4480876CEA647FCCF6093E57D2133173DA6BCE3A1DF67574079DDB_200_300_85.jpg",
-    "imdb": "https://www.imdb.com/title/tt2056785/",
-    "rating": 8.5
-  },
-  {
-    "title": "FULL METAL JACKET (1987)",
-    "start": "2026-12-09T19:15:00-08:00",
-    "theater": "Academy Theater",
-    "url": "https://app.formovietickets.com/?id=academytheater&rtn=862660",
-    "poster": "https://app.formovietickets.com/schedules/graphics/0663F1B24C3D21F17588C4BCDD680F939A3B7B2691AAC9E317FE15A907612B01_200_300_85.jpg",
-    "imdb": "https://www.imdb.com/title/tt0093058/",
-    "rating": 8.2
-  },
-  {
-    "title": "Josephine",
-    "start": "2026-12-09T19:15:00-08:00",
-    "theater": "Living Room Theaters",
-    "url": "https://pdx.livingroomtheaters.com/movie/josephine",
-    "poster": "https://indy-systems.imgix.net/84w0cai16mlxgitq4r1elh6ltqs5?fit=crop&w=400&h=600&fm=jpeg&auto=format,compress",
-    "imdb": null,
-    "rating": null
-  },
-  {
-    "title": "Wildwood",
-    "start": "2026-12-09T19:15:00-08:00",
-    "theater": "St. Johns Cinema",
-    "url": "https://ticketing.useast.veezi.com/purchase/19857?siteToken=wa27tvhkay8eqf8wswr30vk6xg",
-    "poster": "https://ticketing.useast.veezi.com/Media/Poster?siteToken=wa27tvhkay8eqf8wswr30vk6xg&code=0000001637&isHighRes=true",
-    "imdb": "https://www.imdb.com/title/tt2056785/",
-    "rating": 8.5
-  },
-  {
-    "title": "WILDWOOD",
-    "start": "2026-12-09T19:30:00-08:00",
-    "theater": "Academy Theater",
-    "url": "https://app.formovietickets.com/?id=academytheater&rtn=862660",
-    "poster": "https://app.formovietickets.com/schedules/graphics/973EFC45DFE2F07EB4E70D4C835010018611C4E6A3200087D820FEC10C3FBEC4_200_300_85.jpg",
-    "imdb": "https://www.imdb.com/title/tt2056785/",
-    "rating": 8.5
-  },
-  {
-    "title": "MY BROTHER\u2019S WEDDING",
-    "start": "2026-12-09T19:30:00-08:00",
-    "theater": "Hollywood Theatre",
-    "url": "https://hollywoodtheatre.org/show/my-brothers-wedding/",
-    "poster": "https://i0.wp.com/hollywoodtheatre.org/wp-content/uploads/2026/11/brothers-wedding-1.jpg?fit=1090%2C642&ssl=1",
-    "imdb": "https://www.imdb.com/title/tt0087763/",
-    "rating": 7.1
-  },
-  {
-    "title": "THE POLAR EXPRESS",
-    "start": "2026-12-09T19:30:00-08:00",
-    "theater": "Kiggins Theatre",
-    "url": "https://www.kigginstheatre.com/movie/the-polar-express",
-    "poster": "https://indy-systems.imgix.net/8b6em7xaqd2enb5eofct8vtondiw?fit=crop&w=400&h=600&fm=jpeg&auto=format,compress",
-    "imdb": "https://www.imdb.com/title/tt0338348/",
-    "rating": 6.6
-  },
-  {
-    "title": "Wild Horse Nine",
-    "start": "2026-12-09T19:30:00-08:00",
-    "theater": "Living Room Theaters",
-    "url": "https://pdx.livingroomtheaters.com/movie/wild-horse-nine",
-    "poster": "https://indy-systems.imgix.net/wsf7pzfjcfanco8l29kc2olpv2i5?fit=crop&w=400&h=600&fm=jpeg&auto=format,compress",
-    "imdb": "https://www.imdb.com/title/tt15799564/",
-    "rating": 8.1
-  },
-  {
-    "title": "Wild Horse Nine",
-    "start": "2026-12-09T19:45:00-08:00",
-    "theater": "St. Johns Cinema",
-    "url": "https://ticketing.useast.veezi.com/purchase/19863?siteToken=wa27tvhkay8eqf8wswr30vk6xg",
-    "poster": "https://ticketing.useast.veezi.com/Media/Poster?siteToken=wa27tvhkay8eqf8wswr30vk6xg&code=0000001669&isHighRes=true",
-    "imdb": "https://www.imdb.com/title/tt15799564/",
-    "rating": 8.1
-  },
-  {
-    "title": "HEXED",
-    "start": "2026-12-09T20:20:00-08:00",
-    "theater": "Studio One",
-    "url": "https://app.formovietickets.com/?id=studioone&rtn=895645",
-    "poster": "https://app.formovietickets.com/schedules/graphics/F26F82AD52BE533770B6ADF4572B8AF991CA2420995DB39D0A723AC489574ED0_200_300_85.jpg",
-    "imdb": "https://www.imdb.com/title/tt38077943/",
-    "rating": 6.6
-  },
-  {
-    "title": "I PLAY ROCKY",
-    "start": "2026-12-09T20:30:00-08:00",
-    "theater": "Studio One",
-    "url": "https://app.formovietickets.com/?id=studioone&rtn=895645",
-    "poster": "https://app.formovietickets.com/schedules/graphics/4425AE8612FD021BF68F6E354B78669ED18BB3EB8050F468490F8489BABC0CC0_200_300_85.jpg",
-    "imdb": "https://www.imdb.com/title/tt11995650/",
-    "rating": 8.2
-  },
-  {
-    "title": "RAY GUNN",
-    "start": "2026-12-09T20:45:00-08:00",
-    "theater": "Hollywood Theatre",
-    "url": "https://hollywoodtheatre.org/show/ray-gunn/",
-    "poster": "https://i0.wp.com/hollywoodtheatre.org/wp-content/uploads/2026/10/ray-gunn1.jpg?fit=800%2C450&ssl=1",
-    "imdb": "https://www.imdb.com/title/tt18270542/",
-    "rating": 7.6
-  },
-  {
-    "title": "FOCKER IN LAW",
-    "start": "2026-12-09T20:45:00-08:00",
-    "theater": "Studio One",
-    "url": "https://app.formovietickets.com/?id=studioone&rtn=895645",
-    "poster": "https://app.formovietickets.com/schedules/graphics/4270FC5FA9B10F13DA539A295567A5B5D1B913E032CC89CDA062EAA575680D97_200_300_85.jpg",
-    "imdb": "https://www.imdb.com/title/tt34966140/",
-    "rating": 6.4
-  },
-  {
-    "title": "HUNGER GAMES SUNRISE  ON THE REAPING",
-    "start": "2026-12-09T21:15:00-08:00",
-    "theater": "Studio One",
-    "url": "https://app.formovietickets.com/?id=studioone&rtn=895645",
-    "poster": "https://app.formovietickets.com/schedules/graphics/C0E48E66DFBA42C29E8F690F32B98D780C21D24E2BA4F1D5CB5D41E26F341949_200_300_85.jpg",
-    "imdb": "https://www.imdb.com/title/tt32558705/",
-    "rating": 7.4
-  },
-  {
-    "title": "VIOLENT NIGHT 2",
-    "start": "2026-12-09T21:30:00-08:00",
-    "theater": "Studio One",
-    "url": "https://app.formovietickets.com/?id=studioone&rtn=895645",
-    "poster": "https://app.formovietickets.com/schedules/graphics/D4E4D0FDCB8BC1961F98893E3EC3EED890C2E72384825D040BAAA5F01991E74F_200_300_85.jpg",
-    "imdb": "https://www.imdb.com/title/tt32432428/",
-    "rating": 6.4
-  },
-  {
-    "title": "The Only Living Pickpocket In New York",
     "start": "2026-12-10T11:45:00-08:00",
     "theater": "Living Room Theaters",
     "url": "https://pdx.livingroomtheaters.com/movie/the-only-living-pickpocket-in-new-york",
@@ -1179,15 +549,6 @@
     "rating": 7.8
   },
   {
-    "title": "Barbara Forever x Lesbian Cinema Club",
-    "start": "2026-12-10T19:00:00-08:00",
-    "theater": "Tomorrow Theater",
-    "url": "https://tomorrowtheater.org/movies/barbara-forever-x-lesbian-cinema-club/",
-    "poster": "https://s3.amazonaws.com/nightjarprod/content/uploads/sites/243/2026/10/08134441/kYjCmL8sg17zoKtm5Pb6Cn4H0nB-scaled.jpg",
-    "imdb": "https://www.imdb.com/title/tt39150008/",
-    "rating": 7.4
-  },
-  {
     "title": "WILDWOOD",
     "start": "2026-12-10T19:05:00-08:00",
     "theater": "Studio One",
@@ -1251,15 +612,6 @@
     "rating": 8.1
   },
   {
-    "title": "HEXED",
-    "start": "2026-12-10T20:20:00-08:00",
-    "theater": "Studio One",
-    "url": "https://app.formovietickets.com/?id=studioone&rtn=895645",
-    "poster": "https://app.formovietickets.com/schedules/graphics/F26F82AD52BE533770B6ADF4572B8AF991CA2420995DB39D0A723AC489574ED0_200_300_85.jpg",
-    "imdb": "https://www.imdb.com/title/tt38077943/",
-    "rating": 6.6
-  },
-  {
     "title": "FOCKER IN LAW",
     "start": "2026-12-10T20:45:00-08:00",
     "theater": "Studio One",
@@ -1287,6 +639,15 @@
     "rating": 7.4
   },
   {
+    "title": "HEXED",
+    "start": "2026-12-10T21:20:00-08:00",
+    "theater": "Studio One",
+    "url": "https://app.formovietickets.com/?id=studioone&rtn=895645",
+    "poster": "https://app.formovietickets.com/schedules/graphics/F26F82AD52BE533770B6ADF4572B8AF991CA2420995DB39D0A723AC489574ED0_200_300_85.jpg",
+    "imdb": "https://www.imdb.com/title/tt38077943/",
+    "rating": 6.6
+  },
+  {
     "title": "FULL METAL JACKET (1987)",
     "start": "2026-12-10T21:30:00-08:00",
     "theater": "Academy Theater",
@@ -1294,15 +655,6 @@
     "poster": "https://app.formovietickets.com/schedules/graphics/0663F1B24C3D21F17588C4BCDD680F939A3B7B2691AAC9E317FE15A907612B01_200_300_85.jpg",
     "imdb": "https://www.imdb.com/title/tt0093058/",
     "rating": 8.2
-  },
-  {
-    "title": "VIOLENT NIGHT 2",
-    "start": "2026-12-10T21:30:00-08:00",
-    "theater": "Studio One",
-    "url": "https://app.formovietickets.com/?id=studioone&rtn=895645",
-    "poster": "https://app.formovietickets.com/schedules/graphics/D4E4D0FDCB8BC1961F98893E3EC3EED890C2E72384825D040BAAA5F01991E74F_200_300_85.jpg",
-    "imdb": "https://www.imdb.com/title/tt32432428/",
-    "rating": 6.4
   },
   {
     "title": "WILDWOOD",
@@ -1401,7 +753,7 @@
     "url": "https://pdx.livingroomtheaters.com/movie/the-further-mis-adventures-of-cliff-booth",
     "poster": "https://indy-systems.imgix.net/1hi1llek32jw8ejcd7bkpcq0f3le?fit=crop&w=400&h=600&fm=jpeg&auto=format,compress",
     "imdb": "https://www.imdb.com/title/tt36408401/",
-    "rating": 7.8
+    "rating": 7.7
   },
   {
     "title": "Behemoth!",
@@ -1428,7 +780,7 @@
     "url": "https://hollywoodtheatre.org/show/the-further-mis-adventures-of-cliff-booth-in-35mm/",
     "poster": "https://i0.wp.com/hollywoodtheatre.org/wp-content/uploads/2026/12/cliff-booth1.jpg?fit=1280%2C719&ssl=1",
     "imdb": "https://www.imdb.com/title/tt36408401/",
-    "rating": 7.8
+    "rating": 7.7
   },
   {
     "title": "Wild Horse Nine",
@@ -1438,15 +790,6 @@
     "poster": "https://indy-systems.imgix.net/wsf7pzfjcfanco8l29kc2olpv2i5?fit=crop&w=400&h=600&fm=jpeg&auto=format,compress",
     "imdb": "https://www.imdb.com/title/tt15799564/",
     "rating": 8.1
-  },
-  {
-    "title": "HEXED",
-    "start": "2026-12-11T14:20:00-08:00",
-    "theater": "Studio One",
-    "url": "https://app.formovietickets.com/?id=studioone&rtn=895645",
-    "poster": "https://app.formovietickets.com/schedules/graphics/F26F82AD52BE533770B6ADF4572B8AF991CA2420995DB39D0A723AC489574ED0_200_300_85.jpg",
-    "imdb": "https://www.imdb.com/title/tt38077943/",
-    "rating": 6.6
   },
   {
     "title": "WILDWOOD",
@@ -1482,7 +825,7 @@
     "url": "https://hollywoodtheatre.org/show/the-further-mis-adventures-of-cliff-booth-digital/",
     "poster": "https://i0.wp.com/hollywoodtheatre.org/wp-content/uploads/2026/12/cliff-booth2.jpg?fit=1280%2C719&ssl=1",
     "imdb": "https://www.imdb.com/title/tt36408401/",
-    "rating": 7.8
+    "rating": 7.7
   },
   {
     "title": "THE FURTHER MISADVENTURES OF CLIFF BOOTH",
@@ -1617,7 +960,7 @@
     "url": "https://pdx.livingroomtheaters.com/movie/the-further-mis-adventures-of-cliff-booth",
     "poster": "https://indy-systems.imgix.net/1hi1llek32jw8ejcd7bkpcq0f3le?fit=crop&w=400&h=600&fm=jpeg&auto=format,compress",
     "imdb": "https://www.imdb.com/title/tt36408401/",
-    "rating": 7.8
+    "rating": 7.7
   },
   {
     "title": "GREMLINS",
@@ -1656,6 +999,15 @@
     "rating": 7.0
   },
   {
+    "title": "WILDWOOD",
+    "start": "2026-12-11T16:20:00-08:00",
+    "theater": "Studio One",
+    "url": "https://app.formovietickets.com/?id=studioone&rtn=895645",
+    "poster": "https://app.formovietickets.com/schedules/graphics/22AEC3EF7F4480876CEA647FCCF6093E57D2133173DA6BCE3A1DF67574079DDB_200_300_85.jpg",
+    "imdb": "https://www.imdb.com/title/tt2056785/",
+    "rating": 8.5
+  },
+  {
     "title": "Paper Tiger",
     "start": "2026-12-11T16:25:00-08:00",
     "theater": "Living Room Theaters",
@@ -1683,13 +1035,13 @@
     "rating": 8.1
   },
   {
-    "title": "HEXED",
+    "title": "Miniplex Rental \u2013 Specialty",
     "start": "2026-12-11T17:00:00-08:00",
-    "theater": "Studio One",
-    "url": "https://app.formovietickets.com/?id=studioone&rtn=895645",
-    "poster": "https://app.formovietickets.com/schedules/graphics/F26F82AD52BE533770B6ADF4572B8AF991CA2420995DB39D0A723AC489574ED0_200_300_85.jpg",
-    "imdb": "https://www.imdb.com/title/tt38077943/",
-    "rating": 6.6
+    "theater": "Hollywood Theatre",
+    "url": "https://moviemadness.org/show/miniplex-rental-specialty/",
+    "poster": "https://i0.wp.com/hollywoodtheatre.org/wp-content/uploads/2026/04/therulesofattraction.jpg?fit=540%2C304&ssl=1",
+    "imdb": null,
+    "rating": null
   },
   {
     "title": "ODYSSEY",
@@ -1725,7 +1077,7 @@
     "url": "https://hollywoodtheatre.org/show/the-further-mis-adventures-of-cliff-booth-in-35mm/",
     "poster": "https://i0.wp.com/hollywoodtheatre.org/wp-content/uploads/2026/12/cliff-booth1.jpg?fit=1280%2C719&ssl=1",
     "imdb": "https://www.imdb.com/title/tt36408401/",
-    "rating": 7.8
+    "rating": 7.7
   },
   {
     "title": "WILDWOOD",
@@ -1896,7 +1248,7 @@
     "url": "https://pdx.livingroomtheaters.com/movie/the-further-mis-adventures-of-cliff-booth",
     "poster": "https://indy-systems.imgix.net/1hi1llek32jw8ejcd7bkpcq0f3le?fit=crop&w=400&h=600&fm=jpeg&auto=format,compress",
     "imdb": "https://www.imdb.com/title/tt36408401/",
-    "rating": 7.8
+    "rating": 7.7
   },
   {
     "title": "VIOLENT NIGHT 2",
@@ -1906,6 +1258,15 @@
     "poster": "https://app.formovietickets.com/schedules/graphics/D4E4D0FDCB8BC1961F98893E3EC3EED890C2E72384825D040BAAA5F01991E74F_200_300_85.jpg",
     "imdb": "https://www.imdb.com/title/tt32432428/",
     "rating": 6.4
+  },
+  {
+    "title": "WILDWOOD",
+    "start": "2026-12-11T19:00:00-08:00",
+    "theater": "Studio One",
+    "url": "https://app.formovietickets.com/?id=studioone&rtn=895645",
+    "poster": "https://app.formovietickets.com/schedules/graphics/22AEC3EF7F4480876CEA647FCCF6093E57D2133173DA6BCE3A1DF67574079DDB_200_300_85.jpg",
+    "imdb": "https://www.imdb.com/title/tt2056785/",
+    "rating": 8.5
   },
   {
     "title": "Elsinore",
@@ -1980,15 +1341,6 @@
     "rating": null
   },
   {
-    "title": "HEXED",
-    "start": "2026-12-11T20:20:00-08:00",
-    "theater": "Studio One",
-    "url": "https://app.formovietickets.com/?id=studioone&rtn=895645",
-    "poster": "https://app.formovietickets.com/schedules/graphics/F26F82AD52BE533770B6ADF4572B8AF991CA2420995DB39D0A723AC489574ED0_200_300_85.jpg",
-    "imdb": "https://www.imdb.com/title/tt38077943/",
-    "rating": 6.6
-  },
-  {
     "title": "Elsinore",
     "start": "2026-12-11T20:45:00-08:00",
     "theater": "Living Room Theaters",
@@ -2049,7 +1401,7 @@
     "url": "https://pdx.livingroomtheaters.com/movie/the-further-mis-adventures-of-cliff-booth",
     "poster": "https://indy-systems.imgix.net/1hi1llek32jw8ejcd7bkpcq0f3le?fit=crop&w=400&h=600&fm=jpeg&auto=format,compress",
     "imdb": "https://www.imdb.com/title/tt36408401/",
-    "rating": 7.8
+    "rating": 7.7
   },
   {
     "title": "WILDWOOD",
@@ -2076,7 +1428,7 @@
     "url": "https://hollywoodtheatre.org/show/the-further-mis-adventures-of-cliff-booth-in-35mm/",
     "poster": "https://i0.wp.com/hollywoodtheatre.org/wp-content/uploads/2026/12/cliff-booth1.jpg?fit=1280%2C719&ssl=1",
     "imdb": "https://www.imdb.com/title/tt36408401/",
-    "rating": 7.8
+    "rating": 7.7
   },
   {
     "title": "Minotaur",
@@ -2313,6 +1665,15 @@
     "rating": null
   },
   {
+    "title": "YOU CAN SEE EVERYTHING",
+    "start": "2026-12-12T12:00:00-08:00",
+    "theater": "Studio One",
+    "url": "https://app.formovietickets.com/?id=studioone&rtn=895645",
+    "poster": "https://app.formovietickets.com/schedules/graphics/D87D5BD97EB323BA120E987D7C6841B2988C75CDFED7727146F5A5284B5B5792_200_300_85.jpg",
+    "imdb": "https://www.imdb.com/title/tt45368240/",
+    "rating": 8.7
+  },
+  {
     "title": "BEHEMOTH",
     "start": "2026-12-12T12:15:00-08:00",
     "theater": "Laurelhurst Theater",
@@ -2320,15 +1681,6 @@
     "poster": "https://app.formovietickets.com/schedules/graphics/5AD5862CF33873594F9B941894A9B610A8E647750ED50A13CAF799DA80B1063E_200_300_85.jpg",
     "imdb": "https://www.imdb.com/title/tt36415529/",
     "rating": 7.2
-  },
-  {
-    "title": "HEXED",
-    "start": "2026-12-12T12:15:00-08:00",
-    "theater": "Studio One",
-    "url": "https://app.formovietickets.com/?id=studioone&rtn=895645",
-    "poster": "https://app.formovietickets.com/schedules/graphics/F26F82AD52BE533770B6ADF4572B8AF991CA2420995DB39D0A723AC489574ED0_200_300_85.jpg",
-    "imdb": "https://www.imdb.com/title/tt38077943/",
-    "rating": 6.6
   },
   {
     "title": "WILDWOOD",
@@ -2367,15 +1719,6 @@
     "rating": 7.6
   },
   {
-    "title": "VIOLENT NIGHT 2",
-    "start": "2026-12-12T12:35:00-08:00",
-    "theater": "Studio One",
-    "url": "https://app.formovietickets.com/?id=studioone&rtn=895645",
-    "poster": "https://app.formovietickets.com/schedules/graphics/D4E4D0FDCB8BC1961F98893E3EC3EED890C2E72384825D040BAAA5F01991E74F_200_300_85.jpg",
-    "imdb": "https://www.imdb.com/title/tt32432428/",
-    "rating": 6.4
-  },
-  {
     "title": "RAY GUNN",
     "start": "2026-12-12T12:45:00-08:00",
     "theater": "Academy Theater",
@@ -2412,6 +1755,15 @@
     "rating": 8.5
   },
   {
+    "title": "VIOLENT NIGHT 2",
+    "start": "2026-12-12T12:45:00-08:00",
+    "theater": "Studio One",
+    "url": "https://app.formovietickets.com/?id=studioone&rtn=895645",
+    "poster": "https://app.formovietickets.com/schedules/graphics/D4E4D0FDCB8BC1961F98893E3EC3EED890C2E72384825D040BAAA5F01991E74F_200_300_85.jpg",
+    "imdb": "https://www.imdb.com/title/tt32432428/",
+    "rating": 6.4
+  },
+  {
     "title": "THREE WISHES FOR CINDERELLA (1973)",
     "start": "2026-12-12T13:00:00-08:00",
     "theater": "Academy Theater",
@@ -2436,7 +1788,7 @@
     "url": "https://pdx.livingroomtheaters.com/movie/the-further-mis-adventures-of-cliff-booth",
     "poster": "https://indy-systems.imgix.net/1hi1llek32jw8ejcd7bkpcq0f3le?fit=crop&w=400&h=600&fm=jpeg&auto=format,compress",
     "imdb": "https://www.imdb.com/title/tt36408401/",
-    "rating": 7.8
+    "rating": 7.7
   },
   {
     "title": "Once Upon a Time in Harlem (2026)",
@@ -2517,7 +1869,7 @@
     "url": "https://hollywoodtheatre.org/show/the-further-mis-adventures-of-cliff-booth-in-35mm/",
     "poster": "https://i0.wp.com/hollywoodtheatre.org/wp-content/uploads/2026/12/cliff-booth1.jpg?fit=1280%2C719&ssl=1",
     "imdb": "https://www.imdb.com/title/tt36408401/",
-    "rating": 7.8
+    "rating": 7.7
   },
   {
     "title": "KLAUS",
@@ -2610,15 +1962,6 @@
     "rating": null
   },
   {
-    "title": "HEXED",
-    "start": "2026-12-12T15:15:00-08:00",
-    "theater": "Studio One",
-    "url": "https://app.formovietickets.com/?id=studioone&rtn=895645",
-    "poster": "https://app.formovietickets.com/schedules/graphics/F26F82AD52BE533770B6ADF4572B8AF991CA2420995DB39D0A723AC489574ED0_200_300_85.jpg",
-    "imdb": "https://www.imdb.com/title/tt38077943/",
-    "rating": 6.6
-  },
-  {
     "title": "MEET ME IN ST LOUIS (1944)",
     "start": "2026-12-12T15:30:00-08:00",
     "theater": "Academy Theater",
@@ -2665,7 +2008,7 @@
   },
   {
     "title": "VIOLENT NIGHT 2",
-    "start": "2026-12-12T15:30:00-08:00",
+    "start": "2026-12-12T15:40:00-08:00",
     "theater": "Studio One",
     "url": "https://app.formovietickets.com/?id=studioone&rtn=895645",
     "poster": "https://app.formovietickets.com/schedules/graphics/D4E4D0FDCB8BC1961F98893E3EC3EED890C2E72384825D040BAAA5F01991E74F_200_300_85.jpg",
@@ -2751,7 +2094,16 @@
     "url": "https://pdx.livingroomtheaters.com/movie/the-further-mis-adventures-of-cliff-booth",
     "poster": "https://indy-systems.imgix.net/1hi1llek32jw8ejcd7bkpcq0f3le?fit=crop&w=400&h=600&fm=jpeg&auto=format,compress",
     "imdb": "https://www.imdb.com/title/tt36408401/",
-    "rating": 7.8
+    "rating": 7.7
+  },
+  {
+    "title": "WILDWOOD",
+    "start": "2026-12-12T16:00:00-08:00",
+    "theater": "Studio One",
+    "url": "https://app.formovietickets.com/?id=studioone&rtn=895645",
+    "poster": "https://app.formovietickets.com/schedules/graphics/22AEC3EF7F4480876CEA647FCCF6093E57D2133173DA6BCE3A1DF67574079DDB_200_300_85.jpg",
+    "imdb": "https://www.imdb.com/title/tt2056785/",
+    "rating": 8.5
   },
   {
     "title": "Paper Tiger",
@@ -2877,16 +2229,7 @@
     "url": "https://hollywoodtheatre.org/show/the-further-mis-adventures-of-cliff-booth-in-35mm/",
     "poster": "https://i0.wp.com/hollywoodtheatre.org/wp-content/uploads/2026/12/cliff-booth1.jpg?fit=1280%2C719&ssl=1",
     "imdb": "https://www.imdb.com/title/tt36408401/",
-    "rating": 7.8
-  },
-  {
-    "title": "EVENT BUFFER",
-    "start": "2026-12-12T18:00:00-08:00",
-    "theater": "Studio One",
-    "url": "https://app.formovietickets.com/?id=studioone&rtn=895645",
-    "poster": null,
-    "imdb": null,
-    "rating": null
+    "rating": 7.7
   },
   {
     "title": "WILDWOOD",
@@ -2896,15 +2239,6 @@
     "poster": "https://app.formovietickets.com/schedules/graphics/22AEC3EF7F4480876CEA647FCCF6093E57D2133173DA6BCE3A1DF67574079DDB_200_300_85.jpg",
     "imdb": "https://www.imdb.com/title/tt2056785/",
     "rating": 8.5
-  },
-  {
-    "title": "Home Alone: CineWhimsy \u2013 An Immersive 4D Holiday Extravaganza by Gosh Darn Delightful (12/12)",
-    "start": "2026-12-12T18:00:00-08:00",
-    "theater": "Tomorrow Theater",
-    "url": "https://tomorrowtheater.org/movies/home-alone-cinewhimsy-an-immersive-4d-holiday-extravaganza-presented-by-gosh-darn-delightful-llc/",
-    "poster": "https://s3.amazonaws.com/nightjarprod/content/uploads/sites/243/2026/08/17124306/IMG_4648.png",
-    "imdb": "https://www.imdb.com/title/tt0099785/",
-    "rating": 7.8
   },
   {
     "title": "Behemoth!",
@@ -2934,15 +2268,6 @@
     "rating": 7.6
   },
   {
-    "title": "VIOLENT NIGHT 2",
-    "start": "2026-12-12T18:25:00-08:00",
-    "theater": "Studio One",
-    "url": "https://app.formovietickets.com/?id=studioone&rtn=895645",
-    "poster": "https://app.formovietickets.com/schedules/graphics/D4E4D0FDCB8BC1961F98893E3EC3EED890C2E72384825D040BAAA5F01991E74F_200_300_85.jpg",
-    "imdb": "https://www.imdb.com/title/tt32432428/",
-    "rating": 6.4
-  },
-  {
     "title": "ELSINORE",
     "start": "2026-12-12T18:30:00-08:00",
     "theater": "Academy Theater",
@@ -2970,15 +2295,6 @@
     "rating": 7.8
   },
   {
-    "title": "EVENT 2.5HRS",
-    "start": "2026-12-12T18:30:00-08:00",
-    "theater": "Studio One",
-    "url": "https://app.formovietickets.com/?id=studioone&rtn=895645",
-    "poster": null,
-    "imdb": null,
-    "rating": null
-  },
-  {
     "title": "Club Kid",
     "start": "2026-12-12T18:45:00-08:00",
     "theater": "Cinema 21",
@@ -3004,15 +2320,6 @@
     "poster": "https://indy-systems.imgix.net/1y1f1au2l4i7eexmipj31b5afb7i?fit=crop&w=400&h=600&fm=jpeg&auto=format,compress",
     "imdb": "https://www.imdb.com/title/tt40564737/",
     "rating": 8.5
-  },
-  {
-    "title": "HEXED",
-    "start": "2026-12-12T18:45:00-08:00",
-    "theater": "Studio One",
-    "url": "https://app.formovietickets.com/?id=studioone&rtn=895645",
-    "poster": "https://app.formovietickets.com/schedules/graphics/F26F82AD52BE533770B6ADF4572B8AF991CA2420995DB39D0A723AC489574ED0_200_300_85.jpg",
-    "imdb": "https://www.imdb.com/title/tt38077943/",
-    "rating": 6.6
   },
   {
     "title": "WILDWOOD",
@@ -3075,7 +2382,7 @@
     "url": "https://pdx.livingroomtheaters.com/movie/the-further-mis-adventures-of-cliff-booth",
     "poster": "https://indy-systems.imgix.net/1hi1llek32jw8ejcd7bkpcq0f3le?fit=crop&w=400&h=600&fm=jpeg&auto=format,compress",
     "imdb": "https://www.imdb.com/title/tt36408401/",
-    "rating": 7.8
+    "rating": 7.7
   },
   {
     "title": "MOULIN ROUGE!",
@@ -3103,6 +2410,15 @@
     "poster": "https://ticketing.useast.veezi.com/Media/Poster?siteToken=wa27tvhkay8eqf8wswr30vk6xg&code=0000001677&isHighRes=true",
     "imdb": "https://www.imdb.com/title/tt38058097/",
     "rating": 8.1
+  },
+  {
+    "title": "VIOLENT NIGHT 2",
+    "start": "2026-12-12T19:15:00-08:00",
+    "theater": "Studio One",
+    "url": "https://app.formovietickets.com/?id=studioone&rtn=895645",
+    "poster": "https://app.formovietickets.com/schedules/graphics/D4E4D0FDCB8BC1961F98893E3EC3EED890C2E72384825D040BAAA5F01991E74F_200_300_85.jpg",
+    "imdb": "https://www.imdb.com/title/tt32432428/",
+    "rating": 6.4
   },
   {
     "title": "END OF THE CENTURY: THE STORY OF THE RAMONES",
@@ -3213,22 +2529,13 @@
     "rating": 7.6
   },
   {
-    "title": "VIOLENT NIGHT 2",
-    "start": "2026-12-12T21:15:00-08:00",
-    "theater": "Studio One",
-    "url": "https://app.formovietickets.com/?id=studioone&rtn=895645",
-    "poster": "https://app.formovietickets.com/schedules/graphics/D4E4D0FDCB8BC1961F98893E3EC3EED890C2E72384825D040BAAA5F01991E74F_200_300_85.jpg",
-    "imdb": "https://www.imdb.com/title/tt32432428/",
-    "rating": 6.4
-  },
-  {
     "title": "The Further Mis-Adventures Of Cliff Booth",
     "start": "2026-12-12T21:25:00-08:00",
     "theater": "Living Room Theaters",
     "url": "https://pdx.livingroomtheaters.com/movie/the-further-mis-adventures-of-cliff-booth",
     "poster": "https://indy-systems.imgix.net/1hi1llek32jw8ejcd7bkpcq0f3le?fit=crop&w=400&h=600&fm=jpeg&auto=format,compress",
     "imdb": "https://www.imdb.com/title/tt36408401/",
-    "rating": 7.8
+    "rating": 7.7
   },
   {
     "title": "NATIONAL LAMPOON'S CHRISTMAS VACATION (1989)",
@@ -3255,7 +2562,7 @@
     "url": "https://hollywoodtheatre.org/show/the-further-mis-adventures-of-cliff-booth-in-35mm/",
     "poster": "https://i0.wp.com/hollywoodtheatre.org/wp-content/uploads/2026/12/cliff-booth1.jpg?fit=1280%2C719&ssl=1",
     "imdb": "https://www.imdb.com/title/tt36408401/",
-    "rating": 7.8
+    "rating": 7.7
   },
   {
     "title": "GREMLINS",
@@ -3301,15 +2608,6 @@
     "poster": "https://indy-systems.imgix.net/84w0cai16mlxgitq4r1elh6ltqs5?fit=crop&w=400&h=600&fm=jpeg&auto=format,compress",
     "imdb": null,
     "rating": null
-  },
-  {
-    "title": "HEXED",
-    "start": "2026-12-12T21:35:00-08:00",
-    "theater": "Studio One",
-    "url": "https://app.formovietickets.com/?id=studioone&rtn=895645",
-    "poster": "https://app.formovietickets.com/schedules/graphics/F26F82AD52BE533770B6ADF4572B8AF991CA2420995DB39D0A723AC489574ED0_200_300_85.jpg",
-    "imdb": "https://www.imdb.com/title/tt38077943/",
-    "rating": 6.6
   },
   {
     "title": "Club Kid",
@@ -3364,6 +2662,15 @@
     "poster": "https://indy-systems.imgix.net/wsf7pzfjcfanco8l29kc2olpv2i5?fit=crop&w=400&h=600&fm=jpeg&auto=format,compress",
     "imdb": "https://www.imdb.com/title/tt15799564/",
     "rating": 8.1
+  },
+  {
+    "title": "VIOLENT NIGHT 2",
+    "start": "2026-12-12T22:00:00-08:00",
+    "theater": "Studio One",
+    "url": "https://app.formovietickets.com/?id=studioone&rtn=895645",
+    "poster": "https://app.formovietickets.com/schedules/graphics/D4E4D0FDCB8BC1961F98893E3EC3EED890C2E72384825D040BAAA5F01991E74F_200_300_85.jpg",
+    "imdb": "https://www.imdb.com/title/tt32432428/",
+    "rating": 6.4
   },
   {
     "title": "The Rocky Horror Picture Show with Sinophelia",
@@ -3615,7 +2922,7 @@
     "url": "https://pdx.livingroomtheaters.com/movie/the-further-mis-adventures-of-cliff-booth",
     "poster": "https://indy-systems.imgix.net/1hi1llek32jw8ejcd7bkpcq0f3le?fit=crop&w=400&h=600&fm=jpeg&auto=format,compress",
     "imdb": "https://www.imdb.com/title/tt36408401/",
-    "rating": 7.8
+    "rating": 7.7
   },
   {
     "title": "Little Women (1994) x Woonwinkel",
@@ -3645,13 +2952,13 @@
     "rating": 6.4
   },
   {
-    "title": "WILDWOOD",
+    "title": "YOU CAN SEE EVERYTHING",
     "start": "2026-12-13T13:15:00-08:00",
     "theater": "Studio One",
     "url": "https://app.formovietickets.com/?id=studioone&rtn=895645",
-    "poster": "https://app.formovietickets.com/schedules/graphics/22AEC3EF7F4480876CEA647FCCF6093E57D2133173DA6BCE3A1DF67574079DDB_200_300_85.jpg",
-    "imdb": "https://www.imdb.com/title/tt2056785/",
-    "rating": 8.5
+    "poster": "https://app.formovietickets.com/schedules/graphics/D87D5BD97EB323BA120E987D7C6841B2988C75CDFED7727146F5A5284B5B5792_200_300_85.jpg",
+    "imdb": "https://www.imdb.com/title/tt45368240/",
+    "rating": 8.7
   },
   {
     "title": "ELSINORE",
@@ -3661,6 +2968,15 @@
     "poster": "https://app.formovietickets.com/schedules/graphics/BC1E509B7E46411E7788E68F981BEDBB19243BFA5407B52D3EE0787E75E58882_200_300_85.jpg",
     "imdb": "https://www.imdb.com/title/tt37363222/",
     "rating": 7.8
+  },
+  {
+    "title": "WILDWOOD",
+    "start": "2026-12-13T13:30:00-08:00",
+    "theater": "Studio One",
+    "url": "https://app.formovietickets.com/?id=studioone&rtn=895645",
+    "poster": "https://app.formovietickets.com/schedules/graphics/22AEC3EF7F4480876CEA647FCCF6093E57D2133173DA6BCE3A1DF67574079DDB_200_300_85.jpg",
+    "imdb": "https://www.imdb.com/title/tt2056785/",
+    "rating": 8.5
   },
   {
     "title": "George Michael: The Faith Tour",
@@ -3696,7 +3012,7 @@
     "url": "https://hollywoodtheatre.org/show/the-further-mis-adventures-of-cliff-booth-in-35mm/",
     "poster": "https://i0.wp.com/hollywoodtheatre.org/wp-content/uploads/2026/12/cliff-booth1.jpg?fit=1280%2C719&ssl=1",
     "imdb": "https://www.imdb.com/title/tt36408401/",
-    "rating": 7.8
+    "rating": 7.7
   },
   {
     "title": "My Own Private Miniplex",
@@ -3759,7 +3075,7 @@
     "url": "https://cstpdx.com/event/christmas-pop-up-2/",
     "poster": "https://cstpdx.com/wp-content/uploads/2026/09/Christmas-Pop-Up-Movie.png",
     "imdb": "https://www.imdb.com/title/tt38574990/",
-    "rating": 9.5
+    "rating": 9.3
   },
   {
     "title": "WALLACE & GROMIT: THE CLASSIC SHORTS",
@@ -3778,15 +3094,6 @@
     "poster": null,
     "imdb": null,
     "rating": null
-  },
-  {
-    "title": "HEXED",
-    "start": "2026-12-13T15:15:00-08:00",
-    "theater": "Studio One",
-    "url": "https://app.formovietickets.com/?id=studioone&rtn=895645",
-    "poster": "https://app.formovietickets.com/schedules/graphics/F26F82AD52BE533770B6ADF4572B8AF991CA2420995DB39D0A723AC489574ED0_200_300_85.jpg",
-    "imdb": "https://www.imdb.com/title/tt38077943/",
-    "rating": 6.6
   },
   {
     "title": "Elsinore",
@@ -3903,7 +3210,7 @@
     "url": "https://pdx.livingroomtheaters.com/movie/the-further-mis-adventures-of-cliff-booth",
     "poster": "https://indy-systems.imgix.net/1hi1llek32jw8ejcd7bkpcq0f3le?fit=crop&w=400&h=600&fm=jpeg&auto=format,compress",
     "imdb": "https://www.imdb.com/title/tt36408401/",
-    "rating": 7.8
+    "rating": 7.7
   },
   {
     "title": "HOLIDAY",
@@ -4014,6 +3321,15 @@
     "rating": 8.3
   },
   {
+    "title": "WILDWOOD",
+    "start": "2026-12-13T17:15:00-08:00",
+    "theater": "Studio One",
+    "url": "https://app.formovietickets.com/?id=studioone&rtn=895645",
+    "poster": "https://app.formovietickets.com/schedules/graphics/22AEC3EF7F4480876CEA647FCCF6093E57D2133173DA6BCE3A1DF67574079DDB_200_300_85.jpg",
+    "imdb": "https://www.imdb.com/title/tt2056785/",
+    "rating": 8.5
+  },
+  {
     "title": "HUNGER GAMES SUNRISE  ON THE REAPING",
     "start": "2026-12-13T17:30:00-08:00",
     "theater": "Studio One",
@@ -4047,7 +3363,7 @@
     "url": "https://hollywoodtheatre.org/show/the-further-mis-adventures-of-cliff-booth-digital/",
     "poster": "https://i0.wp.com/hollywoodtheatre.org/wp-content/uploads/2026/12/cliff-booth2.jpg?fit=1280%2C719&ssl=1",
     "imdb": "https://www.imdb.com/title/tt36408401/",
-    "rating": 7.8
+    "rating": 7.7
   },
   {
     "title": "WILDWOOD",
@@ -4077,15 +3393,6 @@
     "rating": 8.5
   },
   {
-    "title": "HEXED",
-    "start": "2026-12-13T18:15:00-08:00",
-    "theater": "Studio One",
-    "url": "https://app.formovietickets.com/?id=studioone&rtn=895645",
-    "poster": "https://app.formovietickets.com/schedules/graphics/F26F82AD52BE533770B6ADF4572B8AF991CA2420995DB39D0A723AC489574ED0_200_300_85.jpg",
-    "imdb": "https://www.imdb.com/title/tt38077943/",
-    "rating": 6.6
-  },
-  {
     "title": "Minotaur",
     "start": "2026-12-13T18:20:00-08:00",
     "theater": "Living Room Theaters",
@@ -4093,6 +3400,15 @@
     "poster": "https://indy-systems.imgix.net/johkr2sx1ivmyrg5dd7f75gmm1ov?fit=crop&w=400&h=600&fm=jpeg&auto=format,compress",
     "imdb": "https://www.imdb.com/title/tt37118301/",
     "rating": 7.6
+  },
+  {
+    "title": "VIOLENT NIGHT 2",
+    "start": "2026-12-13T18:20:00-08:00",
+    "theater": "Studio One",
+    "url": "https://app.formovietickets.com/?id=studioone&rtn=895645",
+    "poster": "https://app.formovietickets.com/schedules/graphics/D4E4D0FDCB8BC1961F98893E3EC3EED890C2E72384825D040BAAA5F01991E74F_200_300_85.jpg",
+    "imdb": "https://www.imdb.com/title/tt32432428/",
+    "rating": 6.4
   },
   {
     "title": "Behemoth!",
@@ -4129,15 +3445,6 @@
     "poster": "https://indy-systems.imgix.net/nn9pf8dq1oivvs27l4mwcf21ei9a?fit=crop&w=400&h=600&fm=jpeg&auto=format,compress",
     "imdb": "https://www.imdb.com/title/tt2056785/",
     "rating": 8.5
-  },
-  {
-    "title": "VIOLENT NIGHT 2",
-    "start": "2026-12-13T18:30:00-08:00",
-    "theater": "Studio One",
-    "url": "https://app.formovietickets.com/?id=studioone&rtn=895645",
-    "poster": "https://app.formovietickets.com/schedules/graphics/D4E4D0FDCB8BC1961F98893E3EC3EED890C2E72384825D040BAAA5F01991E74F_200_300_85.jpg",
-    "imdb": "https://www.imdb.com/title/tt32432428/",
-    "rating": 6.4
   },
   {
     "title": "Club Kid",
@@ -4209,7 +3516,7 @@
     "url": "https://hollywoodtheatre.org/show/the-further-mis-adventures-of-cliff-booth-digital/",
     "poster": "https://i0.wp.com/hollywoodtheatre.org/wp-content/uploads/2026/12/cliff-booth2.jpg?fit=1280%2C719&ssl=1",
     "imdb": "https://www.imdb.com/title/tt36408401/",
-    "rating": 7.8
+    "rating": 7.7
   },
   {
     "title": "CASH ON DEMAND",
@@ -4236,7 +3543,7 @@
     "url": "https://pdx.livingroomtheaters.com/movie/the-further-mis-adventures-of-cliff-booth",
     "poster": "https://indy-systems.imgix.net/1hi1llek32jw8ejcd7bkpcq0f3le?fit=crop&w=400&h=600&fm=jpeg&auto=format,compress",
     "imdb": "https://www.imdb.com/title/tt36408401/",
-    "rating": 7.8
+    "rating": 7.7
   },
   {
     "title": "MOULIN ROUGE!",
@@ -4311,6 +3618,15 @@
     "rating": 8.1
   },
   {
+    "title": "I PLAY ROCKY",
+    "start": "2026-12-13T20:30:00-08:00",
+    "theater": "Studio One",
+    "url": "https://app.formovietickets.com/?id=studioone&rtn=895645",
+    "poster": "https://app.formovietickets.com/schedules/graphics/4425AE8612FD021BF68F6E354B78669ED18BB3EB8050F468490F8489BABC0CC0_200_300_85.jpg",
+    "imdb": "https://www.imdb.com/title/tt11995650/",
+    "rating": 8.2
+  },
+  {
     "title": "ODYSSEY",
     "start": "2026-12-13T20:50:00-08:00",
     "theater": "Studio One",
@@ -4318,15 +3634,6 @@
     "poster": "https://app.formovietickets.com/schedules/graphics/EFD60A14D409008F3CDD68D9F8732B27C42D3EEF6B5CEAE4C668F7ED6E7A4D23_200_300_85.jpg",
     "imdb": "https://www.imdb.com/title/tt33764258/",
     "rating": 8.3
-  },
-  {
-    "title": "I PLAY ROCKY",
-    "start": "2026-12-13T20:55:00-08:00",
-    "theater": "Studio One",
-    "url": "https://app.formovietickets.com/?id=studioone&rtn=895645",
-    "poster": "https://app.formovietickets.com/schedules/graphics/4425AE8612FD021BF68F6E354B78669ED18BB3EB8050F468490F8489BABC0CC0_200_300_85.jpg",
-    "imdb": "https://www.imdb.com/title/tt11995650/",
-    "rating": 8.2
   },
   {
     "title": "END OF THE CENTURY: THE STORY OF THE RAMONES",
@@ -4338,22 +3645,22 @@
     "rating": 7.9
   },
   {
+    "title": "YOU CAN SEE EVERYTHING",
+    "start": "2026-12-13T21:05:00-08:00",
+    "theater": "Studio One",
+    "url": "https://app.formovietickets.com/?id=studioone&rtn=895645",
+    "poster": "https://app.formovietickets.com/schedules/graphics/D87D5BD97EB323BA120E987D7C6841B2988C75CDFED7727146F5A5284B5B5792_200_300_85.jpg",
+    "imdb": "https://www.imdb.com/title/tt45368240/",
+    "rating": 8.7
+  },
+  {
     "title": "HUNGER GAMES SUNRISE  ON THE REAPING",
-    "start": "2026-12-13T21:10:00-08:00",
+    "start": "2026-12-13T21:15:00-08:00",
     "theater": "Studio One",
     "url": "https://app.formovietickets.com/?id=studioone&rtn=895645",
     "poster": "https://app.formovietickets.com/schedules/graphics/C0E48E66DFBA42C29E8F690F32B98D780C21D24E2BA4F1D5CB5D41E26F341949_200_300_85.jpg",
     "imdb": "https://www.imdb.com/title/tt32558705/",
     "rating": 7.4
-  },
-  {
-    "title": "WILDWOOD",
-    "start": "2026-12-13T21:25:00-08:00",
-    "theater": "Studio One",
-    "url": "https://app.formovietickets.com/?id=studioone&rtn=895645",
-    "poster": "https://app.formovietickets.com/schedules/graphics/22AEC3EF7F4480876CEA647FCCF6093E57D2133173DA6BCE3A1DF67574079DDB_200_300_85.jpg",
-    "imdb": "https://www.imdb.com/title/tt2056785/",
-    "rating": 8.5
   },
   {
     "title": "THE FURTHER MIS-ADVENTURES OF CLIFF BOOTH in 35mm",
@@ -4362,16 +3669,16 @@
     "url": "https://hollywoodtheatre.org/show/the-further-mis-adventures-of-cliff-booth-in-35mm/",
     "poster": "https://i0.wp.com/hollywoodtheatre.org/wp-content/uploads/2026/12/cliff-booth1.jpg?fit=1280%2C719&ssl=1",
     "imdb": "https://www.imdb.com/title/tt36408401/",
-    "rating": 7.8
+    "rating": 7.7
   },
   {
-    "title": "HEXED",
-    "start": "2026-12-13T21:35:00-08:00",
+    "title": "WILDWOOD",
+    "start": "2026-12-13T21:30:00-08:00",
     "theater": "Studio One",
     "url": "https://app.formovietickets.com/?id=studioone&rtn=895645",
-    "poster": "https://app.formovietickets.com/schedules/graphics/F26F82AD52BE533770B6ADF4572B8AF991CA2420995DB39D0A723AC489574ED0_200_300_85.jpg",
-    "imdb": "https://www.imdb.com/title/tt38077943/",
-    "rating": 6.6
+    "poster": "https://app.formovietickets.com/schedules/graphics/22AEC3EF7F4480876CEA647FCCF6093E57D2133173DA6BCE3A1DF67574079DDB_200_300_85.jpg",
+    "imdb": "https://www.imdb.com/title/tt2056785/",
+    "rating": 8.5
   },
   {
     "title": "VIOLENT NIGHT 2",
@@ -4470,7 +3777,7 @@
     "url": "https://pdx.livingroomtheaters.com/movie/the-further-mis-adventures-of-cliff-booth",
     "poster": "https://indy-systems.imgix.net/1hi1llek32jw8ejcd7bkpcq0f3le?fit=crop&w=400&h=600&fm=jpeg&auto=format,compress",
     "imdb": "https://www.imdb.com/title/tt36408401/",
-    "rating": 7.8
+    "rating": 7.7
   },
   {
     "title": "George Michael: The Faith Tour",
@@ -4509,15 +3816,6 @@
     "rating": 8.5
   },
   {
-    "title": "HEXED",
-    "start": "2026-12-14T15:05:00-08:00",
-    "theater": "Studio One",
-    "url": "https://app.formovietickets.com/?id=studioone&rtn=895645",
-    "poster": "https://app.formovietickets.com/schedules/graphics/F26F82AD52BE533770B6ADF4572B8AF991CA2420995DB39D0A723AC489574ED0_200_300_85.jpg",
-    "imdb": "https://www.imdb.com/title/tt38077943/",
-    "rating": 6.6
-  },
-  {
     "title": "THE FURTHER MISADVENTURES OF CLIFF BOOTH",
     "start": "2026-12-14T15:15:00-08:00",
     "theater": "Laurelhurst Theater",
@@ -4525,15 +3823,6 @@
     "poster": null,
     "imdb": null,
     "rating": null
-  },
-  {
-    "title": "I PLAY ROCKY",
-    "start": "2026-12-14T15:15:00-08:00",
-    "theater": "Studio One",
-    "url": "https://app.formovietickets.com/?id=studioone&rtn=895645",
-    "poster": "https://app.formovietickets.com/schedules/graphics/4425AE8612FD021BF68F6E354B78669ED18BB3EB8050F468490F8489BABC0CC0_200_300_85.jpg",
-    "imdb": "https://www.imdb.com/title/tt11995650/",
-    "rating": 8.2
   },
   {
     "title": "RAY GUNN",
@@ -4632,7 +3921,7 @@
     "url": "https://pdx.livingroomtheaters.com/movie/the-further-mis-adventures-of-cliff-booth",
     "poster": "https://indy-systems.imgix.net/1hi1llek32jw8ejcd7bkpcq0f3le?fit=crop&w=400&h=600&fm=jpeg&auto=format,compress",
     "imdb": "https://www.imdb.com/title/tt36408401/",
-    "rating": 7.8
+    "rating": 7.7
   },
   {
     "title": "HOLIDAY",
@@ -4743,13 +4032,13 @@
     "rating": 7.1
   },
   {
-    "title": "HUNGER GAMES SUNRISE  ON THE REAPING",
-    "start": "2026-12-14T17:35:00-08:00",
+    "title": "I PLAY ROCKY",
+    "start": "2026-12-14T17:30:00-08:00",
     "theater": "Studio One",
     "url": "https://app.formovietickets.com/?id=studioone&rtn=895645",
-    "poster": "https://app.formovietickets.com/schedules/graphics/C0E48E66DFBA42C29E8F690F32B98D780C21D24E2BA4F1D5CB5D41E26F341949_200_300_85.jpg",
-    "imdb": "https://www.imdb.com/title/tt32558705/",
-    "rating": 7.4
+    "poster": "https://app.formovietickets.com/schedules/graphics/4425AE8612FD021BF68F6E354B78669ED18BB3EB8050F468490F8489BABC0CC0_200_300_85.jpg",
+    "imdb": "https://www.imdb.com/title/tt11995650/",
+    "rating": 8.2
   },
   {
     "title": "YOU CAN SEE EVERYTHING",
@@ -4767,7 +4056,7 @@
     "url": "https://hollywoodtheatre.org/show/the-further-mis-adventures-of-cliff-booth-in-35mm/",
     "poster": "https://i0.wp.com/hollywoodtheatre.org/wp-content/uploads/2026/12/cliff-booth1.jpg?fit=1280%2C719&ssl=1",
     "imdb": "https://www.imdb.com/title/tt36408401/",
-    "rating": 7.8
+    "rating": 7.7
   },
   {
     "title": "Kani Presents \u2013 THE FIN",
@@ -4777,6 +4066,15 @@
     "poster": "https://m.media-amazon.com/images/M/MV5BY2NlODljNTctN2I2YS00YTJhLTg2MzMtM2EwYWYyOWFlYzc0XkEyXkFqcGc@._V1_QL75_UX190_.jpg",
     "imdb": "https://www.imdb.com/title/tt37538626/",
     "rating": 4.5
+  },
+  {
+    "title": "HUNGER GAMES SUNRISE  ON THE REAPING",
+    "start": "2026-12-14T18:00:00-08:00",
+    "theater": "Studio One",
+    "url": "https://app.formovietickets.com/?id=studioone&rtn=895645",
+    "poster": "https://app.formovietickets.com/schedules/graphics/C0E48E66DFBA42C29E8F690F32B98D780C21D24E2BA4F1D5CB5D41E26F341949_200_300_85.jpg",
+    "imdb": "https://www.imdb.com/title/tt32558705/",
+    "rating": 7.4
   },
   {
     "title": "WILDWOOD",
@@ -4795,15 +4093,6 @@
     "poster": "https://app.formovietickets.com/schedules/graphics/973EFC45DFE2F07EB4E70D4C835010018611C4E6A3200087D820FEC10C3FBEC4_200_300_85.jpg",
     "imdb": "https://www.imdb.com/title/tt2056785/",
     "rating": 8.5
-  },
-  {
-    "title": "HEXED",
-    "start": "2026-12-14T18:15:00-08:00",
-    "theater": "Studio One",
-    "url": "https://app.formovietickets.com/?id=studioone&rtn=895645",
-    "poster": "https://app.formovietickets.com/schedules/graphics/F26F82AD52BE533770B6ADF4572B8AF991CA2420995DB39D0A723AC489574ED0_200_300_85.jpg",
-    "imdb": "https://www.imdb.com/title/tt38077943/",
-    "rating": 6.6
   },
   {
     "title": "Minotaur",
@@ -4929,7 +4218,7 @@
     "url": "https://pdx.livingroomtheaters.com/movie/the-further-mis-adventures-of-cliff-booth",
     "poster": "https://indy-systems.imgix.net/1hi1llek32jw8ejcd7bkpcq0f3le?fit=crop&w=400&h=600&fm=jpeg&auto=format,compress",
     "imdb": "https://www.imdb.com/title/tt36408401/",
-    "rating": 7.8
+    "rating": 7.7
   },
   {
     "title": "KLAUS",
@@ -5040,6 +4329,15 @@
     "rating": 4.5
   },
   {
+    "title": "YOU CAN SEE EVERYTHING",
+    "start": "2026-12-14T20:35:00-08:00",
+    "theater": "Studio One",
+    "url": "https://app.formovietickets.com/?id=studioone&rtn=895645",
+    "poster": "https://app.formovietickets.com/schedules/graphics/D87D5BD97EB323BA120E987D7C6841B2988C75CDFED7727146F5A5284B5B5792_200_300_85.jpg",
+    "imdb": "https://www.imdb.com/title/tt45368240/",
+    "rating": 8.7
+  },
+  {
     "title": "ODYSSEY",
     "start": "2026-12-14T20:50:00-08:00",
     "theater": "Studio One",
@@ -5050,21 +4348,12 @@
   },
   {
     "title": "I PLAY ROCKY",
-    "start": "2026-12-14T20:55:00-08:00",
+    "start": "2026-12-14T21:10:00-08:00",
     "theater": "Studio One",
     "url": "https://app.formovietickets.com/?id=studioone&rtn=895645",
     "poster": "https://app.formovietickets.com/schedules/graphics/4425AE8612FD021BF68F6E354B78669ED18BB3EB8050F468490F8489BABC0CC0_200_300_85.jpg",
     "imdb": "https://www.imdb.com/title/tt11995650/",
     "rating": 8.2
-  },
-  {
-    "title": "HUNGER GAMES SUNRISE  ON THE REAPING",
-    "start": "2026-12-14T21:10:00-08:00",
-    "theater": "Studio One",
-    "url": "https://app.formovietickets.com/?id=studioone&rtn=895645",
-    "poster": "https://app.formovietickets.com/schedules/graphics/C0E48E66DFBA42C29E8F690F32B98D780C21D24E2BA4F1D5CB5D41E26F341949_200_300_85.jpg",
-    "imdb": "https://www.imdb.com/title/tt32558705/",
-    "rating": 7.4
   },
   {
     "title": "RAY GUNN",
@@ -5091,33 +4380,33 @@
     "url": "https://hollywoodtheatre.org/show/the-further-mis-adventures-of-cliff-booth-in-35mm/",
     "poster": "https://i0.wp.com/hollywoodtheatre.org/wp-content/uploads/2026/12/cliff-booth1.jpg?fit=1280%2C719&ssl=1",
     "imdb": "https://www.imdb.com/title/tt36408401/",
-    "rating": 7.8
+    "rating": 7.7
   },
   {
-    "title": "HEXED",
+    "title": "HUNGER GAMES SUNRISE  ON THE REAPING",
     "start": "2026-12-14T21:35:00-08:00",
     "theater": "Studio One",
     "url": "https://app.formovietickets.com/?id=studioone&rtn=895645",
-    "poster": "https://app.formovietickets.com/schedules/graphics/F26F82AD52BE533770B6ADF4572B8AF991CA2420995DB39D0A723AC489574ED0_200_300_85.jpg",
-    "imdb": "https://www.imdb.com/title/tt38077943/",
-    "rating": 6.6
-  },
-  {
-    "title": "VIOLENT NIGHT 2",
-    "start": "2026-12-14T21:40:00-08:00",
-    "theater": "Studio One",
-    "url": "https://app.formovietickets.com/?id=studioone&rtn=895645",
-    "poster": "https://app.formovietickets.com/schedules/graphics/D4E4D0FDCB8BC1961F98893E3EC3EED890C2E72384825D040BAAA5F01991E74F_200_300_85.jpg",
-    "imdb": "https://www.imdb.com/title/tt32432428/",
-    "rating": 6.4
+    "poster": "https://app.formovietickets.com/schedules/graphics/C0E48E66DFBA42C29E8F690F32B98D780C21D24E2BA4F1D5CB5D41E26F341949_200_300_85.jpg",
+    "imdb": "https://www.imdb.com/title/tt32558705/",
+    "rating": 7.4
   },
   {
     "title": "FOCKER IN LAW",
-    "start": "2026-12-14T21:50:00-08:00",
+    "start": "2026-12-14T21:45:00-08:00",
     "theater": "Studio One",
     "url": "https://app.formovietickets.com/?id=studioone&rtn=895645",
     "poster": "https://app.formovietickets.com/schedules/graphics/4270FC5FA9B10F13DA539A295567A5B5D1B913E032CC89CDA062EAA575680D97_200_300_85.jpg",
     "imdb": "https://www.imdb.com/title/tt34966140/",
+    "rating": 6.4
+  },
+  {
+    "title": "VIOLENT NIGHT 2",
+    "start": "2026-12-14T21:50:00-08:00",
+    "theater": "Studio One",
+    "url": "https://app.formovietickets.com/?id=studioone&rtn=895645",
+    "poster": "https://app.formovietickets.com/schedules/graphics/D4E4D0FDCB8BC1961F98893E3EC3EED890C2E72384825D040BAAA5F01991E74F_200_300_85.jpg",
+    "imdb": "https://www.imdb.com/title/tt32432428/",
     "rating": 6.4
   },
   {
@@ -5199,7 +4488,7 @@
     "url": "https://pdx.livingroomtheaters.com/movie/the-further-mis-adventures-of-cliff-booth",
     "poster": "https://indy-systems.imgix.net/1hi1llek32jw8ejcd7bkpcq0f3le?fit=crop&w=400&h=600&fm=jpeg&auto=format,compress",
     "imdb": "https://www.imdb.com/title/tt36408401/",
-    "rating": 7.8
+    "rating": 7.7
   },
   {
     "title": "George Michael: The Faith Tour",
@@ -5256,15 +4545,6 @@
     "rating": 8.2
   },
   {
-    "title": "HEXED",
-    "start": "2026-12-15T14:45:00-08:00",
-    "theater": "Studio One",
-    "url": "https://app.formovietickets.com/?id=studioone&rtn=895645",
-    "poster": "https://app.formovietickets.com/schedules/graphics/F26F82AD52BE533770B6ADF4572B8AF991CA2420995DB39D0A723AC489574ED0_200_300_85.jpg",
-    "imdb": "https://www.imdb.com/title/tt38077943/",
-    "rating": 6.6
-  },
-  {
     "title": "WILDWOOD",
     "start": "2026-12-15T15:00:00-08:00",
     "theater": "Studio One",
@@ -5281,6 +4561,15 @@
     "poster": null,
     "imdb": null,
     "rating": null
+  },
+  {
+    "title": "ODYSSEY",
+    "start": "2026-12-15T15:20:00-08:00",
+    "theater": "Studio One",
+    "url": "https://app.formovietickets.com/?id=studioone&rtn=895645",
+    "poster": "https://app.formovietickets.com/schedules/graphics/EFD60A14D409008F3CDD68D9F8732B27C42D3EEF6B5CEAE4C668F7ED6E7A4D23_200_300_85.jpg",
+    "imdb": "https://www.imdb.com/title/tt33764258/",
+    "rating": 8.3
   },
   {
     "title": "RAY GUNN",
@@ -5379,7 +4668,7 @@
     "url": "https://pdx.livingroomtheaters.com/movie/the-further-mis-adventures-of-cliff-booth",
     "poster": "https://indy-systems.imgix.net/1hi1llek32jw8ejcd7bkpcq0f3le?fit=crop&w=400&h=600&fm=jpeg&auto=format,compress",
     "imdb": "https://www.imdb.com/title/tt36408401/",
-    "rating": 7.8
+    "rating": 7.7
   },
   {
     "title": "HOLIDAY",
@@ -5490,15 +4779,6 @@
     "rating": 7.8
   },
   {
-    "title": "ODYSSEY",
-    "start": "2026-12-15T17:30:00-08:00",
-    "theater": "Studio One",
-    "url": "https://app.formovietickets.com/?id=studioone&rtn=895645",
-    "poster": "https://app.formovietickets.com/schedules/graphics/EFD60A14D409008F3CDD68D9F8732B27C42D3EEF6B5CEAE4C668F7ED6E7A4D23_200_300_85.jpg",
-    "imdb": "https://www.imdb.com/title/tt33764258/",
-    "rating": 8.3
-  },
-  {
     "title": "HUNGER GAMES SUNRISE  ON THE REAPING",
     "start": "2026-12-15T17:40:00-08:00",
     "theater": "Studio One",
@@ -5514,7 +4794,7 @@
     "url": "https://hollywoodtheatre.org/show/the-further-mis-adventures-of-cliff-booth-in-35mm/",
     "poster": "https://i0.wp.com/hollywoodtheatre.org/wp-content/uploads/2026/12/cliff-booth1.jpg?fit=1280%2C719&ssl=1",
     "imdb": "https://www.imdb.com/title/tt36408401/",
-    "rating": 7.8
+    "rating": 7.7
   },
   {
     "title": "DUNE PART THREE INSIDER SCREENINGS",
@@ -5685,7 +4965,7 @@
     "url": "https://pdx.livingroomtheaters.com/movie/the-further-mis-adventures-of-cliff-booth",
     "poster": "https://indy-systems.imgix.net/1hi1llek32jw8ejcd7bkpcq0f3le?fit=crop&w=400&h=600&fm=jpeg&auto=format,compress",
     "imdb": "https://www.imdb.com/title/tt36408401/",
-    "rating": 7.8
+    "rating": 7.7
   },
   {
     "title": "FOCKER IN LAW",
@@ -5731,6 +5011,15 @@
     "poster": "https://ticketing.useast.veezi.com/Media/Poster?siteToken=wa27tvhkay8eqf8wswr30vk6xg&code=0000001677&isHighRes=true",
     "imdb": "https://www.imdb.com/title/tt38058097/",
     "rating": 8.1
+  },
+  {
+    "title": "ODYSSEY",
+    "start": "2026-12-15T19:20:00-08:00",
+    "theater": "Studio One",
+    "url": "https://app.formovietickets.com/?id=studioone&rtn=895645",
+    "poster": "https://app.formovietickets.com/schedules/graphics/EFD60A14D409008F3CDD68D9F8732B27C42D3EEF6B5CEAE4C668F7ED6E7A4D23_200_300_85.jpg",
+    "imdb": "https://www.imdb.com/title/tt33764258/",
+    "rating": 8.3
   },
   {
     "title": "Behemoth!",
@@ -5820,7 +5109,7 @@
     "url": "https://hollywoodtheatre.org/show/the-further-mis-adventures-of-cliff-booth-in-35mm/",
     "poster": "https://i0.wp.com/hollywoodtheatre.org/wp-content/uploads/2026/12/cliff-booth1.jpg?fit=1280%2C719&ssl=1",
     "imdb": "https://www.imdb.com/title/tt36408401/",
-    "rating": 7.8
+    "rating": 7.7
   },
   {
     "title": "DUNE PART THREE INSIDER SCREENINGS",
@@ -5928,7 +5217,7 @@
     "url": "https://pdx.livingroomtheaters.com/movie/the-further-mis-adventures-of-cliff-booth",
     "poster": "https://indy-systems.imgix.net/1hi1llek32jw8ejcd7bkpcq0f3le?fit=crop&w=400&h=600&fm=jpeg&auto=format,compress",
     "imdb": "https://www.imdb.com/title/tt36408401/",
-    "rating": 7.8
+    "rating": 7.7
   },
   {
     "title": "George Michael: The Faith Tour",
@@ -5958,6 +5247,15 @@
     "rating": 7.2
   },
   {
+    "title": "WILDWOOD",
+    "start": "2026-12-16T15:00:00-08:00",
+    "theater": "Studio One",
+    "url": "https://app.formovietickets.com/?id=studioone&rtn=895645",
+    "poster": "https://app.formovietickets.com/schedules/graphics/22AEC3EF7F4480876CEA647FCCF6093E57D2133173DA6BCE3A1DF67574079DDB_200_300_85.jpg",
+    "imdb": "https://www.imdb.com/title/tt2056785/",
+    "rating": 8.5
+  },
+  {
     "title": "THE FURTHER MISADVENTURES OF CLIFF BOOTH (OPEN CAPTION)",
     "start": "2026-12-16T15:15:00-08:00",
     "theater": "Laurelhurst Theater",
@@ -5965,6 +5263,15 @@
     "poster": null,
     "imdb": null,
     "rating": null
+  },
+  {
+    "title": "FOCKER IN LAW",
+    "start": "2026-12-16T15:20:00-08:00",
+    "theater": "Studio One",
+    "url": "https://app.formovietickets.com/?id=studioone&rtn=895645",
+    "poster": "https://app.formovietickets.com/schedules/graphics/4270FC5FA9B10F13DA539A295567A5B5D1B913E032CC89CDA062EAA575680D97_200_300_85.jpg",
+    "imdb": "https://www.imdb.com/title/tt34966140/",
+    "rating": 6.4
   },
   {
     "title": "RAY GUNN (OPEN CAPTION)",
@@ -5994,6 +5301,15 @@
     "rating": 8.1
   },
   {
+    "title": "VIOLENT NIGHT 2",
+    "start": "2026-12-16T15:40:00-08:00",
+    "theater": "Studio One",
+    "url": "https://app.formovietickets.com/?id=studioone&rtn=895645",
+    "poster": "https://app.formovietickets.com/schedules/graphics/D4E4D0FDCB8BC1961F98893E3EC3EED890C2E72384825D040BAAA5F01991E74F_200_300_85.jpg",
+    "imdb": "https://www.imdb.com/title/tt32432428/",
+    "rating": 6.4
+  },
+  {
     "title": "Behemoth!",
     "start": "2026-12-16T15:45:00-08:00",
     "theater": "Cinema 21",
@@ -6019,6 +5335,15 @@
     "poster": "https://indy-systems.imgix.net/nn9pf8dq1oivvs27l4mwcf21ei9a?fit=crop&w=400&h=600&fm=jpeg&auto=format,compress",
     "imdb": "https://www.imdb.com/title/tt2056785/",
     "rating": 8.5
+  },
+  {
+    "title": "HUNGER GAMES SUNRISE  ON THE REAPING",
+    "start": "2026-12-16T15:45:00-08:00",
+    "theater": "Studio One",
+    "url": "https://app.formovietickets.com/?id=studioone&rtn=895645",
+    "poster": "https://app.formovietickets.com/schedules/graphics/C0E48E66DFBA42C29E8F690F32B98D780C21D24E2BA4F1D5CB5D41E26F341949_200_300_85.jpg",
+    "imdb": "https://www.imdb.com/title/tt32558705/",
+    "rating": 7.4
   },
   {
     "title": "ELSINORE",
@@ -6063,7 +5388,7 @@
     "url": "https://pdx.livingroomtheaters.com/movie/the-further-mis-adventures-of-cliff-booth",
     "poster": "https://indy-systems.imgix.net/1hi1llek32jw8ejcd7bkpcq0f3le?fit=crop&w=400&h=600&fm=jpeg&auto=format,compress",
     "imdb": "https://www.imdb.com/title/tt36408401/",
-    "rating": 7.8
+    "rating": 7.7
   },
   {
     "title": "WILDWOOD",
@@ -6138,6 +5463,15 @@
     "rating": 7.9
   },
   {
+    "title": "HUNGER GAMES SUNRISE  ON THE REAPING",
+    "start": "2026-12-16T18:00:00-08:00",
+    "theater": "Studio One",
+    "url": "https://app.formovietickets.com/?id=studioone&rtn=895645",
+    "poster": "https://app.formovietickets.com/schedules/graphics/C0E48E66DFBA42C29E8F690F32B98D780C21D24E2BA4F1D5CB5D41E26F341949_200_300_85.jpg",
+    "imdb": "https://www.imdb.com/title/tt32558705/",
+    "rating": 7.4
+  },
+  {
     "title": "WILDWOOD OC",
     "start": "2026-12-16T18:15:00-08:00",
     "theater": "Laurelhurst Theater",
@@ -6165,6 +5499,15 @@
     "rating": 7.6
   },
   {
+    "title": "WILDWOOD",
+    "start": "2026-12-16T18:20:00-08:00",
+    "theater": "Studio One",
+    "url": "https://app.formovietickets.com/?id=studioone&rtn=895645",
+    "poster": "https://app.formovietickets.com/schedules/graphics/22AEC3EF7F4480876CEA647FCCF6093E57D2133173DA6BCE3A1DF67574079DDB_200_300_85.jpg",
+    "imdb": "https://www.imdb.com/title/tt2056785/",
+    "rating": 8.5
+  },
+  {
     "title": "RAY GUNN",
     "start": "2026-12-16T18:30:00-08:00",
     "theater": "Hollywood Theatre",
@@ -6190,6 +5533,15 @@
     "poster": "https://indy-systems.imgix.net/nn9pf8dq1oivvs27l4mwcf21ei9a?fit=crop&w=400&h=600&fm=jpeg&auto=format,compress",
     "imdb": "https://www.imdb.com/title/tt2056785/",
     "rating": 8.5
+  },
+  {
+    "title": "VIOLENT NIGHT 2",
+    "start": "2026-12-16T18:35:00-08:00",
+    "theater": "Studio One",
+    "url": "https://app.formovietickets.com/?id=studioone&rtn=895645",
+    "poster": "https://app.formovietickets.com/schedules/graphics/D4E4D0FDCB8BC1961F98893E3EC3EED890C2E72384825D040BAAA5F01991E74F_200_300_85.jpg",
+    "imdb": "https://www.imdb.com/title/tt32432428/",
+    "rating": 6.4
   },
   {
     "title": "Behemoth!",
@@ -6261,7 +5613,7 @@
     "url": "https://hollywoodtheatre.org/show/the-further-mis-adventures-of-cliff-booth-digital/",
     "poster": "https://i0.wp.com/hollywoodtheatre.org/wp-content/uploads/2026/12/cliff-booth2.jpg?fit=1280%2C719&ssl=1",
     "imdb": "https://www.imdb.com/title/tt36408401/",
-    "rating": 7.8
+    "rating": 7.7
   },
   {
     "title": "SCIENCE ON TAP - NERD THE HALLS",
@@ -6288,7 +5640,7 @@
     "url": "https://pdx.livingroomtheaters.com/movie/the-further-mis-adventures-of-cliff-booth",
     "poster": "https://indy-systems.imgix.net/1hi1llek32jw8ejcd7bkpcq0f3le?fit=crop&w=400&h=600&fm=jpeg&auto=format,compress",
     "imdb": "https://www.imdb.com/title/tt36408401/",
-    "rating": 7.8
+    "rating": 7.7
   },
   {
     "title": "ELF",
@@ -6298,6 +5650,15 @@
     "poster": "https://app.formovietickets.com/schedules/graphics/47776E8C8CEE856799D823809C04D09DE38B414163CC0AFEA5E4472C8BD1A49C_200_300_85.jpg",
     "imdb": "https://www.imdb.com/title/tt0319343/",
     "rating": 7.1
+  },
+  {
+    "title": "FOCKER IN LAW",
+    "start": "2026-12-16T19:00:00-08:00",
+    "theater": "Studio One",
+    "url": "https://app.formovietickets.com/?id=studioone&rtn=895645",
+    "poster": "https://app.formovietickets.com/schedules/graphics/4270FC5FA9B10F13DA539A295567A5B5D1B913E032CC89CDA062EAA575680D97_200_300_85.jpg",
+    "imdb": "https://www.imdb.com/title/tt34966140/",
+    "rating": 6.4
   },
   {
     "title": "MEET ME IN ST LOUIS (1944)",
@@ -6363,6 +5724,15 @@
     "rating": 6.9
   },
   {
+    "title": "WILDWOOD",
+    "start": "2026-12-16T20:20:00-08:00",
+    "theater": "Studio One",
+    "url": "https://app.formovietickets.com/?id=studioone&rtn=895645",
+    "poster": "https://app.formovietickets.com/schedules/graphics/22AEC3EF7F4480876CEA647FCCF6093E57D2133173DA6BCE3A1DF67574079DDB_200_300_85.jpg",
+    "imdb": "https://www.imdb.com/title/tt2056785/",
+    "rating": 8.5
+  },
+  {
     "title": "Deathtrap",
     "start": "2026-12-16T20:35:00-08:00",
     "theater": "St. Johns Cinema",
@@ -6372,13 +5742,49 @@
     "rating": 7.0
   },
   {
+    "title": "HUNGER GAMES SUNRISE  ON THE REAPING",
+    "start": "2026-12-16T20:35:00-08:00",
+    "theater": "Studio One",
+    "url": "https://app.formovietickets.com/?id=studioone&rtn=895645",
+    "poster": "https://app.formovietickets.com/schedules/graphics/C0E48E66DFBA42C29E8F690F32B98D780C21D24E2BA4F1D5CB5D41E26F341949_200_300_85.jpg",
+    "imdb": "https://www.imdb.com/title/tt32558705/",
+    "rating": 7.4
+  },
+  {
     "title": "THE FURTHER MIS-ADVENTURES OF CLIFF BOOTH (Digital)",
     "start": "2026-12-16T21:15:00-08:00",
     "theater": "Hollywood Theatre",
     "url": "https://hollywoodtheatre.org/show/the-further-mis-adventures-of-cliff-booth-digital/",
     "poster": "https://i0.wp.com/hollywoodtheatre.org/wp-content/uploads/2026/12/cliff-booth2.jpg?fit=1280%2C719&ssl=1",
     "imdb": "https://www.imdb.com/title/tt36408401/",
-    "rating": 7.8
+    "rating": 7.7
+  },
+  {
+    "title": "VIOLENT NIGHT 2",
+    "start": "2026-12-16T21:20:00-08:00",
+    "theater": "Studio One",
+    "url": "https://app.formovietickets.com/?id=studioone&rtn=895645",
+    "poster": "https://app.formovietickets.com/schedules/graphics/D4E4D0FDCB8BC1961F98893E3EC3EED890C2E72384825D040BAAA5F01991E74F_200_300_85.jpg",
+    "imdb": "https://www.imdb.com/title/tt32432428/",
+    "rating": 6.4
+  },
+  {
+    "title": "I PLAY ROCKY",
+    "start": "2026-12-16T21:30:00-08:00",
+    "theater": "Studio One",
+    "url": "https://app.formovietickets.com/?id=studioone&rtn=895645",
+    "poster": "https://app.formovietickets.com/schedules/graphics/4425AE8612FD021BF68F6E354B78669ED18BB3EB8050F468490F8489BABC0CC0_200_300_85.jpg",
+    "imdb": "https://www.imdb.com/title/tt11995650/",
+    "rating": 8.2
+  },
+  {
+    "title": "FOCKER IN LAW",
+    "start": "2026-12-16T21:45:00-08:00",
+    "theater": "Studio One",
+    "url": "https://app.formovietickets.com/?id=studioone&rtn=895645",
+    "poster": "https://app.formovietickets.com/schedules/graphics/4270FC5FA9B10F13DA539A295567A5B5D1B913E032CC89CDA062EAA575680D97_200_300_85.jpg",
+    "imdb": "https://www.imdb.com/title/tt34966140/",
+    "rating": 6.4
   },
   {
     "title": "The Only Living Pickpocket In New York",
@@ -6468,7 +5874,7 @@
     "url": "https://pdx.livingroomtheaters.com/movie/the-further-mis-adventures-of-cliff-booth",
     "poster": "https://indy-systems.imgix.net/1hi1llek32jw8ejcd7bkpcq0f3le?fit=crop&w=400&h=600&fm=jpeg&auto=format,compress",
     "imdb": "https://www.imdb.com/title/tt36408401/",
-    "rating": 7.8
+    "rating": 7.7
   },
   {
     "title": "George Michael: The Faith Tour",
@@ -6568,6 +5974,15 @@
     "poster": "https://ticketing.useast.veezi.com/Media/Poster?siteToken=wa27tvhkay8eqf8wswr30vk6xg&code=0000001664&isHighRes=true",
     "imdb": "https://www.imdb.com/title/tt21357150/",
     "rating": null
+  },
+  {
+    "title": "HUNGER GAMES SUNRISE  ON THE REAPING",
+    "start": "2026-12-17T15:20:00-08:00",
+    "theater": "Studio One",
+    "url": "https://app.formovietickets.com/?id=studioone&rtn=895645",
+    "poster": "https://app.formovietickets.com/schedules/graphics/C0E48E66DFBA42C29E8F690F32B98D780C21D24E2BA4F1D5CB5D41E26F341949_200_300_85.jpg",
+    "imdb": "https://www.imdb.com/title/tt32558705/",
+    "rating": 7.4
   },
   {
     "title": "RAY GUNN",
@@ -6702,7 +6117,25 @@
     "url": "https://pdx.livingroomtheaters.com/movie/the-further-mis-adventures-of-cliff-booth",
     "poster": "https://indy-systems.imgix.net/1hi1llek32jw8ejcd7bkpcq0f3le?fit=crop&w=400&h=600&fm=jpeg&auto=format,compress",
     "imdb": "https://www.imdb.com/title/tt36408401/",
-    "rating": 7.8
+    "rating": 7.7
+  },
+  {
+    "title": "AVENGERS: DOOMSDAY",
+    "start": "2026-12-17T16:00:00-08:00",
+    "theater": "Studio One",
+    "url": "https://app.formovietickets.com/?id=studioone&rtn=895645",
+    "poster": "https://app.formovietickets.com/schedules/graphics/C8D9E8DBF7E3A535CA309E4F16A4971039BFFCCFA8B8DA2DEE2FBAD47F8BAED1_200_300_85.jpg",
+    "imdb": "https://www.imdb.com/title/tt21357150/",
+    "rating": null
+  },
+  {
+    "title": "DUNE PART THREE",
+    "start": "2026-12-17T16:15:00-08:00",
+    "theater": "Studio One",
+    "url": "https://app.formovietickets.com/?id=studioone&rtn=895645",
+    "poster": "https://app.formovietickets.com/schedules/graphics/1BCBCF26DE56025F33B742CBD236F386FF72E51085AC934DFD6A12FE5F45FE24_200_300_85.jpg",
+    "imdb": "https://www.imdb.com/title/tt31378509/",
+    "rating": null
   },
   {
     "title": "Paper Tiger",
@@ -6909,7 +6342,7 @@
     "url": "https://hollywoodtheatre.org/show/the-further-mis-adventures-of-cliff-booth-digital/",
     "poster": "https://i0.wp.com/hollywoodtheatre.org/wp-content/uploads/2026/12/cliff-booth2.jpg?fit=1280%2C719&ssl=1",
     "imdb": "https://www.imdb.com/title/tt36408401/",
-    "rating": 7.8
+    "rating": 7.7
   },
   {
     "title": "HUNDREDS OF BEAVERS",
@@ -6937,6 +6370,15 @@
     "poster": "https://indy-systems.imgix.net/giczpa8981ad7cw73ekbrviy7n55?fit=crop&w=400&h=600&fm=jpeg&auto=format,compress",
     "imdb": "https://www.imdb.com/title/tt21357150/",
     "rating": null
+  },
+  {
+    "title": "HUNGER GAMES SUNRISE  ON THE REAPING",
+    "start": "2026-12-17T19:00:00-08:00",
+    "theater": "Studio One",
+    "url": "https://app.formovietickets.com/?id=studioone&rtn=895645",
+    "poster": "https://app.formovietickets.com/schedules/graphics/C0E48E66DFBA42C29E8F690F32B98D780C21D24E2BA4F1D5CB5D41E26F341949_200_300_85.jpg",
+    "imdb": "https://www.imdb.com/title/tt32558705/",
+    "rating": 7.4
   },
   {
     "title": "Club Kid",
@@ -6972,7 +6414,16 @@
     "url": "https://pdx.livingroomtheaters.com/movie/the-further-mis-adventures-of-cliff-booth",
     "poster": "https://indy-systems.imgix.net/1hi1llek32jw8ejcd7bkpcq0f3le?fit=crop&w=400&h=600&fm=jpeg&auto=format,compress",
     "imdb": "https://www.imdb.com/title/tt36408401/",
-    "rating": 7.8
+    "rating": 7.7
+  },
+  {
+    "title": "DUNE PART THREE",
+    "start": "2026-12-17T19:30:00-08:00",
+    "theater": "Studio One",
+    "url": "https://app.formovietickets.com/?id=studioone&rtn=895645",
+    "poster": "https://app.formovietickets.com/schedules/graphics/1BCBCF26DE56025F33B742CBD236F386FF72E51085AC934DFD6A12FE5F45FE24_200_300_85.jpg",
+    "imdb": "https://www.imdb.com/title/tt31378509/",
+    "rating": null
   },
   {
     "title": "Pee-wee\u2019s Playhouse Christmas Special: A Queer Celebration w/ Drag Show Extravaganza! // VIOLET HEX PRESENTS (12/17)",
@@ -6993,13 +6444,22 @@
     "rating": null
   },
   {
+    "title": "AVENGERS: DOOMSDAY",
+    "start": "2026-12-17T19:50:00-08:00",
+    "theater": "Studio One",
+    "url": "https://app.formovietickets.com/?id=studioone&rtn=895645",
+    "poster": "https://app.formovietickets.com/schedules/graphics/C8D9E8DBF7E3A535CA309E4F16A4971039BFFCCFA8B8DA2DEE2FBAD47F8BAED1_200_300_85.jpg",
+    "imdb": "https://www.imdb.com/title/tt21357150/",
+    "rating": null
+  },
+  {
     "title": "THE FURTHER MIS-ADVENTURES OF CLIFF BOOTH (Digital)",
     "start": "2026-12-17T20:00:00-08:00",
     "theater": "Hollywood Theatre",
     "url": "https://hollywoodtheatre.org/show/the-further-mis-adventures-of-cliff-booth-digital/",
     "poster": "https://i0.wp.com/hollywoodtheatre.org/wp-content/uploads/2026/12/cliff-booth2.jpg?fit=1280%2C719&ssl=1",
     "imdb": "https://www.imdb.com/title/tt36408401/",
-    "rating": 7.8
+    "rating": 7.7
   },
   {
     "title": "AVENGERS: DOOMSDAY",
@@ -7110,6 +6570,15 @@
     "rating": null
   },
   {
+    "title": "AVENGERS: DOOMSDAY",
+    "start": "2026-12-18T12:00:00-08:00",
+    "theater": "Studio One",
+    "url": "https://app.formovietickets.com/?id=studioone&rtn=895645",
+    "poster": "https://app.formovietickets.com/schedules/graphics/C8D9E8DBF7E3A535CA309E4F16A4971039BFFCCFA8B8DA2DEE2FBAD47F8BAED1_200_300_85.jpg",
+    "imdb": "https://www.imdb.com/title/tt21357150/",
+    "rating": null
+  },
+  {
     "title": "IT'S A WONDERFUL LIFE (1946)",
     "start": "2026-12-18T12:15:00-08:00",
     "theater": "Academy Theater",
@@ -7132,6 +6601,15 @@
     "start": "2026-12-18T12:15:00-08:00",
     "theater": "Moreland Theater",
     "url": "https://app.formovietickets.com/?id=moreland&rtn=697452",
+    "poster": "https://app.formovietickets.com/schedules/graphics/1BCBCF26DE56025F33B742CBD236F386FF72E51085AC934DFD6A12FE5F45FE24_200_300_85.jpg",
+    "imdb": "https://www.imdb.com/title/tt31378509/",
+    "rating": null
+  },
+  {
+    "title": "DUNE PART THREE",
+    "start": "2026-12-18T12:15:00-08:00",
+    "theater": "Studio One",
+    "url": "https://app.formovietickets.com/?id=studioone&rtn=895645",
     "poster": "https://app.formovietickets.com/schedules/graphics/1BCBCF26DE56025F33B742CBD236F386FF72E51085AC934DFD6A12FE5F45FE24_200_300_85.jpg",
     "imdb": "https://www.imdb.com/title/tt31378509/",
     "rating": null
@@ -7164,6 +6642,15 @@
     "rating": null
   },
   {
+    "title": "AVENGERS: DOOMSDAY",
+    "start": "2026-12-18T14:20:00-08:00",
+    "theater": "Studio One",
+    "url": "https://app.formovietickets.com/?id=studioone&rtn=895645",
+    "poster": "https://app.formovietickets.com/schedules/graphics/C8D9E8DBF7E3A535CA309E4F16A4971039BFFCCFA8B8DA2DEE2FBAD47F8BAED1_200_300_85.jpg",
+    "imdb": "https://www.imdb.com/title/tt21357150/",
+    "rating": null
+  },
+  {
     "title": "DUNE PART THREE",
     "start": "2026-12-18T14:45:00-08:00",
     "theater": "Studio One",
@@ -7188,7 +6675,7 @@
     "url": "https://hollywoodtheatre.org/show/the-further-mis-adventures-of-cliff-booth-digital/",
     "poster": "https://i0.wp.com/hollywoodtheatre.org/wp-content/uploads/2026/12/cliff-booth2.jpg?fit=1280%2C719&ssl=1",
     "imdb": "https://www.imdb.com/title/tt36408401/",
-    "rating": 7.8
+    "rating": 7.7
   },
   {
     "title": "DUNE PART 3",
@@ -7223,6 +6710,15 @@
     "theater": "St. Johns Cinema",
     "url": "https://ticketing.useast.veezi.com/purchase/19753?siteToken=wa27tvhkay8eqf8wswr30vk6xg",
     "poster": "https://ticketing.useast.veezi.com/Media/Poster?siteToken=wa27tvhkay8eqf8wswr30vk6xg&code=0000001664&isHighRes=true",
+    "imdb": "https://www.imdb.com/title/tt21357150/",
+    "rating": null
+  },
+  {
+    "title": "AVENGERS: DOOMSDAY",
+    "start": "2026-12-18T15:25:00-08:00",
+    "theater": "Studio One",
+    "url": "https://app.formovietickets.com/?id=studioone&rtn=895645",
+    "poster": "https://app.formovietickets.com/schedules/graphics/C8D9E8DBF7E3A535CA309E4F16A4971039BFFCCFA8B8DA2DEE2FBAD47F8BAED1_200_300_85.jpg",
     "imdb": "https://www.imdb.com/title/tt21357150/",
     "rating": null
   },
@@ -7270,6 +6766,15 @@
     "poster": "https://app.formovietickets.com/schedules/graphics/1BCBCF26DE56025F33B742CBD236F386FF72E51085AC934DFD6A12FE5F45FE24_200_300_85.jpg",
     "imdb": "https://www.imdb.com/title/tt31378509/",
     "rating": null
+  },
+  {
+    "title": "HUNGER GAMES SUNRISE  ON THE REAPING",
+    "start": "2026-12-18T15:30:00-08:00",
+    "theater": "Studio One",
+    "url": "https://app.formovietickets.com/?id=studioone&rtn=895645",
+    "poster": "https://app.formovietickets.com/schedules/graphics/C0E48E66DFBA42C29E8F690F32B98D780C21D24E2BA4F1D5CB5D41E26F341949_200_300_85.jpg",
+    "imdb": "https://www.imdb.com/title/tt32558705/",
+    "rating": 7.4
   },
   {
     "title": "Dune: Part Three",
@@ -7431,7 +6936,7 @@
     "url": "https://hollywoodtheatre.org/show/the-further-mis-adventures-of-cliff-booth-digital/",
     "poster": "https://i0.wp.com/hollywoodtheatre.org/wp-content/uploads/2026/12/cliff-booth2.jpg?fit=1280%2C719&ssl=1",
     "imdb": "https://www.imdb.com/title/tt36408401/",
-    "rating": 7.8
+    "rating": 7.7
   },
   {
     "title": "My Own Private Miniplex",
@@ -7440,6 +6945,15 @@
     "url": "https://moviemadness.org/show/my-own-private-miniplex/",
     "poster": "https://i0.wp.com/hollywoodtheatre.org/wp-content/uploads/2024/04/20191026_MovieMadness_screeningRoom_04_Web_sm-1.jpg?fit=540%2C405&ssl=1",
     "imdb": null,
+    "rating": null
+  },
+  {
+    "title": "AVENGERS: DOOMSDAY",
+    "start": "2026-12-18T19:00:00-08:00",
+    "theater": "Studio One",
+    "url": "https://app.formovietickets.com/?id=studioone&rtn=895645",
+    "poster": "https://app.formovietickets.com/schedules/graphics/C8D9E8DBF7E3A535CA309E4F16A4971039BFFCCFA8B8DA2DEE2FBAD47F8BAED1_200_300_85.jpg",
+    "imdb": "https://www.imdb.com/title/tt21357150/",
     "rating": null
   },
   {
@@ -7468,6 +6982,15 @@
     "poster": "https://ticketing.useast.veezi.com/Media/Poster?siteToken=wa27tvhkay8eqf8wswr30vk6xg&code=0000001664&isHighRes=true",
     "imdb": "https://www.imdb.com/title/tt21357150/",
     "rating": null
+  },
+  {
+    "title": "HUNGER GAMES SUNRISE  ON THE REAPING",
+    "start": "2026-12-18T19:15:00-08:00",
+    "theater": "Studio One",
+    "url": "https://app.formovietickets.com/?id=studioone&rtn=895645",
+    "poster": "https://app.formovietickets.com/schedules/graphics/C0E48E66DFBA42C29E8F690F32B98D780C21D24E2BA4F1D5CB5D41E26F341949_200_300_85.jpg",
+    "imdb": "https://www.imdb.com/title/tt32558705/",
+    "rating": 7.4
   },
   {
     "title": "HELL NIGHT",
@@ -7632,6 +7155,15 @@
     "rating": null
   },
   {
+    "title": "AVENGERS: DOOMSDAY",
+    "start": "2026-12-18T22:35:00-08:00",
+    "theater": "Studio One",
+    "url": "https://app.formovietickets.com/?id=studioone&rtn=895645",
+    "poster": "https://app.formovietickets.com/schedules/graphics/C8D9E8DBF7E3A535CA309E4F16A4971039BFFCCFA8B8DA2DEE2FBAD47F8BAED1_200_300_85.jpg",
+    "imdb": "https://www.imdb.com/title/tt21357150/",
+    "rating": null
+  },
+  {
     "title": "DUNE PART THREE",
     "start": "2026-12-18T22:35:00-08:00",
     "theater": "Studio One",
@@ -7684,6 +7216,15 @@
     "poster": "https://app.formovietickets.com/schedules/graphics/F9034D46EE685565F83B72D93624C00DA6D51F096A94D414CD2839C34642A63D_200_300_85.jpg",
     "imdb": "https://www.imdb.com/title/tt0085334/",
     "rating": 7.9
+  },
+  {
+    "title": "AVENGERS: DOOMSDAY",
+    "start": "2026-12-19T11:00:00-08:00",
+    "theater": "Studio One",
+    "url": "https://app.formovietickets.com/?id=studioone&rtn=895645",
+    "poster": "https://app.formovietickets.com/schedules/graphics/C8D9E8DBF7E3A535CA309E4F16A4971039BFFCCFA8B8DA2DEE2FBAD47F8BAED1_200_300_85.jpg",
+    "imdb": "https://www.imdb.com/title/tt21357150/",
+    "rating": null
   },
   {
     "title": "AVENGERS: DOOMSDAY",
@@ -7876,6 +7417,15 @@
   },
   {
     "title": "AVENGERS: DOOMSDAY",
+    "start": "2026-12-19T14:45:00-08:00",
+    "theater": "Studio One",
+    "url": "https://app.formovietickets.com/?id=studioone&rtn=895645",
+    "poster": "https://app.formovietickets.com/schedules/graphics/C8D9E8DBF7E3A535CA309E4F16A4971039BFFCCFA8B8DA2DEE2FBAD47F8BAED1_200_300_85.jpg",
+    "imdb": "https://www.imdb.com/title/tt21357150/",
+    "rating": null
+  },
+  {
+    "title": "AVENGERS: DOOMSDAY",
     "start": "2026-12-19T15:00:00-08:00",
     "theater": "Academy Theater",
     "url": "https://app.formovietickets.com/?id=academytheater&rtn=862660",
@@ -7917,7 +7467,7 @@
     "url": "https://hollywoodtheatre.org/show/the-further-mis-adventures-of-cliff-booth-digital/",
     "poster": "https://i0.wp.com/hollywoodtheatre.org/wp-content/uploads/2026/12/cliff-booth2.jpg?fit=1280%2C719&ssl=1",
     "imdb": "https://www.imdb.com/title/tt36408401/",
-    "rating": 7.8
+    "rating": 7.7
   },
   {
     "title": "Avengers: Doomsday",
@@ -8115,7 +7665,16 @@
     "url": "https://hollywoodtheatre.org/show/the-further-mis-adventures-of-cliff-booth-digital/",
     "poster": "https://i0.wp.com/hollywoodtheatre.org/wp-content/uploads/2026/12/cliff-booth2.jpg?fit=1280%2C719&ssl=1",
     "imdb": "https://www.imdb.com/title/tt36408401/",
-    "rating": 7.8
+    "rating": 7.7
+  },
+  {
+    "title": "AVENGERS: DOOMSDAY",
+    "start": "2026-12-19T18:30:00-08:00",
+    "theater": "Studio One",
+    "url": "https://app.formovietickets.com/?id=studioone&rtn=895645",
+    "poster": "https://app.formovietickets.com/schedules/graphics/C8D9E8DBF7E3A535CA309E4F16A4971039BFFCCFA8B8DA2DEE2FBAD47F8BAED1_200_300_85.jpg",
+    "imdb": "https://www.imdb.com/title/tt21357150/",
+    "rating": null
   },
   {
     "title": "DUNE: PART THREE",
@@ -8370,6 +7929,15 @@
     "rating": null
   },
   {
+    "title": "AVENGERS: DOOMSDAY",
+    "start": "2026-12-19T22:15:00-08:00",
+    "theater": "Studio One",
+    "url": "https://app.formovietickets.com/?id=studioone&rtn=895645",
+    "poster": "https://app.formovietickets.com/schedules/graphics/C8D9E8DBF7E3A535CA309E4F16A4971039BFFCCFA8B8DA2DEE2FBAD47F8BAED1_200_300_85.jpg",
+    "imdb": "https://www.imdb.com/title/tt21357150/",
+    "rating": null
+  },
+  {
     "title": "The Rocky Horror Picture Show with the Clinton Street Cabaret",
     "start": "2026-12-19T22:30:00-08:00",
     "theater": "Clinton Street Theater",
@@ -8520,6 +8088,15 @@
     "url": "https://app.formovietickets.com/?id=moreland&rtn=697452",
     "poster": "https://app.formovietickets.com/schedules/graphics/1BCBCF26DE56025F33B742CBD236F386FF72E51085AC934DFD6A12FE5F45FE24_200_300_85.jpg",
     "imdb": "https://www.imdb.com/title/tt31378509/",
+    "rating": null
+  },
+  {
+    "title": "AVENGERS: DOOMSDAY",
+    "start": "2026-12-20T12:15:00-08:00",
+    "theater": "Studio One",
+    "url": "https://app.formovietickets.com/?id=studioone&rtn=895645",
+    "poster": "https://app.formovietickets.com/schedules/graphics/C8D9E8DBF7E3A535CA309E4F16A4971039BFFCCFA8B8DA2DEE2FBAD47F8BAED1_200_300_85.jpg",
+    "imdb": "https://www.imdb.com/title/tt21357150/",
     "rating": null
   },
   {
@@ -8682,7 +8259,7 @@
     "url": "https://hollywoodtheatre.org/show/the-further-mis-adventures-of-cliff-booth-digital/",
     "poster": "https://i0.wp.com/hollywoodtheatre.org/wp-content/uploads/2026/12/cliff-booth2.jpg?fit=1280%2C719&ssl=1",
     "imdb": "https://www.imdb.com/title/tt36408401/",
-    "rating": 7.8
+    "rating": 7.7
   },
   {
     "title": "THE FURTHER MISADVENTURES OF CLIFF BOOTH",
@@ -8744,6 +8321,15 @@
     "theater": "Living Room Theaters",
     "url": "https://pdx.livingroomtheaters.com/movie/avengers-doomsday",
     "poster": "https://indy-systems.imgix.net/giczpa8981ad7cw73ekbrviy7n55?fit=crop&w=400&h=600&fm=jpeg&auto=format,compress",
+    "imdb": "https://www.imdb.com/title/tt21357150/",
+    "rating": null
+  },
+  {
+    "title": "AVENGERS: DOOMSDAY",
+    "start": "2026-12-20T16:00:00-08:00",
+    "theater": "Studio One",
+    "url": "https://app.formovietickets.com/?id=studioone&rtn=895645",
+    "poster": "https://app.formovietickets.com/schedules/graphics/C8D9E8DBF7E3A535CA309E4F16A4971039BFFCCFA8B8DA2DEE2FBAD47F8BAED1_200_300_85.jpg",
     "imdb": "https://www.imdb.com/title/tt21357150/",
     "rating": null
   },
@@ -8907,7 +8493,7 @@
     "url": "https://hollywoodtheatre.org/show/the-further-mis-adventures-of-cliff-booth-digital/",
     "poster": "https://i0.wp.com/hollywoodtheatre.org/wp-content/uploads/2026/12/cliff-booth2.jpg?fit=1280%2C719&ssl=1",
     "imdb": "https://www.imdb.com/title/tt36408401/",
-    "rating": 7.8
+    "rating": 7.7
   },
   {
     "title": "DUNE: PART THREE",
@@ -8952,6 +8538,15 @@
     "url": "https://ticketing.useast.veezi.com/purchase/19762?siteToken=wa27tvhkay8eqf8wswr30vk6xg",
     "poster": "https://ticketing.useast.veezi.com/Media/Poster?siteToken=wa27tvhkay8eqf8wswr30vk6xg&code=0000001656&isHighRes=true",
     "imdb": "https://www.imdb.com/title/tt31378509/",
+    "rating": null
+  },
+  {
+    "title": "AVENGERS: DOOMSDAY",
+    "start": "2026-12-20T19:45:00-08:00",
+    "theater": "Studio One",
+    "url": "https://app.formovietickets.com/?id=studioone&rtn=895645",
+    "poster": "https://app.formovietickets.com/schedules/graphics/C8D9E8DBF7E3A535CA309E4F16A4971039BFFCCFA8B8DA2DEE2FBAD47F8BAED1_200_300_85.jpg",
+    "imdb": "https://www.imdb.com/title/tt21357150/",
     "rating": null
   },
   {
@@ -9114,7 +8709,7 @@
     "url": "https://hollywoodtheatre.org/show/the-further-mis-adventures-of-cliff-booth-digital/",
     "poster": "https://i0.wp.com/hollywoodtheatre.org/wp-content/uploads/2026/12/cliff-booth2.jpg?fit=1280%2C719&ssl=1",
     "imdb": "https://www.imdb.com/title/tt36408401/",
-    "rating": 7.8
+    "rating": 7.7
   },
   {
     "title": "DUNE PART 3",
@@ -9375,7 +8970,7 @@
     "url": "https://hollywoodtheatre.org/show/the-further-mis-adventures-of-cliff-booth-digital/",
     "poster": "https://i0.wp.com/hollywoodtheatre.org/wp-content/uploads/2026/12/cliff-booth2.jpg?fit=1280%2C719&ssl=1",
     "imdb": "https://www.imdb.com/title/tt36408401/",
-    "rating": 7.8
+    "rating": 7.7
   },
   {
     "title": "DUNE: PART THREE",
@@ -9582,7 +9177,7 @@
     "url": "https://hollywoodtheatre.org/show/the-further-mis-adventures-of-cliff-booth-digital/",
     "poster": "https://i0.wp.com/hollywoodtheatre.org/wp-content/uploads/2026/12/cliff-booth2.jpg?fit=1280%2C719&ssl=1",
     "imdb": "https://www.imdb.com/title/tt36408401/",
-    "rating": 7.8
+    "rating": 7.7
   },
   {
     "title": "DUNE PART 3",
@@ -9825,7 +9420,7 @@
     "url": "https://hollywoodtheatre.org/show/the-further-mis-adventures-of-cliff-booth-digital/",
     "poster": "https://i0.wp.com/hollywoodtheatre.org/wp-content/uploads/2026/12/cliff-booth2.jpg?fit=1280%2C719&ssl=1",
     "imdb": "https://www.imdb.com/title/tt36408401/",
-    "rating": 7.8
+    "rating": 7.7
   },
   {
     "title": "DUNE: PART THREE",
@@ -9861,7 +9456,7 @@
     "url": "https://hollywoodtheatre.org/show/the-further-mis-adventures-of-cliff-booth-digital/",
     "poster": "https://i0.wp.com/hollywoodtheatre.org/wp-content/uploads/2026/12/cliff-booth2.jpg?fit=1280%2C719&ssl=1",
     "imdb": "https://www.imdb.com/title/tt36408401/",
-    "rating": 7.8
+    "rating": 7.7
   },
   {
     "title": "WHITE CHRISTMAS",
@@ -10005,7 +9600,7 @@
     "url": "https://hollywoodtheatre.org/show/the-further-mis-adventures-of-cliff-booth-digital/",
     "poster": "https://i0.wp.com/hollywoodtheatre.org/wp-content/uploads/2026/12/cliff-booth2.jpg?fit=1280%2C719&ssl=1",
     "imdb": "https://www.imdb.com/title/tt36408401/",
-    "rating": 7.8
+    "rating": 7.7
   },
   {
     "title": "DUNE PART 3 OC",
@@ -10257,7 +9852,7 @@
     "url": "https://hollywoodtheatre.org/show/the-further-mis-adventures-of-cliff-booth-digital/",
     "poster": "https://i0.wp.com/hollywoodtheatre.org/wp-content/uploads/2026/12/cliff-booth2.jpg?fit=1280%2C719&ssl=1",
     "imdb": "https://www.imdb.com/title/tt36408401/",
-    "rating": 7.8
+    "rating": 7.7
   },
   {
     "title": "DUNE: PART THREE",
@@ -14319,6 +13914,15 @@
     "rating": null
   },
   {
+    "title": "The Rocky Horror Picture Show with the Clinton Street Cabaret",
+    "start": "2027-01-02T22:30:00-08:00",
+    "theater": "Clinton Street Theater",
+    "url": "https://cstpdx.com/event/the-rocky-horror-picture-show-with-the-clinton-street-cabaret-109/",
+    "poster": "https://cstpdx.com/wp-content/uploads/2022/05/rockyhorror.jpeg",
+    "imdb": null,
+    "rating": null
+  },
+  {
     "title": "WERWULF",
     "start": "2027-01-03T11:45:00-08:00",
     "theater": "Academy Theater",
@@ -14380,6 +13984,15 @@
     "poster": "https://indy-systems.imgix.net/9hj9px0aken5a9xfy5sy8m5mzcqi?fit=crop&w=400&h=600&fm=jpeg&auto=format,compress",
     "imdb": "https://www.imdb.com/title/tt31378509/",
     "rating": null
+  },
+  {
+    "title": "Princess Mononoke",
+    "start": "2027-01-03T15:30:00-08:00",
+    "theater": "Tomorrow Theater",
+    "url": "https://tomorrowtheater.org/movies/princess-mononoke/",
+    "poster": "https://s3.amazonaws.com/nightjarprod/content/uploads/sites/243/2026/10/27142454/cMYCDADoLKLbB83g4WnJegaZimC-scaled.jpg",
+    "imdb": "https://www.imdb.com/title/tt0119698/",
+    "rating": 8.3
   },
   {
     "title": "WERWULF",
@@ -14571,21 +14184,21 @@
     "rating": null
   },
   {
+    "title": "WERWULF",
+    "start": "2027-01-05T15:00:00-08:00",
+    "theater": "Academy Theater",
+    "url": "https://app.formovietickets.com/?id=academytheater&rtn=862660",
+    "poster": "https://app.formovietickets.com/schedules/graphics/F69866D03AD3227F2CCDC26197494A94DA0CC76EF16DAB6A201AB374643E3797_200_300_85.jpg",
+    "imdb": "https://www.imdb.com/title/tt35514120/",
+    "rating": null
+  },
+  {
     "title": "Dune: Part Three",
     "start": "2027-01-05T15:30:00-08:00",
     "theater": "Living Room Theaters",
     "url": "https://pdx.livingroomtheaters.com/movie/dune-part-three",
     "poster": "https://indy-systems.imgix.net/9hj9px0aken5a9xfy5sy8m5mzcqi?fit=crop&w=400&h=600&fm=jpeg&auto=format,compress",
     "imdb": "https://www.imdb.com/title/tt31378509/",
-    "rating": null
-  },
-  {
-    "title": "WERWULF",
-    "start": "2027-01-05T15:45:00-08:00",
-    "theater": "Academy Theater",
-    "url": "https://app.formovietickets.com/?id=academytheater&rtn=862660",
-    "poster": "https://app.formovietickets.com/schedules/graphics/F69866D03AD3227F2CCDC26197494A94DA0CC76EF16DAB6A201AB374643E3797_200_300_85.jpg",
-    "imdb": "https://www.imdb.com/title/tt35514120/",
     "rating": null
   },
   {
@@ -14604,15 +14217,6 @@
     "url": "https://pdx.livingroomtheaters.com/movie/dune-part-three",
     "poster": "https://indy-systems.imgix.net/9hj9px0aken5a9xfy5sy8m5mzcqi?fit=crop&w=400&h=600&fm=jpeg&auto=format,compress",
     "imdb": "https://www.imdb.com/title/tt31378509/",
-    "rating": null
-  },
-  {
-    "title": "WERWULF",
-    "start": "2027-01-05T19:15:00-08:00",
-    "theater": "Academy Theater",
-    "url": "https://app.formovietickets.com/?id=academytheater&rtn=862660",
-    "poster": "https://app.formovietickets.com/schedules/graphics/F69866D03AD3227F2CCDC26197494A94DA0CC76EF16DAB6A201AB374643E3797_200_300_85.jpg",
-    "imdb": "https://www.imdb.com/title/tt35514120/",
     "rating": null
   },
   {
@@ -14812,5 +14416,59 @@
     "poster": "https://s3.amazonaws.com/nightjarprod/content/uploads/sites/243/2026/12/04115926/CooktheThiefHisWifeandHerLover_keyart_digital_poster_2000x3000.jpg",
     "imdb": "https://www.imdb.com/title/tt0097108/",
     "rating": 7.5
+  },
+  {
+    "title": "Lifeboat (1944)",
+    "start": "2027-01-09T11:00:00-08:00",
+    "theater": "Cinema 21",
+    "url": "https://www.cinema21.com/movie/lifeboat-1944",
+    "poster": "https://img.vwassets.com/cinema21.com/vertical_34e3d1d7-1342-40f4-8a5a-8a989c931986.jpg",
+    "imdb": "https://www.imdb.com/title/tt0037017/",
+    "rating": 7.6
+  },
+  {
+    "title": "News from Home (1977, Belgium)",
+    "start": "2027-01-09T14:00:00-07:00",
+    "theater": "PAM CUT / Whitsell",
+    "url": "https://portlandartmuseum.org/event/news-from-home-1977-belgium/",
+    "poster": "https://portlandartmuseum.org/wp-content/uploads/2026/12/news-from-home-scaled.jpg",
+    "imdb": "https://www.imdb.com/title/tt0076452/",
+    "rating": 7.3
+  },
+  {
+    "title": "Lisztomania",
+    "start": "2027-01-09T19:00:00-08:00",
+    "theater": "Clinton Street Theater",
+    "url": "https://cstpdx.com/event/lisztomania/",
+    "poster": "https://cstpdx.com/wp-content/uploads/2026/11/Lisztomania-poster.jpg",
+    "imdb": "https://www.imdb.com/title/tt0073298/",
+    "rating": 6.1
+  },
+  {
+    "title": "My Own Private Miniplex",
+    "start": "2027-01-09T19:00:00-08:00",
+    "theater": "Hollywood Theatre",
+    "url": "https://moviemadness.org/show/my-own-private-miniplex/",
+    "poster": "https://i0.wp.com/hollywoodtheatre.org/wp-content/uploads/2024/04/20191026_MovieMadness_screeningRoom_04_Web_sm-1.jpg?fit=540%2C405&ssl=1",
+    "imdb": null,
+    "rating": null
+  },
+  {
+    "title": "Filipi\u00f1ana",
+    "start": "2027-01-09T19:00:00-08:00",
+    "theater": "Tomorrow Theater",
+    "url": "https://tomorrowtheater.org/movies/filipinana/",
+    "poster": "https://s3.amazonaws.com/nightjarprod/content/uploads/sites/243/2026/10/29111803/64hnrTmeJEvUYoJyuOM7taE3CqT.jpg",
+    "imdb": "https://www.imdb.com/title/tt29512008/",
+    "rating": 6.5
+  },
+  {
+    "title": "The Rocky Horror Picture Show with Sinophelia",
+    "start": "2027-01-09T23:00:00-08:00",
+    "theater": "Clinton Street Theater",
+    "url": "https://cstpdx.com/event/the-rocky-horror-picture-show-with-sinophelia-25/",
+    "poster": "https://cstpdx.com/wp-content/uploads/2023/07/rhps-virgins.webp",
+    "imdb": null,
+    "rating": null
   }
 ]

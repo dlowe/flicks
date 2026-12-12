@@ -1,905 +1,5 @@
 [
   {
-    "title": "Wild Horse Nine",
-    "start": "2026-12-11T11:45:00-08:00",
-    "theater": "Living Room Theaters",
-    "url": "https://pdx.livingroomtheaters.com/movie/wild-horse-nine",
-    "poster": "https://indy-systems.imgix.net/wsf7pzfjcfanco8l29kc2olpv2i5?fit=crop&w=400&h=600&fm=jpeg&auto=format,compress",
-    "imdb": "https://www.imdb.com/title/tt15799564/",
-    "rating": 8.1
-  },
-  {
-    "title": "The Only Living Pickpocket In New York",
-    "start": "2026-12-11T11:45:00-08:00",
-    "theater": "Living Room Theaters",
-    "url": "https://pdx.livingroomtheaters.com/movie/the-only-living-pickpocket-in-new-york",
-    "poster": "https://indy-systems.imgix.net/cc68fqmdn3ao8pqh94wr0zxinbg1?fit=crop&w=400&h=600&fm=jpeg&auto=format,compress",
-    "imdb": "https://www.imdb.com/title/tt36482679/",
-    "rating": 7.3
-  },
-  {
-    "title": "WILDWOOD",
-    "start": "2026-12-11T12:30:00-08:00",
-    "theater": "Academy Theater",
-    "url": "https://app.formovietickets.com/?id=academytheater&rtn=862660",
-    "poster": "https://app.formovietickets.com/schedules/graphics/973EFC45DFE2F07EB4E70D4C835010018611C4E6A3200087D820FEC10C3FBEC4_200_300_85.jpg",
-    "imdb": "https://www.imdb.com/title/tt2056785/",
-    "rating": 8.5
-  },
-  {
-    "title": "Minotaur",
-    "start": "2026-12-11T12:30:00-08:00",
-    "theater": "Living Room Theaters",
-    "url": "https://pdx.livingroomtheaters.com/movie/minotaur",
-    "poster": "https://indy-systems.imgix.net/johkr2sx1ivmyrg5dd7f75gmm1ov?fit=crop&w=400&h=600&fm=jpeg&auto=format,compress",
-    "imdb": "https://www.imdb.com/title/tt37118301/",
-    "rating": 7.6
-  },
-  {
-    "title": "ELSINORE",
-    "start": "2026-12-11T12:45:00-08:00",
-    "theater": "Academy Theater",
-    "url": "https://app.formovietickets.com/?id=academytheater&rtn=862660",
-    "poster": "https://app.formovietickets.com/schedules/graphics/6406B3034CD3C81A6264DB530D24507F28A7392F94138D94E24C4B55F696D283_200_300_85.jpg",
-    "imdb": "https://www.imdb.com/title/tt37363222/",
-    "rating": 7.8
-  },
-  {
-    "title": "Wildwood",
-    "start": "2026-12-11T12:45:00-08:00",
-    "theater": "Living Room Theaters",
-    "url": "https://pdx.livingroomtheaters.com/movie/wildwood",
-    "poster": "https://indy-systems.imgix.net/nn9pf8dq1oivvs27l4mwcf21ei9a?fit=crop&w=400&h=600&fm=jpeg&auto=format,compress",
-    "imdb": "https://www.imdb.com/title/tt2056785/",
-    "rating": 8.5
-  },
-  {
-    "title": "NATIONAL LAMPOON'S CHRISTMAS VACATION (1989)",
-    "start": "2026-12-11T13:00:00-08:00",
-    "theater": "Academy Theater",
-    "url": "https://app.formovietickets.com/?id=academytheater&rtn=862660",
-    "poster": "https://m.media-amazon.com/images/M/MV5BZDgxYzI2YWItNmUyNS00ZWE4LWEzZDctYTk1M2VkYjhkOWVmXkEyXkFqcGc@._V1_QL75_UX190_.jpg",
-    "imdb": "https://www.imdb.com/title/tt0097958/",
-    "rating": 7.5
-  },
-  {
-    "title": "THE MUPPET CHRISTMAS CAROL",
-    "start": "2026-12-11T13:00:00-08:00",
-    "theater": "Kiggins Theatre",
-    "url": "https://www.kigginstheatre.com/movie/the-muppet-christmas-carol",
-    "poster": "https://indy-systems.imgix.net/19bgailr17dcuybfslhukks9yx60?fit=crop&w=400&h=600&fm=jpeg&auto=format,compress",
-    "imdb": "https://www.imdb.com/title/tt0104940/",
-    "rating": 7.8
-  },
-  {
-    "title": "The Further Mis-Adventures Of Cliff Booth",
-    "start": "2026-12-11T13:00:00-08:00",
-    "theater": "Living Room Theaters",
-    "url": "https://pdx.livingroomtheaters.com/movie/the-further-mis-adventures-of-cliff-booth",
-    "poster": "https://indy-systems.imgix.net/1hi1llek32jw8ejcd7bkpcq0f3le?fit=crop&w=400&h=600&fm=jpeg&auto=format,compress",
-    "imdb": "https://www.imdb.com/title/tt36408401/",
-    "rating": 7.7
-  },
-  {
-    "title": "Behemoth!",
-    "start": "2026-12-11T13:15:00-08:00",
-    "theater": "Living Room Theaters",
-    "url": "https://pdx.livingroomtheaters.com/movie/behemoth",
-    "poster": "https://indy-systems.imgix.net/kul88syitbqt0zjmrf7wcxsg9d6s?fit=crop&w=400&h=600&fm=jpeg&auto=format,compress",
-    "imdb": "https://www.imdb.com/title/tt36415529/",
-    "rating": 7.2
-  },
-  {
-    "title": "George Michael: The Faith Tour",
-    "start": "2026-12-11T13:40:00-08:00",
-    "theater": "Living Room Theaters",
-    "url": "https://pdx.livingroomtheaters.com/movie/george-michael-the-faith-tour",
-    "poster": "https://indy-systems.imgix.net/1y1f1au2l4i7eexmipj31b5afb7i?fit=crop&w=400&h=600&fm=jpeg&auto=format,compress",
-    "imdb": "https://www.imdb.com/title/tt40564737/",
-    "rating": 8.5
-  },
-  {
-    "title": "THE FURTHER MIS-ADVENTURES OF CLIFF BOOTH in 35mm",
-    "start": "2026-12-11T14:00:00-08:00",
-    "theater": "Hollywood Theatre",
-    "url": "https://hollywoodtheatre.org/show/the-further-mis-adventures-of-cliff-booth-in-35mm/",
-    "poster": "https://i0.wp.com/hollywoodtheatre.org/wp-content/uploads/2026/12/cliff-booth1.jpg?fit=1280%2C719&ssl=1",
-    "imdb": "https://www.imdb.com/title/tt36408401/",
-    "rating": 7.7
-  },
-  {
-    "title": "Wild Horse Nine",
-    "start": "2026-12-11T14:15:00-08:00",
-    "theater": "Living Room Theaters",
-    "url": "https://pdx.livingroomtheaters.com/movie/wild-horse-nine",
-    "poster": "https://indy-systems.imgix.net/wsf7pzfjcfanco8l29kc2olpv2i5?fit=crop&w=400&h=600&fm=jpeg&auto=format,compress",
-    "imdb": "https://www.imdb.com/title/tt15799564/",
-    "rating": 8.1
-  },
-  {
-    "title": "WILDWOOD",
-    "start": "2026-12-11T14:30:00-08:00",
-    "theater": "Studio One",
-    "url": "https://app.formovietickets.com/?id=studioone&rtn=895645",
-    "poster": "https://app.formovietickets.com/schedules/graphics/22AEC3EF7F4480876CEA647FCCF6093E57D2133173DA6BCE3A1DF67574079DDB_200_300_85.jpg",
-    "imdb": "https://www.imdb.com/title/tt2056785/",
-    "rating": 8.5
-  },
-  {
-    "title": "I PLAY ROCKY",
-    "start": "2026-12-11T14:35:00-08:00",
-    "theater": "Studio One",
-    "url": "https://app.formovietickets.com/?id=studioone&rtn=895645",
-    "poster": "https://app.formovietickets.com/schedules/graphics/4425AE8612FD021BF68F6E354B78669ED18BB3EB8050F468490F8489BABC0CC0_200_300_85.jpg",
-    "imdb": "https://www.imdb.com/title/tt11995650/",
-    "rating": 8.2
-  },
-  {
-    "title": "HUNGER GAMES SUNRISE  ON THE REAPING",
-    "start": "2026-12-11T14:45:00-08:00",
-    "theater": "Studio One",
-    "url": "https://app.formovietickets.com/?id=studioone&rtn=895645",
-    "poster": "https://app.formovietickets.com/schedules/graphics/C0E48E66DFBA42C29E8F690F32B98D780C21D24E2BA4F1D5CB5D41E26F341949_200_300_85.jpg",
-    "imdb": "https://www.imdb.com/title/tt32558705/",
-    "rating": 7.4
-  },
-  {
-    "title": "THE FURTHER MIS-ADVENTURES OF CLIFF BOOTH (Digital)",
-    "start": "2026-12-11T15:00:00-08:00",
-    "theater": "Hollywood Theatre",
-    "url": "https://hollywoodtheatre.org/show/the-further-mis-adventures-of-cliff-booth-digital/",
-    "poster": "https://i0.wp.com/hollywoodtheatre.org/wp-content/uploads/2026/12/cliff-booth2.jpg?fit=1280%2C719&ssl=1",
-    "imdb": "https://www.imdb.com/title/tt36408401/",
-    "rating": 7.7
-  },
-  {
-    "title": "THE FURTHER MISADVENTURES OF CLIFF BOOTH",
-    "start": "2026-12-11T15:15:00-08:00",
-    "theater": "Laurelhurst Theater",
-    "url": "https://app.formovietickets.com/?id=laurelhurst&rtn=3677",
-    "poster": null,
-    "imdb": null,
-    "rating": null
-  },
-  {
-    "title": "THREE WISHES FOR CINDERELLA (1973)",
-    "start": "2026-12-11T15:30:00-08:00",
-    "theater": "Academy Theater",
-    "url": "https://app.formovietickets.com/?id=academytheater&rtn=862660",
-    "poster": "https://m.media-amazon.com/images/M/MV5BODY1NjU3ZmEtNmI3NS00ODIwLWIzZmQtMGRhN2U0N2RkNzg2XkEyXkFqcGc@._V1_QL75_UX190_.jpg",
-    "imdb": "https://www.imdb.com/title/tt0070832/",
-    "rating": 7.6
-  },
-  {
-    "title": "RAY GUNN",
-    "start": "2026-12-11T15:30:00-08:00",
-    "theater": "Hollywood Theatre",
-    "url": "https://hollywoodtheatre.org/show/ray-gunn/",
-    "poster": "https://i0.wp.com/hollywoodtheatre.org/wp-content/uploads/2026/10/ray-gunn1.jpg?fit=800%2C450&ssl=1",
-    "imdb": "https://www.imdb.com/title/tt18270542/",
-    "rating": 7.6
-  },
-  {
-    "title": "RAY GUNN",
-    "start": "2026-12-11T15:30:00-08:00",
-    "theater": "Laurelhurst Theater",
-    "url": "https://app.formovietickets.com/?id=laurelhurst&rtn=3677",
-    "poster": "https://app.formovietickets.com/schedules/graphics/62A5A791572FE2219CF0A106C5CDDFE5418F048675EA597CD1BE098ECE3DBC15_200_300_85.jpg",
-    "imdb": "https://www.imdb.com/title/tt18270542/",
-    "rating": 7.6
-  },
-  {
-    "title": "Minotaur",
-    "start": "2026-12-11T15:30:00-08:00",
-    "theater": "Living Room Theaters",
-    "url": "https://pdx.livingroomtheaters.com/movie/minotaur",
-    "poster": "https://indy-systems.imgix.net/johkr2sx1ivmyrg5dd7f75gmm1ov?fit=crop&w=400&h=600&fm=jpeg&auto=format,compress",
-    "imdb": "https://www.imdb.com/title/tt37118301/",
-    "rating": 7.6
-  },
-  {
-    "title": "VIOLENT NIGHT 2",
-    "start": "2026-12-11T15:30:00-08:00",
-    "theater": "Studio One",
-    "url": "https://app.formovietickets.com/?id=studioone&rtn=895645",
-    "poster": "https://app.formovietickets.com/schedules/graphics/D4E4D0FDCB8BC1961F98893E3EC3EED890C2E72384825D040BAAA5F01991E74F_200_300_85.jpg",
-    "imdb": "https://www.imdb.com/title/tt32432428/",
-    "rating": 6.4
-  },
-  {
-    "title": "RAY GUNN",
-    "start": "2026-12-11T15:45:00-08:00",
-    "theater": "Academy Theater",
-    "url": "https://app.formovietickets.com/?id=academytheater&rtn=862660",
-    "poster": "https://app.formovietickets.com/schedules/graphics/62A5A791572FE2219CF0A106C5CDDFE5418F048675EA597CD1BE098ECE3DBC15_200_300_85.jpg",
-    "imdb": "https://www.imdb.com/title/tt18270542/",
-    "rating": 7.6
-  },
-  {
-    "title": "Behemoth!",
-    "start": "2026-12-11T15:45:00-08:00",
-    "theater": "Cinema 21",
-    "url": "https://www.cinema21.com/movie/behemoth",
-    "poster": "https://img.vwassets.com/cinema21.com/vertical_b53c1b18-b3ea-428d-a61f-5d707c1286de.jpg",
-    "imdb": "https://www.imdb.com/title/tt36415529/",
-    "rating": 7.2
-  },
-  {
-    "title": "ELSINORE",
-    "start": "2026-12-11T15:45:00-08:00",
-    "theater": "Laurelhurst Theater",
-    "url": "https://app.formovietickets.com/?id=laurelhurst&rtn=3677",
-    "poster": "https://app.formovietickets.com/schedules/graphics/6406B3034CD3C81A6264DB530D24507F28A7392F94138D94E24C4B55F696D283_200_300_85.jpg",
-    "imdb": "https://www.imdb.com/title/tt37363222/",
-    "rating": 7.8
-  },
-  {
-    "title": "Wildwood",
-    "start": "2026-12-11T15:45:00-08:00",
-    "theater": "Living Room Theaters",
-    "url": "https://pdx.livingroomtheaters.com/movie/wildwood",
-    "poster": "https://indy-systems.imgix.net/nn9pf8dq1oivvs27l4mwcf21ei9a?fit=crop&w=400&h=600&fm=jpeg&auto=format,compress",
-    "imdb": "https://www.imdb.com/title/tt2056785/",
-    "rating": 8.5
-  },
-  {
-    "title": "Elsinore",
-    "start": "2026-12-11T15:50:00-08:00",
-    "theater": "Living Room Theaters",
-    "url": "https://pdx.livingroomtheaters.com/movie/elsinore",
-    "poster": "https://indy-systems.imgix.net/ua58lul68xcjf72eh0mxoipuhnav?fit=crop&w=400&h=600&fm=jpeg&auto=format,compress",
-    "imdb": "https://www.imdb.com/title/tt37363222/",
-    "rating": 7.8
-  },
-  {
-    "title": "WILDWOOD",
-    "start": "2026-12-11T16:00:00-08:00",
-    "theater": "Academy Theater",
-    "url": "https://app.formovietickets.com/?id=academytheater&rtn=862660",
-    "poster": "https://app.formovietickets.com/schedules/graphics/973EFC45DFE2F07EB4E70D4C835010018611C4E6A3200087D820FEC10C3FBEC4_200_300_85.jpg",
-    "imdb": "https://www.imdb.com/title/tt2056785/",
-    "rating": 8.5
-  },
-  {
-    "title": "Club Kid",
-    "start": "2026-12-11T16:00:00-08:00",
-    "theater": "Cinema 21",
-    "url": "https://www.cinema21.com/movie/club-kid",
-    "poster": "https://img.vwassets.com/cinema21.com/vertical_52e28a3e-9d09-42a2-91cd-44c780187823.jpg",
-    "imdb": "https://www.imdb.com/title/tt38058097/",
-    "rating": 8.1
-  },
-  {
-    "title": "BEHEMOTH",
-    "start": "2026-12-11T16:00:00-08:00",
-    "theater": "Laurelhurst Theater",
-    "url": "https://app.formovietickets.com/?id=laurelhurst&rtn=3677",
-    "poster": "https://app.formovietickets.com/schedules/graphics/5AD5862CF33873594F9B941894A9B610A8E647750ED50A13CAF799DA80B1063E_200_300_85.jpg",
-    "imdb": "https://www.imdb.com/title/tt36415529/",
-    "rating": 7.2
-  },
-  {
-    "title": "The Further Mis-Adventures Of Cliff Booth",
-    "start": "2026-12-11T16:00:00-08:00",
-    "theater": "Living Room Theaters",
-    "url": "https://pdx.livingroomtheaters.com/movie/the-further-mis-adventures-of-cliff-booth",
-    "poster": "https://indy-systems.imgix.net/1hi1llek32jw8ejcd7bkpcq0f3le?fit=crop&w=400&h=600&fm=jpeg&auto=format,compress",
-    "imdb": "https://www.imdb.com/title/tt36408401/",
-    "rating": 7.7
-  },
-  {
-    "title": "GREMLINS",
-    "start": "2026-12-11T16:00:00-08:00",
-    "theater": "Moreland Theater",
-    "url": "https://app.formovietickets.com/?id=moreland&rtn=697452",
-    "poster": "https://app.formovietickets.com/schedules/graphics/733AD998ADD36134FD9C7559A1132DACB8E3185E212EB2A973C0658F44191127_200_300_85.jpg",
-    "imdb": "https://www.imdb.com/title/tt0087363/",
-    "rating": 7.3
-  },
-  {
-    "title": "FOCKER IN LAW",
-    "start": "2026-12-11T16:00:00-08:00",
-    "theater": "Studio One",
-    "url": "https://app.formovietickets.com/?id=studioone&rtn=895645",
-    "poster": "https://app.formovietickets.com/schedules/graphics/4270FC5FA9B10F13DA539A295567A5B5D1B913E032CC89CDA062EAA575680D97_200_300_85.jpg",
-    "imdb": "https://www.imdb.com/title/tt34966140/",
-    "rating": 6.3
-  },
-  {
-    "title": "Elsinore",
-    "start": "2026-12-11T16:15:00-08:00",
-    "theater": "Cinema 21",
-    "url": "https://www.cinema21.com/movie/elsinore",
-    "poster": "https://img.vwassets.com/cinema21.com/vertical_38b01bfa-d26b-4f67-9698-ce9a98dc9082.jpg",
-    "imdb": "https://www.imdb.com/title/tt37363222/",
-    "rating": 7.8
-  },
-  {
-    "title": "Paper Tiger",
-    "start": "2026-12-11T16:15:00-08:00",
-    "theater": "St. Johns Cinema",
-    "url": "https://ticketing.useast.veezi.com/purchase/19887?siteToken=wa27tvhkay8eqf8wswr30vk6xg",
-    "poster": "https://ticketing.useast.veezi.com/Media/Poster?siteToken=wa27tvhkay8eqf8wswr30vk6xg&code=0000001675&isHighRes=true",
-    "imdb": "https://www.imdb.com/title/tt34385689/",
-    "rating": 7.0
-  },
-  {
-    "title": "WILDWOOD",
-    "start": "2026-12-11T16:20:00-08:00",
-    "theater": "Studio One",
-    "url": "https://app.formovietickets.com/?id=studioone&rtn=895645",
-    "poster": "https://app.formovietickets.com/schedules/graphics/22AEC3EF7F4480876CEA647FCCF6093E57D2133173DA6BCE3A1DF67574079DDB_200_300_85.jpg",
-    "imdb": "https://www.imdb.com/title/tt2056785/",
-    "rating": 8.5
-  },
-  {
-    "title": "Paper Tiger",
-    "start": "2026-12-11T16:25:00-08:00",
-    "theater": "Living Room Theaters",
-    "url": "https://pdx.livingroomtheaters.com/movie/paper-tiger",
-    "poster": "https://indy-systems.imgix.net/p10al13vei9xgnoyedyfbmkan5ha?fit=crop&w=400&h=600&fm=jpeg&auto=format,compress",
-    "imdb": "https://www.imdb.com/title/tt34385689/",
-    "rating": 7.0
-  },
-  {
-    "title": "Club Kid",
-    "start": "2026-12-11T16:30:00-08:00",
-    "theater": "St. Johns Cinema",
-    "url": "https://ticketing.useast.veezi.com/purchase/19888?siteToken=wa27tvhkay8eqf8wswr30vk6xg",
-    "poster": "https://ticketing.useast.veezi.com/Media/Poster?siteToken=wa27tvhkay8eqf8wswr30vk6xg&code=0000001677&isHighRes=true",
-    "imdb": "https://www.imdb.com/title/tt38058097/",
-    "rating": 8.1
-  },
-  {
-    "title": "Wild Horse Nine",
-    "start": "2026-12-11T16:45:00-08:00",
-    "theater": "Living Room Theaters",
-    "url": "https://pdx.livingroomtheaters.com/movie/wild-horse-nine",
-    "poster": "https://indy-systems.imgix.net/wsf7pzfjcfanco8l29kc2olpv2i5?fit=crop&w=400&h=600&fm=jpeg&auto=format,compress",
-    "imdb": "https://www.imdb.com/title/tt15799564/",
-    "rating": 8.1
-  },
-  {
-    "title": "Miniplex Rental \u2013 Specialty",
-    "start": "2026-12-11T17:00:00-08:00",
-    "theater": "Hollywood Theatre",
-    "url": "https://moviemadness.org/show/miniplex-rental-specialty/",
-    "poster": "https://i0.wp.com/hollywoodtheatre.org/wp-content/uploads/2026/04/therulesofattraction.jpg?fit=540%2C304&ssl=1",
-    "imdb": null,
-    "rating": null
-  },
-  {
-    "title": "ODYSSEY",
-    "start": "2026-12-11T17:05:00-08:00",
-    "theater": "Studio One",
-    "url": "https://app.formovietickets.com/?id=studioone&rtn=895645",
-    "poster": "https://app.formovietickets.com/schedules/graphics/EFD60A14D409008F3CDD68D9F8732B27C42D3EEF6B5CEAE4C668F7ED6E7A4D23_200_300_85.jpg",
-    "imdb": "https://www.imdb.com/title/tt33764258/",
-    "rating": 8.3
-  },
-  {
-    "title": "ELF",
-    "start": "2026-12-11T17:10:00-08:00",
-    "theater": "Kiggins Theatre",
-    "url": "https://www.kigginstheatre.com/movie/elf",
-    "poster": "https://indy-systems.imgix.net/alnhsw6w68vrvg2yzjwruo3ho2ki?fit=crop&w=400&h=600&fm=jpeg&auto=format,compress",
-    "imdb": "https://www.imdb.com/title/tt0319343/",
-    "rating": 7.1
-  },
-  {
-    "title": "YOU CAN SEE EVERYTHING",
-    "start": "2026-12-11T17:45:00-08:00",
-    "theater": "Studio One",
-    "url": "https://app.formovietickets.com/?id=studioone&rtn=895645",
-    "poster": "https://app.formovietickets.com/schedules/graphics/D87D5BD97EB323BA120E987D7C6841B2988C75CDFED7727146F5A5284B5B5792_200_300_85.jpg",
-    "imdb": "https://www.imdb.com/title/tt45368240/",
-    "rating": 8.7
-  },
-  {
-    "title": "THE FURTHER MIS-ADVENTURES OF CLIFF BOOTH in 35mm",
-    "start": "2026-12-11T18:00:00-08:00",
-    "theater": "Hollywood Theatre",
-    "url": "https://hollywoodtheatre.org/show/the-further-mis-adventures-of-cliff-booth-in-35mm/",
-    "poster": "https://i0.wp.com/hollywoodtheatre.org/wp-content/uploads/2026/12/cliff-booth1.jpg?fit=1280%2C719&ssl=1",
-    "imdb": "https://www.imdb.com/title/tt36408401/",
-    "rating": 7.7
-  },
-  {
-    "title": "WILDWOOD",
-    "start": "2026-12-11T18:00:00-08:00",
-    "theater": "Studio One",
-    "url": "https://app.formovietickets.com/?id=studioone&rtn=895645",
-    "poster": "https://app.formovietickets.com/schedules/graphics/22AEC3EF7F4480876CEA647FCCF6093E57D2133173DA6BCE3A1DF67574079DDB_200_300_85.jpg",
-    "imdb": "https://www.imdb.com/title/tt2056785/",
-    "rating": 8.5
-  },
-  {
-    "title": "Behemoth!",
-    "start": "2026-12-11T18:10:00-08:00",
-    "theater": "Living Room Theaters",
-    "url": "https://pdx.livingroomtheaters.com/movie/behemoth",
-    "poster": "https://indy-systems.imgix.net/kul88syitbqt0zjmrf7wcxsg9d6s?fit=crop&w=400&h=600&fm=jpeg&auto=format,compress",
-    "imdb": "https://www.imdb.com/title/tt36415529/",
-    "rating": 7.2
-  },
-  {
-    "title": "WILDWOOD",
-    "start": "2026-12-11T18:15:00-08:00",
-    "theater": "Laurelhurst Theater",
-    "url": "https://app.formovietickets.com/?id=laurelhurst&rtn=3677",
-    "poster": "https://app.formovietickets.com/schedules/graphics/973EFC45DFE2F07EB4E70D4C835010018611C4E6A3200087D820FEC10C3FBEC4_200_300_85.jpg",
-    "imdb": "https://www.imdb.com/title/tt2056785/",
-    "rating": 8.5
-  },
-  {
-    "title": "HUNGER GAMES SUNRISE  ON THE REAPING",
-    "start": "2026-12-11T18:20:00-08:00",
-    "theater": "Studio One",
-    "url": "https://app.formovietickets.com/?id=studioone&rtn=895645",
-    "poster": "https://app.formovietickets.com/schedules/graphics/C0E48E66DFBA42C29E8F690F32B98D780C21D24E2BA4F1D5CB5D41E26F341949_200_300_85.jpg",
-    "imdb": "https://www.imdb.com/title/tt32558705/",
-    "rating": 7.4
-  },
-  {
-    "title": "RAY GUNN",
-    "start": "2026-12-11T18:30:00-08:00",
-    "theater": "Academy Theater",
-    "url": "https://app.formovietickets.com/?id=academytheater&rtn=862660",
-    "poster": "https://app.formovietickets.com/schedules/graphics/62A5A791572FE2219CF0A106C5CDDFE5418F048675EA597CD1BE098ECE3DBC15_200_300_85.jpg",
-    "imdb": "https://www.imdb.com/title/tt18270542/",
-    "rating": 7.6
-  },
-  {
-    "title": "ELSINORE",
-    "start": "2026-12-11T18:30:00-08:00",
-    "theater": "Laurelhurst Theater",
-    "url": "https://app.formovietickets.com/?id=laurelhurst&rtn=3677",
-    "poster": "https://app.formovietickets.com/schedules/graphics/6406B3034CD3C81A6264DB530D24507F28A7392F94138D94E24C4B55F696D283_200_300_85.jpg",
-    "imdb": "https://www.imdb.com/title/tt37363222/",
-    "rating": 7.8
-  },
-  {
-    "title": "Wildwood",
-    "start": "2026-12-11T18:30:00-08:00",
-    "theater": "Living Room Theaters",
-    "url": "https://pdx.livingroomtheaters.com/movie/wildwood",
-    "poster": "https://indy-systems.imgix.net/nn9pf8dq1oivvs27l4mwcf21ei9a?fit=crop&w=400&h=600&fm=jpeg&auto=format,compress",
-    "imdb": "https://www.imdb.com/title/tt2056785/",
-    "rating": 8.5
-  },
-  {
-    "title": "HOLIDAY",
-    "start": "2026-12-11T18:30:00-08:00",
-    "theater": "Moreland Theater",
-    "url": "https://app.formovietickets.com/?id=moreland&rtn=697452",
-    "poster": "https://app.formovietickets.com/schedules/graphics/73B6A4C1CD6EEA365F5F337533425FB511F2B71B0E4C2659036366ECD351E484_200_300_85.jpg",
-    "imdb": "https://www.imdb.com/title/tt0457939/",
-    "rating": 7.0
-  },
-  {
-    "title": "MEET ME IN ST LOUIS (1944)",
-    "start": "2026-12-11T18:45:00-08:00",
-    "theater": "Academy Theater",
-    "url": "https://app.formovietickets.com/?id=academytheater&rtn=862660",
-    "poster": "https://app.formovietickets.com/schedules/graphics/7F975FA60A8683EA7818042244E0E333F6587909D99EE25E48BB3D5ABCA53778_200_300_85.jpg",
-    "imdb": "https://www.imdb.com/title/tt0037059/",
-    "rating": 7.5
-  },
-  {
-    "title": "Behemoth!",
-    "start": "2026-12-11T18:45:00-08:00",
-    "theater": "Cinema 21",
-    "url": "https://www.cinema21.com/movie/behemoth",
-    "poster": "https://img.vwassets.com/cinema21.com/vertical_b53c1b18-b3ea-428d-a61f-5d707c1286de.jpg",
-    "imdb": "https://www.imdb.com/title/tt36415529/",
-    "rating": 7.2
-  },
-  {
-    "title": "THE FURTHER MISADVENTURES OF CLIFF BOOTH",
-    "start": "2026-12-11T18:45:00-08:00",
-    "theater": "Laurelhurst Theater",
-    "url": "https://app.formovietickets.com/?id=laurelhurst&rtn=3677",
-    "poster": null,
-    "imdb": null,
-    "rating": null
-  },
-  {
-    "title": "George Michael: The Faith Tour",
-    "start": "2026-12-11T18:45:00-08:00",
-    "theater": "Living Room Theaters",
-    "url": "https://pdx.livingroomtheaters.com/movie/george-michael-the-faith-tour",
-    "poster": "https://indy-systems.imgix.net/1y1f1au2l4i7eexmipj31b5afb7i?fit=crop&w=400&h=600&fm=jpeg&auto=format,compress",
-    "imdb": "https://www.imdb.com/title/tt40564737/",
-    "rating": 8.5
-  },
-  {
-    "title": "WILDWOOD",
-    "start": "2026-12-11T19:00:00-08:00",
-    "theater": "Academy Theater",
-    "url": "https://app.formovietickets.com/?id=academytheater&rtn=862660",
-    "poster": "https://app.formovietickets.com/schedules/graphics/973EFC45DFE2F07EB4E70D4C835010018611C4E6A3200087D820FEC10C3FBEC4_200_300_85.jpg",
-    "imdb": "https://www.imdb.com/title/tt2056785/",
-    "rating": 8.5
-  },
-  {
-    "title": "Club Kid",
-    "start": "2026-12-11T19:00:00-08:00",
-    "theater": "Cinema 21",
-    "url": "https://www.cinema21.com/movie/club-kid",
-    "poster": "https://img.vwassets.com/cinema21.com/vertical_52e28a3e-9d09-42a2-91cd-44c780187823.jpg",
-    "imdb": "https://www.imdb.com/title/tt38058097/",
-    "rating": 8.1
-  },
-  {
-    "title": "Nirvanna the Band the Show the Movie The Commentary Track",
-    "start": "2026-12-11T19:00:00-08:00",
-    "theater": "Cinemagic",
-    "url": "https://tickets.thecinemagictheater.com/movie/nirvanna-the-band-the-show-the-movie-the-commentary-track",
-    "poster": "https://indy-systems.imgix.net/hwvsxl9n5nqt6wf0ar6b1r0n7wgd?fit=crop&w=400&h=600&fm=jpeg&auto=format,compress",
-    "imdb": null,
-    "rating": null
-  },
-  {
-    "title": "RAY GUNN",
-    "start": "2026-12-11T19:00:00-08:00",
-    "theater": "Hollywood Theatre",
-    "url": "https://hollywoodtheatre.org/show/ray-gunn/",
-    "poster": "https://i0.wp.com/hollywoodtheatre.org/wp-content/uploads/2026/10/ray-gunn1.jpg?fit=800%2C450&ssl=1",
-    "imdb": "https://www.imdb.com/title/tt18270542/",
-    "rating": 7.6
-  },
-  {
-    "title": "My Own Private Miniplex",
-    "start": "2026-12-11T19:00:00-08:00",
-    "theater": "Hollywood Theatre",
-    "url": "https://moviemadness.org/show/my-own-private-miniplex/",
-    "poster": "https://i0.wp.com/hollywoodtheatre.org/wp-content/uploads/2024/04/20191026_MovieMadness_screeningRoom_04_Web_sm-1.jpg?fit=540%2C405&ssl=1",
-    "imdb": null,
-    "rating": null
-  },
-  {
-    "title": "BEHEMOTH",
-    "start": "2026-12-11T19:00:00-08:00",
-    "theater": "Laurelhurst Theater",
-    "url": "https://app.formovietickets.com/?id=laurelhurst&rtn=3677",
-    "poster": "https://app.formovietickets.com/schedules/graphics/5AD5862CF33873594F9B941894A9B610A8E647750ED50A13CAF799DA80B1063E_200_300_85.jpg",
-    "imdb": "https://www.imdb.com/title/tt36415529/",
-    "rating": 7.2
-  },
-  {
-    "title": "The Further Mis-Adventures Of Cliff Booth",
-    "start": "2026-12-11T19:00:00-08:00",
-    "theater": "Living Room Theaters",
-    "url": "https://pdx.livingroomtheaters.com/movie/the-further-mis-adventures-of-cliff-booth",
-    "poster": "https://indy-systems.imgix.net/1hi1llek32jw8ejcd7bkpcq0f3le?fit=crop&w=400&h=600&fm=jpeg&auto=format,compress",
-    "imdb": "https://www.imdb.com/title/tt36408401/",
-    "rating": 7.7
-  },
-  {
-    "title": "VIOLENT NIGHT 2",
-    "start": "2026-12-11T19:00:00-08:00",
-    "theater": "Studio One",
-    "url": "https://app.formovietickets.com/?id=studioone&rtn=895645",
-    "poster": "https://app.formovietickets.com/schedules/graphics/D4E4D0FDCB8BC1961F98893E3EC3EED890C2E72384825D040BAAA5F01991E74F_200_300_85.jpg",
-    "imdb": "https://www.imdb.com/title/tt32432428/",
-    "rating": 6.4
-  },
-  {
-    "title": "WILDWOOD",
-    "start": "2026-12-11T19:00:00-08:00",
-    "theater": "Studio One",
-    "url": "https://app.formovietickets.com/?id=studioone&rtn=895645",
-    "poster": "https://app.formovietickets.com/schedules/graphics/22AEC3EF7F4480876CEA647FCCF6093E57D2133173DA6BCE3A1DF67574079DDB_200_300_85.jpg",
-    "imdb": "https://www.imdb.com/title/tt2056785/",
-    "rating": 8.5
-  },
-  {
-    "title": "Elsinore",
-    "start": "2026-12-11T19:10:00-08:00",
-    "theater": "Cinema 21",
-    "url": "https://www.cinema21.com/movie/elsinore",
-    "poster": "https://img.vwassets.com/cinema21.com/vertical_38b01bfa-d26b-4f67-9698-ce9a98dc9082.jpg",
-    "imdb": "https://www.imdb.com/title/tt37363222/",
-    "rating": 7.8
-  },
-  {
-    "title": "Wild Horse Nine",
-    "start": "2026-12-11T19:15:00-08:00",
-    "theater": "Living Room Theaters",
-    "url": "https://pdx.livingroomtheaters.com/movie/wild-horse-nine",
-    "poster": "https://indy-systems.imgix.net/wsf7pzfjcfanco8l29kc2olpv2i5?fit=crop&w=400&h=600&fm=jpeg&auto=format,compress",
-    "imdb": "https://www.imdb.com/title/tt15799564/",
-    "rating": 8.1
-  },
-  {
-    "title": "Club Kid",
-    "start": "2026-12-11T19:15:00-08:00",
-    "theater": "St. Johns Cinema",
-    "url": "https://ticketing.useast.veezi.com/purchase/19885?siteToken=wa27tvhkay8eqf8wswr30vk6xg",
-    "poster": "https://ticketing.useast.veezi.com/Media/Poster?siteToken=wa27tvhkay8eqf8wswr30vk6xg&code=0000001677&isHighRes=true",
-    "imdb": "https://www.imdb.com/title/tt38058097/",
-    "rating": 8.1
-  },
-  {
-    "title": "THE MAN IN THE WHITE SUIT",
-    "start": "2026-12-11T19:30:00-08:00",
-    "theater": "Hollywood Theatre",
-    "url": "https://hollywoodtheatre.org/show/the-man-in-the-white-suit/",
-    "poster": "https://i0.wp.com/hollywoodtheatre.org/wp-content/uploads/2026/11/White-suit-man1.jpg?fit=1280%2C770&ssl=1",
-    "imdb": "https://www.imdb.com/title/tt0044876/",
-    "rating": 7.2
-  },
-  {
-    "title": "THE MUPPET CHRISTMAS CAROL",
-    "start": "2026-12-11T19:30:00-08:00",
-    "theater": "Kiggins Theatre",
-    "url": "https://www.kigginstheatre.com/movie/the-muppet-christmas-carol",
-    "poster": "https://indy-systems.imgix.net/19bgailr17dcuybfslhukks9yx60?fit=crop&w=400&h=600&fm=jpeg&auto=format,compress",
-    "imdb": "https://www.imdb.com/title/tt0104940/",
-    "rating": 7.8
-  },
-  {
-    "title": "Wild Horse Nine",
-    "start": "2026-12-11T19:45:00-08:00",
-    "theater": "St. Johns Cinema",
-    "url": "https://ticketing.useast.veezi.com/purchase/19886?siteToken=wa27tvhkay8eqf8wswr30vk6xg",
-    "poster": "https://ticketing.useast.veezi.com/Media/Poster?siteToken=wa27tvhkay8eqf8wswr30vk6xg&code=0000001669&isHighRes=true",
-    "imdb": "https://www.imdb.com/title/tt15799564/",
-    "rating": 8.1
-  },
-  {
-    "title": "WILDWOOD",
-    "start": "2026-12-11T19:45:00-08:00",
-    "theater": "Studio One",
-    "url": "https://app.formovietickets.com/?id=studioone&rtn=895645",
-    "poster": "https://app.formovietickets.com/schedules/graphics/22AEC3EF7F4480876CEA647FCCF6093E57D2133173DA6BCE3A1DF67574079DDB_200_300_85.jpg",
-    "imdb": "https://www.imdb.com/title/tt2056785/",
-    "rating": 8.5
-  },
-  {
-    "title": "Cult of! Star Wars Holiday Drag & Burlesque Show",
-    "start": "2026-12-11T20:00:00-08:00",
-    "theater": "Clinton Street Theater",
-    "url": "https://cstpdx.com/event/cult-of-star-wars-holiday-drag-burlesque-show/",
-    "poster": "https://cstpdx.com/wp-content/uploads/2026/11/wolfgang_starwars.jpg",
-    "imdb": null,
-    "rating": null
-  },
-  {
-    "title": "Elsinore",
-    "start": "2026-12-11T20:45:00-08:00",
-    "theater": "Living Room Theaters",
-    "url": "https://pdx.livingroomtheaters.com/movie/elsinore",
-    "poster": "https://indy-systems.imgix.net/ua58lul68xcjf72eh0mxoipuhnav?fit=crop&w=400&h=600&fm=jpeg&auto=format,compress",
-    "imdb": "https://www.imdb.com/title/tt37363222/",
-    "rating": 7.8
-  },
-  {
-    "title": "ODYSSEY",
-    "start": "2026-12-11T20:50:00-08:00",
-    "theater": "Studio One",
-    "url": "https://app.formovietickets.com/?id=studioone&rtn=895645",
-    "poster": "https://app.formovietickets.com/schedules/graphics/EFD60A14D409008F3CDD68D9F8732B27C42D3EEF6B5CEAE4C668F7ED6E7A4D23_200_300_85.jpg",
-    "imdb": "https://www.imdb.com/title/tt33764258/",
-    "rating": 8.3
-  },
-  {
-    "title": "RAY GUNN",
-    "start": "2026-12-11T21:00:00-08:00",
-    "theater": "Laurelhurst Theater",
-    "url": "https://app.formovietickets.com/?id=laurelhurst&rtn=3677",
-    "poster": "https://app.formovietickets.com/schedules/graphics/62A5A791572FE2219CF0A106C5CDDFE5418F048675EA597CD1BE098ECE3DBC15_200_300_85.jpg",
-    "imdb": "https://www.imdb.com/title/tt18270542/",
-    "rating": 7.6
-  },
-  {
-    "title": "ELSINORE",
-    "start": "2026-12-11T21:15:00-08:00",
-    "theater": "Academy Theater",
-    "url": "https://app.formovietickets.com/?id=academytheater&rtn=862660",
-    "poster": "https://app.formovietickets.com/schedules/graphics/6406B3034CD3C81A6264DB530D24507F28A7392F94138D94E24C4B55F696D283_200_300_85.jpg",
-    "imdb": "https://www.imdb.com/title/tt37363222/",
-    "rating": 7.8
-  },
-  {
-    "title": "Godzilla Minus Zero",
-    "start": "2026-12-11T21:15:00-08:00",
-    "theater": "Cinemagic",
-    "url": "https://tickets.thecinemagictheater.com/movie/godzilla-minus-zero",
-    "poster": "https://indy-systems.imgix.net/fi54g224lze4jox5sw9lxkacy7ou?fit=crop&w=400&h=600&fm=jpeg&auto=format,compress",
-    "imdb": "https://www.imdb.com/title/tt34384661/",
-    "rating": 7.8
-  },
-  {
-    "title": "THE FURTHER MISADVENTURES OF CLIFF BOOTH",
-    "start": "2026-12-11T21:15:00-08:00",
-    "theater": "Laurelhurst Theater",
-    "url": "https://app.formovietickets.com/?id=laurelhurst&rtn=3677",
-    "poster": null,
-    "imdb": null,
-    "rating": null
-  },
-  {
-    "title": "The Further Mis-Adventures Of Cliff Booth",
-    "start": "2026-12-11T21:25:00-08:00",
-    "theater": "Living Room Theaters",
-    "url": "https://pdx.livingroomtheaters.com/movie/the-further-mis-adventures-of-cliff-booth",
-    "poster": "https://indy-systems.imgix.net/1hi1llek32jw8ejcd7bkpcq0f3le?fit=crop&w=400&h=600&fm=jpeg&auto=format,compress",
-    "imdb": "https://www.imdb.com/title/tt36408401/",
-    "rating": 7.7
-  },
-  {
-    "title": "WILDWOOD",
-    "start": "2026-12-11T21:25:00-08:00",
-    "theater": "Studio One",
-    "url": "https://app.formovietickets.com/?id=studioone&rtn=895645",
-    "poster": "https://app.formovietickets.com/schedules/graphics/22AEC3EF7F4480876CEA647FCCF6093E57D2133173DA6BCE3A1DF67574079DDB_200_300_85.jpg",
-    "imdb": "https://www.imdb.com/title/tt2056785/",
-    "rating": 8.5
-  },
-  {
-    "title": "THREE WISHES FOR CINDERELLA (1973)",
-    "start": "2026-12-11T21:30:00-08:00",
-    "theater": "Academy Theater",
-    "url": "https://app.formovietickets.com/?id=academytheater&rtn=862660",
-    "poster": "https://m.media-amazon.com/images/M/MV5BODY1NjU3ZmEtNmI3NS00ODIwLWIzZmQtMGRhN2U0N2RkNzg2XkEyXkFqcGc@._V1_QL75_UX190_.jpg",
-    "imdb": "https://www.imdb.com/title/tt0070832/",
-    "rating": 7.6
-  },
-  {
-    "title": "THE FURTHER MIS-ADVENTURES OF CLIFF BOOTH in 35mm",
-    "start": "2026-12-11T21:30:00-08:00",
-    "theater": "Hollywood Theatre",
-    "url": "https://hollywoodtheatre.org/show/the-further-mis-adventures-of-cliff-booth-in-35mm/",
-    "poster": "https://i0.wp.com/hollywoodtheatre.org/wp-content/uploads/2026/12/cliff-booth1.jpg?fit=1280%2C719&ssl=1",
-    "imdb": "https://www.imdb.com/title/tt36408401/",
-    "rating": 7.7
-  },
-  {
-    "title": "Minotaur",
-    "start": "2026-12-11T21:30:00-08:00",
-    "theater": "Living Room Theaters",
-    "url": "https://pdx.livingroomtheaters.com/movie/minotaur",
-    "poster": "https://indy-systems.imgix.net/johkr2sx1ivmyrg5dd7f75gmm1ov?fit=crop&w=400&h=600&fm=jpeg&auto=format,compress",
-    "imdb": "https://www.imdb.com/title/tt37118301/",
-    "rating": 7.6
-  },
-  {
-    "title": "EYES WIDE SHUT",
-    "start": "2026-12-11T21:30:00-08:00",
-    "theater": "Moreland Theater",
-    "url": "https://app.formovietickets.com/?id=moreland&rtn=697452",
-    "poster": "https://app.formovietickets.com/schedules/graphics/5430D56B29D45D12237CA2AA355F750095104ECC59F2A18179A729EEC7D5E017_200_300_85.jpg",
-    "imdb": "https://www.imdb.com/title/tt0120663/",
-    "rating": 7.5
-  },
-  {
-    "title": "Behemoth!",
-    "start": "2026-12-11T21:35:00-08:00",
-    "theater": "Cinema 21",
-    "url": "https://www.cinema21.com/movie/behemoth",
-    "poster": "https://img.vwassets.com/cinema21.com/vertical_b53c1b18-b3ea-428d-a61f-5d707c1286de.jpg",
-    "imdb": "https://www.imdb.com/title/tt36415529/",
-    "rating": 7.2
-  },
-  {
-    "title": "BEHEMOTH",
-    "start": "2026-12-11T21:35:00-08:00",
-    "theater": "Laurelhurst Theater",
-    "url": "https://app.formovietickets.com/?id=laurelhurst&rtn=3677",
-    "poster": "https://app.formovietickets.com/schedules/graphics/5AD5862CF33873594F9B941894A9B610A8E647750ED50A13CAF799DA80B1063E_200_300_85.jpg",
-    "imdb": "https://www.imdb.com/title/tt36415529/",
-    "rating": 7.2
-  },
-  {
-    "title": "Josephine",
-    "start": "2026-12-11T21:35:00-08:00",
-    "theater": "Living Room Theaters",
-    "url": "https://pdx.livingroomtheaters.com/movie/josephine",
-    "poster": "https://indy-systems.imgix.net/84w0cai16mlxgitq4r1elh6ltqs5?fit=crop&w=400&h=600&fm=jpeg&auto=format,compress",
-    "imdb": null,
-    "rating": null
-  },
-  {
-    "title": "I PLAY ROCKY",
-    "start": "2026-12-11T21:35:00-08:00",
-    "theater": "Studio One",
-    "url": "https://app.formovietickets.com/?id=studioone&rtn=895645",
-    "poster": "https://app.formovietickets.com/schedules/graphics/4425AE8612FD021BF68F6E354B78669ED18BB3EB8050F468490F8489BABC0CC0_200_300_85.jpg",
-    "imdb": "https://www.imdb.com/title/tt11995650/",
-    "rating": 8.2
-  },
-  {
-    "title": "Elsinore",
-    "start": "2026-12-11T21:40:00-08:00",
-    "theater": "Cinema 21",
-    "url": "https://www.cinema21.com/movie/elsinore",
-    "poster": "https://img.vwassets.com/cinema21.com/vertical_38b01bfa-d26b-4f67-9698-ce9a98dc9082.jpg",
-    "imdb": "https://www.imdb.com/title/tt37363222/",
-    "rating": 7.8
-  },
-  {
-    "title": "WILDWOOD",
-    "start": "2026-12-11T21:45:00-08:00",
-    "theater": "Academy Theater",
-    "url": "https://app.formovietickets.com/?id=academytheater&rtn=862660",
-    "poster": "https://app.formovietickets.com/schedules/graphics/973EFC45DFE2F07EB4E70D4C835010018611C4E6A3200087D820FEC10C3FBEC4_200_300_85.jpg",
-    "imdb": "https://www.imdb.com/title/tt2056785/",
-    "rating": 8.5
-  },
-  {
-    "title": "Club Kid",
-    "start": "2026-12-11T21:45:00-08:00",
-    "theater": "Cinema 21",
-    "url": "https://www.cinema21.com/movie/club-kid",
-    "poster": "https://img.vwassets.com/cinema21.com/vertical_52e28a3e-9d09-42a2-91cd-44c780187823.jpg",
-    "imdb": "https://www.imdb.com/title/tt38058097/",
-    "rating": 8.1
-  },
-  {
-    "title": "WILDWOOD",
-    "start": "2026-12-11T21:45:00-08:00",
-    "theater": "Laurelhurst Theater",
-    "url": "https://app.formovietickets.com/?id=laurelhurst&rtn=3677",
-    "poster": "https://app.formovietickets.com/schedules/graphics/973EFC45DFE2F07EB4E70D4C835010018611C4E6A3200087D820FEC10C3FBEC4_200_300_85.jpg",
-    "imdb": "https://www.imdb.com/title/tt2056785/",
-    "rating": 8.5
-  },
-  {
-    "title": "Wildwood",
-    "start": "2026-12-11T21:45:00-08:00",
-    "theater": "Living Room Theaters",
-    "url": "https://pdx.livingroomtheaters.com/movie/wildwood",
-    "poster": "https://indy-systems.imgix.net/nn9pf8dq1oivvs27l4mwcf21ei9a?fit=crop&w=400&h=600&fm=jpeg&auto=format,compress",
-    "imdb": "https://www.imdb.com/title/tt2056785/",
-    "rating": 8.5
-  },
-  {
-    "title": "HUNGER GAMES SUNRISE  ON THE REAPING",
-    "start": "2026-12-11T21:50:00-08:00",
-    "theater": "Studio One",
-    "url": "https://app.formovietickets.com/?id=studioone&rtn=895645",
-    "poster": "https://app.formovietickets.com/schedules/graphics/C0E48E66DFBA42C29E8F690F32B98D780C21D24E2BA4F1D5CB5D41E26F341949_200_300_85.jpg",
-    "imdb": "https://www.imdb.com/title/tt32558705/",
-    "rating": 7.4
-  },
-  {
-    "title": "Wild Horse Nine",
-    "start": "2026-12-11T22:00:00-08:00",
-    "theater": "Living Room Theaters",
-    "url": "https://pdx.livingroomtheaters.com/movie/wild-horse-nine",
-    "poster": "https://indy-systems.imgix.net/wsf7pzfjcfanco8l29kc2olpv2i5?fit=crop&w=400&h=600&fm=jpeg&auto=format,compress",
-    "imdb": "https://www.imdb.com/title/tt15799564/",
-    "rating": 8.1
-  },
-  {
-    "title": "FOCKER IN LAW",
-    "start": "2026-12-11T22:00:00-08:00",
-    "theater": "Studio One",
-    "url": "https://app.formovietickets.com/?id=studioone&rtn=895645",
-    "poster": "https://app.formovietickets.com/schedules/graphics/4270FC5FA9B10F13DA539A295567A5B5D1B913E032CC89CDA062EAA575680D97_200_300_85.jpg",
-    "imdb": "https://www.imdb.com/title/tt34966140/",
-    "rating": 6.3
-  },
-  {
-    "title": "VIOLENT NIGHT 2",
-    "start": "2026-12-11T22:20:00-08:00",
-    "theater": "Studio One",
-    "url": "https://app.formovietickets.com/?id=studioone&rtn=895645",
-    "poster": "https://app.formovietickets.com/schedules/graphics/D4E4D0FDCB8BC1961F98893E3EC3EED890C2E72384825D040BAAA5F01991E74F_200_300_85.jpg",
-    "imdb": "https://www.imdb.com/title/tt32432428/",
-    "rating": 6.4
-  },
-  {
-    "title": "I PLAY ROCKY",
-    "start": "2026-12-12T09:00:00-08:00",
-    "theater": "Studio One",
-    "url": "https://app.formovietickets.com/?id=studioone&rtn=895645",
-    "poster": "https://app.formovietickets.com/schedules/graphics/4425AE8612FD021BF68F6E354B78669ED18BB3EB8050F468490F8489BABC0CC0_200_300_85.jpg",
-    "imdb": "https://www.imdb.com/title/tt11995650/",
-    "rating": 8.2
-  },
-  {
     "title": "HUNGER GAMES SUNRISE  ON THE REAPING",
     "start": "2026-12-12T09:15:00-08:00",
     "theater": "Studio One",
@@ -1627,6 +727,15 @@
     "poster": "https://app.formovietickets.com/schedules/graphics/6406B3034CD3C81A6264DB530D24507F28A7392F94138D94E24C4B55F696D283_200_300_85.jpg",
     "imdb": "https://www.imdb.com/title/tt37363222/",
     "rating": 7.8
+  },
+  {
+    "title": "FOCKER IN LAW",
+    "start": "2026-12-12T18:30:00-08:00",
+    "theater": "Studio One",
+    "url": "https://app.formovietickets.com/?id=studioone&rtn=895645",
+    "poster": "https://app.formovietickets.com/schedules/graphics/4270FC5FA9B10F13DA539A295567A5B5D1B913E032CC89CDA062EAA575680D97_200_300_85.jpg",
+    "imdb": "https://www.imdb.com/title/tt34966140/",
+    "rating": 6.3
   },
   {
     "title": "Club Kid",
@@ -2707,15 +1816,6 @@
     "poster": "https://app.formovietickets.com/schedules/graphics/22AEC3EF7F4480876CEA647FCCF6093E57D2133173DA6BCE3A1DF67574079DDB_200_300_85.jpg",
     "imdb": "https://www.imdb.com/title/tt2056785/",
     "rating": 8.5
-  },
-  {
-    "title": "Pee-wee\u2019s Playhouse Christmas Special // 6 PM Screening",
-    "start": "2026-12-13T18:00:00-08:00",
-    "theater": "Tomorrow Theater",
-    "url": "https://tomorrowtheater.org/movies/pee-wees-playhouse-christmas-special-6-pm-screening/",
-    "poster": "https://s3.amazonaws.com/nightjarprod/content/uploads/sites/243/2026/09/23133915/aTgwm9t1z7PIOGa06lGY6ITlh3i1.jpg",
-    "imdb": "https://www.imdb.com/title/tt0251640/",
-    "rating": 7.8
   },
   {
     "title": "WILDWOOD",
@@ -4599,6 +3699,15 @@
     "rating": null
   },
   {
+    "title": "YOU CAN SEE EVERYTHING",
+    "start": "2026-12-16T15:15:00-08:00",
+    "theater": "Studio One",
+    "url": "https://app.formovietickets.com/?id=studioone&rtn=895645",
+    "poster": "https://app.formovietickets.com/schedules/graphics/D87D5BD97EB323BA120E987D7C6841B2988C75CDFED7727146F5A5284B5B5792_200_300_85.jpg",
+    "imdb": "https://www.imdb.com/title/tt45368240/",
+    "rating": 8.7
+  },
+  {
     "title": "FOCKER IN LAW",
     "start": "2026-12-16T15:20:00-08:00",
     "theater": "Studio One",
@@ -4633,15 +3742,6 @@
     "poster": "https://ticketing.useast.veezi.com/Media/Poster?siteToken=wa27tvhkay8eqf8wswr30vk6xg&code=0000001677&isHighRes=true",
     "imdb": "https://www.imdb.com/title/tt38058097/",
     "rating": 8.1
-  },
-  {
-    "title": "VIOLENT NIGHT 2",
-    "start": "2026-12-16T15:40:00-08:00",
-    "theater": "Studio One",
-    "url": "https://app.formovietickets.com/?id=studioone&rtn=895645",
-    "poster": "https://app.formovietickets.com/schedules/graphics/D4E4D0FDCB8BC1961F98893E3EC3EED890C2E72384825D040BAAA5F01991E74F_200_300_85.jpg",
-    "imdb": "https://www.imdb.com/title/tt32432428/",
-    "rating": 6.4
   },
   {
     "title": "Behemoth!",
@@ -4869,15 +3969,6 @@
     "rating": 8.5
   },
   {
-    "title": "VIOLENT NIGHT 2",
-    "start": "2026-12-16T18:35:00-08:00",
-    "theater": "Studio One",
-    "url": "https://app.formovietickets.com/?id=studioone&rtn=895645",
-    "poster": "https://app.formovietickets.com/schedules/graphics/D4E4D0FDCB8BC1961F98893E3EC3EED890C2E72384825D040BAAA5F01991E74F_200_300_85.jpg",
-    "imdb": "https://www.imdb.com/title/tt32432428/",
-    "rating": 6.4
-  },
-  {
     "title": "Behemoth!",
     "start": "2026-12-16T18:45:00-08:00",
     "theater": "Cinema 21",
@@ -5058,15 +4149,6 @@
     "rating": 6.9
   },
   {
-    "title": "WILDWOOD",
-    "start": "2026-12-16T20:20:00-08:00",
-    "theater": "Studio One",
-    "url": "https://app.formovietickets.com/?id=studioone&rtn=895645",
-    "poster": "https://app.formovietickets.com/schedules/graphics/22AEC3EF7F4480876CEA647FCCF6093E57D2133173DA6BCE3A1DF67574079DDB_200_300_85.jpg",
-    "imdb": "https://www.imdb.com/title/tt2056785/",
-    "rating": 8.5
-  },
-  {
     "title": "Deathtrap",
     "start": "2026-12-16T20:35:00-08:00",
     "theater": "St. Johns Cinema",
@@ -5077,7 +4159,7 @@
   },
   {
     "title": "HUNGER GAMES SUNRISE  ON THE REAPING",
-    "start": "2026-12-16T20:35:00-08:00",
+    "start": "2026-12-16T20:40:00-08:00",
     "theater": "Studio One",
     "url": "https://app.formovietickets.com/?id=studioone&rtn=895645",
     "poster": "https://app.formovietickets.com/schedules/graphics/C0E48E66DFBA42C29E8F690F32B98D780C21D24E2BA4F1D5CB5D41E26F341949_200_300_85.jpg",
@@ -5094,13 +4176,13 @@
     "rating": 7.7
   },
   {
-    "title": "VIOLENT NIGHT 2",
-    "start": "2026-12-16T21:20:00-08:00",
+    "title": "WILDWOOD",
+    "start": "2026-12-16T21:15:00-08:00",
     "theater": "Studio One",
     "url": "https://app.formovietickets.com/?id=studioone&rtn=895645",
-    "poster": "https://app.formovietickets.com/schedules/graphics/D4E4D0FDCB8BC1961F98893E3EC3EED890C2E72384825D040BAAA5F01991E74F_200_300_85.jpg",
-    "imdb": "https://www.imdb.com/title/tt32432428/",
-    "rating": 6.4
+    "poster": "https://app.formovietickets.com/schedules/graphics/22AEC3EF7F4480876CEA647FCCF6093E57D2133173DA6BCE3A1DF67574079DDB_200_300_85.jpg",
+    "imdb": "https://www.imdb.com/title/tt2056785/",
+    "rating": 8.5
   },
   {
     "title": "I PLAY ROCKY",
@@ -5119,6 +4201,15 @@
     "poster": "https://app.formovietickets.com/schedules/graphics/4270FC5FA9B10F13DA539A295567A5B5D1B913E032CC89CDA062EAA575680D97_200_300_85.jpg",
     "imdb": "https://www.imdb.com/title/tt34966140/",
     "rating": 6.3
+  },
+  {
+    "title": "DUNE PART THREE INSIDER SCREENINGS",
+    "start": "2026-12-16T22:30:00-08:00",
+    "theater": "Studio One",
+    "url": "https://app.formovietickets.com/?id=studioone&rtn=895645",
+    "poster": "https://app.formovietickets.com/schedules/graphics/2CF73C3B7F2FCF6342E5D3AADB7E87BA05786B0744CCB2CD4EE141715494A152_200_300_85.jpg",
+    "imdb": null,
+    "rating": null
   },
   {
     "title": "The Only Living Pickpocket In New York",
@@ -9333,6 +8424,15 @@
     "rating": null
   },
   {
+    "title": "DUNE PART 3",
+    "start": "2026-12-24T11:45:00-08:00",
+    "theater": "Laurelhurst Theater",
+    "url": "https://app.formovietickets.com/?id=laurelhurst&rtn=3677",
+    "poster": null,
+    "imdb": null,
+    "rating": null
+  },
+  {
     "title": "JUMANJI: OPEN WORLD",
     "start": "2026-12-24T12:00:00-08:00",
     "theater": "Studio One",
@@ -9385,6 +8485,15 @@
     "poster": "https://img.vwassets.com/cinema21.com/vertical_9332ffcd-c24b-4ed6-98c5-39f76672d8d2.jpg",
     "imdb": "https://www.imdb.com/title/tt31378509/",
     "rating": null
+  },
+  {
+    "title": "THE DEBUT",
+    "start": "2026-12-24T12:45:00-08:00",
+    "theater": "Laurelhurst Theater",
+    "url": "https://app.formovietickets.com/?id=laurelhurst&rtn=3677",
+    "poster": "https://app.formovietickets.com/schedules/graphics/86334F7A0C6EFD8E60B08359BB7210A490C822198CFC1109A588712F591FD6CB_200_300_85.jpg",
+    "imdb": "https://www.imdb.com/title/tt34718200/",
+    "rating": 7.8
   },
   {
     "title": "AVENGERS: DOOMSDAY",
@@ -9486,6 +8595,15 @@
     "rating": 8.1
   },
   {
+    "title": "DUNE PART 3",
+    "start": "2026-12-24T15:00:00-08:00",
+    "theater": "Laurelhurst Theater",
+    "url": "https://app.formovietickets.com/?id=laurelhurst&rtn=3677",
+    "poster": null,
+    "imdb": null,
+    "rating": null
+  },
+  {
     "title": "DUNE PART THREE",
     "start": "2026-12-24T15:00:00-08:00",
     "theater": "Studio One",
@@ -9540,6 +8658,15 @@
     "rating": null
   },
   {
+    "title": "WERWULF",
+    "start": "2026-12-24T15:45:00-08:00",
+    "theater": "Laurelhurst Theater",
+    "url": "https://app.formovietickets.com/?id=laurelhurst&rtn=3677",
+    "poster": "https://app.formovietickets.com/schedules/graphics/F69866D03AD3227F2CCDC26197494A94DA0CC76EF16DAB6A201AB374643E3797_200_300_85.jpg",
+    "imdb": "https://www.imdb.com/title/tt35514120/",
+    "rating": null
+  },
+  {
     "title": "Avengers: Doomsday",
     "start": "2026-12-24T15:50:00-08:00",
     "theater": "Living Room Theaters",
@@ -9565,6 +8692,15 @@
     "poster": "https://indy-systems.imgix.net/4xh0iwi8sf9aglkt6ktugrpjv7m2?fit=crop&w=400&h=600&fm=jpeg&auto=format,compress",
     "imdb": "https://www.imdb.com/title/tt0107688/",
     "rating": 7.9
+  },
+  {
+    "title": "THE DEBUT",
+    "start": "2026-12-24T16:00:00-08:00",
+    "theater": "Laurelhurst Theater",
+    "url": "https://app.formovietickets.com/?id=laurelhurst&rtn=3677",
+    "poster": "https://app.formovietickets.com/schedules/graphics/86334F7A0C6EFD8E60B08359BB7210A490C822198CFC1109A588712F591FD6CB_200_300_85.jpg",
+    "imdb": "https://www.imdb.com/title/tt34718200/",
+    "rating": 7.8
   },
   {
     "title": "Werwulf",
@@ -9639,12 +8775,30 @@
     "rating": null
   },
   {
+    "title": "DUNE PART 3",
+    "start": "2026-12-24T18:15:00-08:00",
+    "theater": "Laurelhurst Theater",
+    "url": "https://app.formovietickets.com/?id=laurelhurst&rtn=3677",
+    "poster": null,
+    "imdb": null,
+    "rating": null
+  },
+  {
     "title": "JUMANJI: OPEN WORLD",
     "start": "2026-12-24T18:15:00-08:00",
     "theater": "Studio One",
     "url": "https://app.formovietickets.com/?id=studioone&rtn=895645",
     "poster": "https://app.formovietickets.com/schedules/graphics/92483EA38E89C086F133AFFE97886514E62A79550D12C3A3D3D5B6C5E7E9A2EB_200_300_85.jpg",
     "imdb": "https://www.imdb.com/title/tt26735127/",
+    "rating": null
+  },
+  {
+    "title": "WERWULF",
+    "start": "2026-12-24T18:30:00-08:00",
+    "theater": "Laurelhurst Theater",
+    "url": "https://app.formovietickets.com/?id=laurelhurst&rtn=3677",
+    "poster": "https://app.formovietickets.com/schedules/graphics/F69866D03AD3227F2CCDC26197494A94DA0CC76EF16DAB6A201AB374643E3797_200_300_85.jpg",
+    "imdb": "https://www.imdb.com/title/tt35514120/",
     "rating": null
   },
   {
@@ -9664,6 +8818,15 @@
     "poster": "https://app.formovietickets.com/schedules/graphics/1BCBCF26DE56025F33B742CBD236F386FF72E51085AC934DFD6A12FE5F45FE24_200_300_85.jpg",
     "imdb": "https://www.imdb.com/title/tt31378509/",
     "rating": null
+  },
+  {
+    "title": "THE DEBUT",
+    "start": "2026-12-24T18:45:00-08:00",
+    "theater": "Laurelhurst Theater",
+    "url": "https://app.formovietickets.com/?id=laurelhurst&rtn=3677",
+    "poster": "https://app.formovietickets.com/schedules/graphics/86334F7A0C6EFD8E60B08359BB7210A490C822198CFC1109A588712F591FD6CB_200_300_85.jpg",
+    "imdb": "https://www.imdb.com/title/tt34718200/",
+    "rating": 7.8
   },
   {
     "title": "The Big Lebowski",
@@ -9720,6 +8883,15 @@
     "rating": null
   },
   {
+    "title": "DUNE PART 3",
+    "start": "2026-12-25T11:45:00-08:00",
+    "theater": "Laurelhurst Theater",
+    "url": "https://app.formovietickets.com/?id=laurelhurst&rtn=3677",
+    "poster": null,
+    "imdb": null,
+    "rating": null
+  },
+  {
     "title": "Dune: Part Three",
     "start": "2026-12-25T12:00:00-08:00",
     "theater": "St. Johns Cinema",
@@ -9763,6 +8935,24 @@
     "poster": "https://img.vwassets.com/cinema21.com/vertical_0c68180d-3b2a-4921-9977-58921a09174d.jpg",
     "imdb": "https://www.imdb.com/title/tt35514120/",
     "rating": null
+  },
+  {
+    "title": "WERWULF",
+    "start": "2026-12-25T12:30:00-08:00",
+    "theater": "Laurelhurst Theater",
+    "url": "https://app.formovietickets.com/?id=laurelhurst&rtn=3677",
+    "poster": "https://app.formovietickets.com/schedules/graphics/F69866D03AD3227F2CCDC26197494A94DA0CC76EF16DAB6A201AB374643E3797_200_300_85.jpg",
+    "imdb": "https://www.imdb.com/title/tt35514120/",
+    "rating": null
+  },
+  {
+    "title": "THE DEBUT",
+    "start": "2026-12-25T12:45:00-08:00",
+    "theater": "Laurelhurst Theater",
+    "url": "https://app.formovietickets.com/?id=laurelhurst&rtn=3677",
+    "poster": "https://app.formovietickets.com/schedules/graphics/86334F7A0C6EFD8E60B08359BB7210A490C822198CFC1109A588712F591FD6CB_200_300_85.jpg",
+    "imdb": "https://www.imdb.com/title/tt34718200/",
+    "rating": 7.8
   },
   {
     "title": "The Debut",
@@ -9846,6 +9036,15 @@
     "rating": 8.1
   },
   {
+    "title": "DUNE PART 3",
+    "start": "2026-12-25T15:00:00-08:00",
+    "theater": "Laurelhurst Theater",
+    "url": "https://app.formovietickets.com/?id=laurelhurst&rtn=3677",
+    "poster": null,
+    "imdb": null,
+    "rating": null
+  },
+  {
     "title": "DUNE PART THREE",
     "start": "2026-12-25T15:00:00-08:00",
     "theater": "Studio One",
@@ -9900,6 +9099,15 @@
     "rating": null
   },
   {
+    "title": "WERWULF",
+    "start": "2026-12-25T15:45:00-08:00",
+    "theater": "Laurelhurst Theater",
+    "url": "https://app.formovietickets.com/?id=laurelhurst&rtn=3677",
+    "poster": "https://app.formovietickets.com/schedules/graphics/F69866D03AD3227F2CCDC26197494A94DA0CC76EF16DAB6A201AB374643E3797_200_300_85.jpg",
+    "imdb": "https://www.imdb.com/title/tt35514120/",
+    "rating": null
+  },
+  {
     "title": "Dune: Part Three",
     "start": "2026-12-25T15:45:00-08:00",
     "theater": "St. Johns Cinema",
@@ -9934,6 +9142,15 @@
     "poster": "https://i0.wp.com/hollywoodtheatre.org/wp-content/uploads/2026/10/werwulf.jpg?fit=1280%2C809&ssl=1",
     "imdb": "https://www.imdb.com/title/tt35514120/",
     "rating": null
+  },
+  {
+    "title": "THE DEBUT",
+    "start": "2026-12-25T16:00:00-08:00",
+    "theater": "Laurelhurst Theater",
+    "url": "https://app.formovietickets.com/?id=laurelhurst&rtn=3677",
+    "poster": "https://app.formovietickets.com/schedules/graphics/86334F7A0C6EFD8E60B08359BB7210A490C822198CFC1109A588712F591FD6CB_200_300_85.jpg",
+    "imdb": "https://www.imdb.com/title/tt34718200/",
+    "rating": 7.8
   },
   {
     "title": "WERWULF",
@@ -10017,12 +9234,30 @@
     "rating": null
   },
   {
+    "title": "DUNE PART 3",
+    "start": "2026-12-25T18:15:00-08:00",
+    "theater": "Laurelhurst Theater",
+    "url": "https://app.formovietickets.com/?id=laurelhurst&rtn=3677",
+    "poster": null,
+    "imdb": null,
+    "rating": null
+  },
+  {
     "title": "JUMANJI: OPEN WORLD",
     "start": "2026-12-25T18:15:00-08:00",
     "theater": "Studio One",
     "url": "https://app.formovietickets.com/?id=studioone&rtn=895645",
     "poster": "https://app.formovietickets.com/schedules/graphics/92483EA38E89C086F133AFFE97886514E62A79550D12C3A3D3D5B6C5E7E9A2EB_200_300_85.jpg",
     "imdb": "https://www.imdb.com/title/tt26735127/",
+    "rating": null
+  },
+  {
+    "title": "WERWULF",
+    "start": "2026-12-25T18:30:00-08:00",
+    "theater": "Laurelhurst Theater",
+    "url": "https://app.formovietickets.com/?id=laurelhurst&rtn=3677",
+    "poster": "https://app.formovietickets.com/schedules/graphics/F69866D03AD3227F2CCDC26197494A94DA0CC76EF16DAB6A201AB374643E3797_200_300_85.jpg",
+    "imdb": "https://www.imdb.com/title/tt35514120/",
     "rating": null
   },
   {
@@ -10042,6 +9277,15 @@
     "poster": "https://app.formovietickets.com/schedules/graphics/F69866D03AD3227F2CCDC26197494A94DA0CC76EF16DAB6A201AB374643E3797_200_300_85.jpg",
     "imdb": "https://www.imdb.com/title/tt35514120/",
     "rating": null
+  },
+  {
+    "title": "THE DEBUT",
+    "start": "2026-12-25T18:45:00-08:00",
+    "theater": "Laurelhurst Theater",
+    "url": "https://app.formovietickets.com/?id=laurelhurst&rtn=3677",
+    "poster": "https://app.formovietickets.com/schedules/graphics/86334F7A0C6EFD8E60B08359BB7210A490C822198CFC1109A588712F591FD6CB_200_300_85.jpg",
+    "imdb": "https://www.imdb.com/title/tt34718200/",
+    "rating": 7.8
   },
   {
     "title": "Dune: Part Three",
@@ -10170,6 +9414,24 @@
     "rating": null
   },
   {
+    "title": "THE DEBUT",
+    "start": "2026-12-25T21:00:00-08:00",
+    "theater": "Laurelhurst Theater",
+    "url": "https://app.formovietickets.com/?id=laurelhurst&rtn=3677",
+    "poster": "https://app.formovietickets.com/schedules/graphics/86334F7A0C6EFD8E60B08359BB7210A490C822198CFC1109A588712F591FD6CB_200_300_85.jpg",
+    "imdb": "https://www.imdb.com/title/tt34718200/",
+    "rating": 7.8
+  },
+  {
+    "title": "WERWULF",
+    "start": "2026-12-25T21:10:00-08:00",
+    "theater": "Laurelhurst Theater",
+    "url": "https://app.formovietickets.com/?id=laurelhurst&rtn=3677",
+    "poster": "https://app.formovietickets.com/schedules/graphics/F69866D03AD3227F2CCDC26197494A94DA0CC76EF16DAB6A201AB374643E3797_200_300_85.jpg",
+    "imdb": "https://www.imdb.com/title/tt35514120/",
+    "rating": null
+  },
+  {
     "title": "AVENGERS: DOOMSDAY",
     "start": "2026-12-25T21:15:00-08:00",
     "theater": "Academy Theater",
@@ -10185,6 +9447,15 @@
     "url": "https://app.formovietickets.com/?id=studioone&rtn=895645",
     "poster": "https://app.formovietickets.com/schedules/graphics/92483EA38E89C086F133AFFE97886514E62A79550D12C3A3D3D5B6C5E7E9A2EB_200_300_85.jpg",
     "imdb": "https://www.imdb.com/title/tt26735127/",
+    "rating": null
+  },
+  {
+    "title": "DUNE PART 3",
+    "start": "2026-12-25T21:25:00-08:00",
+    "theater": "Laurelhurst Theater",
+    "url": "https://app.formovietickets.com/?id=laurelhurst&rtn=3677",
+    "poster": null,
+    "imdb": null,
     "rating": null
   },
   {
@@ -10323,6 +9594,15 @@
     "rating": null
   },
   {
+    "title": "DUNE PART 3",
+    "start": "2026-12-26T11:45:00-08:00",
+    "theater": "Laurelhurst Theater",
+    "url": "https://app.formovietickets.com/?id=laurelhurst&rtn=3677",
+    "poster": null,
+    "imdb": null,
+    "rating": null
+  },
+  {
     "title": "Dune: Part Three",
     "start": "2026-12-26T12:00:00-08:00",
     "theater": "St. Johns Cinema",
@@ -10375,6 +9655,24 @@
     "poster": "https://img.vwassets.com/cinema21.com/vertical_0c68180d-3b2a-4921-9977-58921a09174d.jpg",
     "imdb": "https://www.imdb.com/title/tt35514120/",
     "rating": null
+  },
+  {
+    "title": "WERWULF",
+    "start": "2026-12-26T12:30:00-08:00",
+    "theater": "Laurelhurst Theater",
+    "url": "https://app.formovietickets.com/?id=laurelhurst&rtn=3677",
+    "poster": "https://app.formovietickets.com/schedules/graphics/F69866D03AD3227F2CCDC26197494A94DA0CC76EF16DAB6A201AB374643E3797_200_300_85.jpg",
+    "imdb": "https://www.imdb.com/title/tt35514120/",
+    "rating": null
+  },
+  {
+    "title": "THE DEBUT",
+    "start": "2026-12-26T12:45:00-08:00",
+    "theater": "Laurelhurst Theater",
+    "url": "https://app.formovietickets.com/?id=laurelhurst&rtn=3677",
+    "poster": "https://app.formovietickets.com/schedules/graphics/86334F7A0C6EFD8E60B08359BB7210A490C822198CFC1109A588712F591FD6CB_200_300_85.jpg",
+    "imdb": "https://www.imdb.com/title/tt34718200/",
+    "rating": 7.8
   },
   {
     "title": "The Debut",
@@ -10485,6 +9783,15 @@
     "rating": 8.1
   },
   {
+    "title": "DUNE PART 3",
+    "start": "2026-12-26T15:00:00-08:00",
+    "theater": "Laurelhurst Theater",
+    "url": "https://app.formovietickets.com/?id=laurelhurst&rtn=3677",
+    "poster": null,
+    "imdb": null,
+    "rating": null
+  },
+  {
     "title": "WERWULF",
     "start": "2026-12-26T15:15:00-08:00",
     "theater": "Academy Theater",
@@ -10548,6 +9855,15 @@
     "rating": null
   },
   {
+    "title": "WERWULF",
+    "start": "2026-12-26T15:45:00-08:00",
+    "theater": "Laurelhurst Theater",
+    "url": "https://app.formovietickets.com/?id=laurelhurst&rtn=3677",
+    "poster": "https://app.formovietickets.com/schedules/graphics/F69866D03AD3227F2CCDC26197494A94DA0CC76EF16DAB6A201AB374643E3797_200_300_85.jpg",
+    "imdb": "https://www.imdb.com/title/tt35514120/",
+    "rating": null
+  },
+  {
     "title": "Dune: Part Three",
     "start": "2026-12-26T15:45:00-08:00",
     "theater": "St. Johns Cinema",
@@ -10564,6 +9880,15 @@
     "poster": "https://i0.wp.com/hollywoodtheatre.org/wp-content/uploads/2026/10/werwulf.jpg?fit=1280%2C809&ssl=1",
     "imdb": "https://www.imdb.com/title/tt35514120/",
     "rating": null
+  },
+  {
+    "title": "THE DEBUT",
+    "start": "2026-12-26T16:00:00-08:00",
+    "theater": "Laurelhurst Theater",
+    "url": "https://app.formovietickets.com/?id=laurelhurst&rtn=3677",
+    "poster": "https://app.formovietickets.com/schedules/graphics/86334F7A0C6EFD8E60B08359BB7210A490C822198CFC1109A588712F591FD6CB_200_300_85.jpg",
+    "imdb": "https://www.imdb.com/title/tt34718200/",
+    "rating": 7.8
   },
   {
     "title": "WERWULF",
@@ -10647,6 +9972,15 @@
     "rating": null
   },
   {
+    "title": "DUNE PART 3",
+    "start": "2026-12-26T18:15:00-08:00",
+    "theater": "Laurelhurst Theater",
+    "url": "https://app.formovietickets.com/?id=laurelhurst&rtn=3677",
+    "poster": null,
+    "imdb": null,
+    "rating": null
+  },
+  {
     "title": "JUMANJI: OPEN WORLD",
     "start": "2026-12-26T18:15:00-08:00",
     "theater": "Studio One",
@@ -10666,6 +10000,15 @@
   },
   {
     "title": "WERWULF",
+    "start": "2026-12-26T18:30:00-08:00",
+    "theater": "Laurelhurst Theater",
+    "url": "https://app.formovietickets.com/?id=laurelhurst&rtn=3677",
+    "poster": "https://app.formovietickets.com/schedules/graphics/F69866D03AD3227F2CCDC26197494A94DA0CC76EF16DAB6A201AB374643E3797_200_300_85.jpg",
+    "imdb": "https://www.imdb.com/title/tt35514120/",
+    "rating": null
+  },
+  {
+    "title": "WERWULF",
     "start": "2026-12-26T18:45:00-08:00",
     "theater": "Academy Theater",
     "url": "https://app.formovietickets.com/?id=academytheater&rtn=862660",
@@ -10681,6 +10024,15 @@
     "poster": "https://img.vwassets.com/cinema21.com/vertical_0c68180d-3b2a-4921-9977-58921a09174d.jpg",
     "imdb": "https://www.imdb.com/title/tt35514120/",
     "rating": null
+  },
+  {
+    "title": "THE DEBUT",
+    "start": "2026-12-26T18:45:00-08:00",
+    "theater": "Laurelhurst Theater",
+    "url": "https://app.formovietickets.com/?id=laurelhurst&rtn=3677",
+    "poster": "https://app.formovietickets.com/schedules/graphics/86334F7A0C6EFD8E60B08359BB7210A490C822198CFC1109A588712F591FD6CB_200_300_85.jpg",
+    "imdb": "https://www.imdb.com/title/tt34718200/",
+    "rating": 7.8
   },
   {
     "title": "Dune: Part Three",
@@ -10809,6 +10161,24 @@
     "rating": null
   },
   {
+    "title": "THE DEBUT",
+    "start": "2026-12-26T21:00:00-08:00",
+    "theater": "Laurelhurst Theater",
+    "url": "https://app.formovietickets.com/?id=laurelhurst&rtn=3677",
+    "poster": "https://app.formovietickets.com/schedules/graphics/86334F7A0C6EFD8E60B08359BB7210A490C822198CFC1109A588712F591FD6CB_200_300_85.jpg",
+    "imdb": "https://www.imdb.com/title/tt34718200/",
+    "rating": 7.8
+  },
+  {
+    "title": "WERWULF",
+    "start": "2026-12-26T21:10:00-08:00",
+    "theater": "Laurelhurst Theater",
+    "url": "https://app.formovietickets.com/?id=laurelhurst&rtn=3677",
+    "poster": "https://app.formovietickets.com/schedules/graphics/F69866D03AD3227F2CCDC26197494A94DA0CC76EF16DAB6A201AB374643E3797_200_300_85.jpg",
+    "imdb": "https://www.imdb.com/title/tt35514120/",
+    "rating": null
+  },
+  {
     "title": "JUMANJI: OPEN WORLD",
     "start": "2026-12-26T21:20:00-08:00",
     "theater": "Studio One",
@@ -10824,6 +10194,15 @@
     "url": "https://app.formovietickets.com/?id=academytheater&rtn=862660",
     "poster": "https://app.formovietickets.com/schedules/graphics/F69866D03AD3227F2CCDC26197494A94DA0CC76EF16DAB6A201AB374643E3797_200_300_85.jpg",
     "imdb": "https://www.imdb.com/title/tt35514120/",
+    "rating": null
+  },
+  {
+    "title": "DUNE PART 3",
+    "start": "2026-12-26T21:25:00-08:00",
+    "theater": "Laurelhurst Theater",
+    "url": "https://app.formovietickets.com/?id=laurelhurst&rtn=3677",
+    "poster": null,
+    "imdb": null,
     "rating": null
   },
   {
@@ -10980,6 +10359,15 @@
     "rating": null
   },
   {
+    "title": "DUNE PART 3",
+    "start": "2026-12-27T11:45:00-08:00",
+    "theater": "Laurelhurst Theater",
+    "url": "https://app.formovietickets.com/?id=laurelhurst&rtn=3677",
+    "poster": null,
+    "imdb": null,
+    "rating": null
+  },
+  {
     "title": "Dune: Part Three",
     "start": "2026-12-27T12:00:00-08:00",
     "theater": "St. Johns Cinema",
@@ -11032,6 +10420,24 @@
     "poster": "https://img.vwassets.com/cinema21.com/vertical_0c68180d-3b2a-4921-9977-58921a09174d.jpg",
     "imdb": "https://www.imdb.com/title/tt35514120/",
     "rating": null
+  },
+  {
+    "title": "WERWULF",
+    "start": "2026-12-27T12:30:00-08:00",
+    "theater": "Laurelhurst Theater",
+    "url": "https://app.formovietickets.com/?id=laurelhurst&rtn=3677",
+    "poster": "https://app.formovietickets.com/schedules/graphics/F69866D03AD3227F2CCDC26197494A94DA0CC76EF16DAB6A201AB374643E3797_200_300_85.jpg",
+    "imdb": "https://www.imdb.com/title/tt35514120/",
+    "rating": null
+  },
+  {
+    "title": "THE DEBUT",
+    "start": "2026-12-27T12:45:00-08:00",
+    "theater": "Laurelhurst Theater",
+    "url": "https://app.formovietickets.com/?id=laurelhurst&rtn=3677",
+    "poster": "https://app.formovietickets.com/schedules/graphics/86334F7A0C6EFD8E60B08359BB7210A490C822198CFC1109A588712F591FD6CB_200_300_85.jpg",
+    "imdb": "https://www.imdb.com/title/tt34718200/",
+    "rating": 7.8
   },
   {
     "title": "The Debut",
@@ -11124,6 +10530,15 @@
     "rating": 7.8
   },
   {
+    "title": "DUNE PART 3",
+    "start": "2026-12-27T15:00:00-08:00",
+    "theater": "Laurelhurst Theater",
+    "url": "https://app.formovietickets.com/?id=laurelhurst&rtn=3677",
+    "poster": null,
+    "imdb": null,
+    "rating": null
+  },
+  {
     "title": "AVENGERS: DOOMSDAY",
     "start": "2026-12-27T15:15:00-08:00",
     "theater": "Academy Theater",
@@ -11205,6 +10620,15 @@
     "rating": null
   },
   {
+    "title": "WERWULF",
+    "start": "2026-12-27T15:45:00-08:00",
+    "theater": "Laurelhurst Theater",
+    "url": "https://app.formovietickets.com/?id=laurelhurst&rtn=3677",
+    "poster": "https://app.formovietickets.com/schedules/graphics/F69866D03AD3227F2CCDC26197494A94DA0CC76EF16DAB6A201AB374643E3797_200_300_85.jpg",
+    "imdb": "https://www.imdb.com/title/tt35514120/",
+    "rating": null
+  },
+  {
     "title": "Dune: Part Three",
     "start": "2026-12-27T15:45:00-08:00",
     "theater": "St. Johns Cinema",
@@ -11230,6 +10654,15 @@
     "poster": "https://i0.wp.com/hollywoodtheatre.org/wp-content/uploads/2026/10/werwulf.jpg?fit=1280%2C809&ssl=1",
     "imdb": "https://www.imdb.com/title/tt35514120/",
     "rating": null
+  },
+  {
+    "title": "THE DEBUT",
+    "start": "2026-12-27T16:00:00-08:00",
+    "theater": "Laurelhurst Theater",
+    "url": "https://app.formovietickets.com/?id=laurelhurst&rtn=3677",
+    "poster": "https://app.formovietickets.com/schedules/graphics/86334F7A0C6EFD8E60B08359BB7210A490C822198CFC1109A588712F591FD6CB_200_300_85.jpg",
+    "imdb": "https://www.imdb.com/title/tt34718200/",
+    "rating": 7.8
   },
   {
     "title": "WERWULF",
@@ -11277,6 +10710,15 @@
     "rating": null
   },
   {
+    "title": "Melange: A Queer and P.O.C. Variety Show",
+    "start": "2026-12-27T18:00:00-08:00",
+    "theater": "Clinton Street Theater",
+    "url": "https://cstpdx.com/event/melange-a-queer-and-p-o-c-variety-show-14/",
+    "poster": "https://cstpdx.com/wp-content/uploads/2026/12/IMG_5227.jpeg",
+    "imdb": null,
+    "rating": null
+  },
+  {
     "title": "DUNE: PART 3 in 70mm",
     "start": "2026-12-27T18:00:00-08:00",
     "theater": "Hollywood Theatre",
@@ -11295,12 +10737,30 @@
     "rating": null
   },
   {
+    "title": "DUNE PART 3",
+    "start": "2026-12-27T18:15:00-08:00",
+    "theater": "Laurelhurst Theater",
+    "url": "https://app.formovietickets.com/?id=laurelhurst&rtn=3677",
+    "poster": null,
+    "imdb": null,
+    "rating": null
+  },
+  {
     "title": "JUMANJI: OPEN WORLD",
     "start": "2026-12-27T18:15:00-08:00",
     "theater": "Studio One",
     "url": "https://app.formovietickets.com/?id=studioone&rtn=895645",
     "poster": "https://app.formovietickets.com/schedules/graphics/92483EA38E89C086F133AFFE97886514E62A79550D12C3A3D3D5B6C5E7E9A2EB_200_300_85.jpg",
     "imdb": "https://www.imdb.com/title/tt26735127/",
+    "rating": null
+  },
+  {
+    "title": "WERWULF",
+    "start": "2026-12-27T18:30:00-08:00",
+    "theater": "Laurelhurst Theater",
+    "url": "https://app.formovietickets.com/?id=laurelhurst&rtn=3677",
+    "poster": "https://app.formovietickets.com/schedules/graphics/F69866D03AD3227F2CCDC26197494A94DA0CC76EF16DAB6A201AB374643E3797_200_300_85.jpg",
+    "imdb": "https://www.imdb.com/title/tt35514120/",
     "rating": null
   },
   {
@@ -11311,6 +10771,15 @@
     "poster": "https://app.formovietickets.com/schedules/graphics/B629D6D56778A97FC1FF36A92F03FAAADA7EB07943F38242EF4BA21697DCC123_200_300_85.jpg",
     "imdb": "https://www.imdb.com/title/tt21357150/",
     "rating": null
+  },
+  {
+    "title": "THE DEBUT",
+    "start": "2026-12-27T18:45:00-08:00",
+    "theater": "Laurelhurst Theater",
+    "url": "https://app.formovietickets.com/?id=laurelhurst&rtn=3677",
+    "poster": "https://app.formovietickets.com/schedules/graphics/86334F7A0C6EFD8E60B08359BB7210A490C822198CFC1109A588712F591FD6CB_200_300_85.jpg",
+    "imdb": "https://www.imdb.com/title/tt34718200/",
+    "rating": 7.8
   },
   {
     "title": "Dune: Part Three",
@@ -11502,6 +10971,15 @@
     "rating": null
   },
   {
+    "title": "DUNE PART 3",
+    "start": "2026-12-28T11:45:00-08:00",
+    "theater": "Laurelhurst Theater",
+    "url": "https://app.formovietickets.com/?id=laurelhurst&rtn=3677",
+    "poster": null,
+    "imdb": null,
+    "rating": null
+  },
+  {
     "title": "JUMANJI: OPEN WORLD",
     "start": "2026-12-28T12:00:00-08:00",
     "theater": "Studio One",
@@ -11539,6 +11017,24 @@
   },
   {
     "title": "WERWULF",
+    "start": "2026-12-28T12:30:00-08:00",
+    "theater": "Laurelhurst Theater",
+    "url": "https://app.formovietickets.com/?id=laurelhurst&rtn=3677",
+    "poster": "https://app.formovietickets.com/schedules/graphics/F69866D03AD3227F2CCDC26197494A94DA0CC76EF16DAB6A201AB374643E3797_200_300_85.jpg",
+    "imdb": "https://www.imdb.com/title/tt35514120/",
+    "rating": null
+  },
+  {
+    "title": "THE DEBUT",
+    "start": "2026-12-28T12:45:00-08:00",
+    "theater": "Laurelhurst Theater",
+    "url": "https://app.formovietickets.com/?id=laurelhurst&rtn=3677",
+    "poster": "https://app.formovietickets.com/schedules/graphics/86334F7A0C6EFD8E60B08359BB7210A490C822198CFC1109A588712F591FD6CB_200_300_85.jpg",
+    "imdb": "https://www.imdb.com/title/tt34718200/",
+    "rating": 7.8
+  },
+  {
+    "title": "WERWULF",
     "start": "2026-12-28T13:05:00-08:00",
     "theater": "Studio One",
     "url": "https://app.formovietickets.com/?id=studioone&rtn=895645",
@@ -11562,6 +11058,15 @@
     "url": "https://app.formovietickets.com/?id=studioone&rtn=895645",
     "poster": "https://app.formovietickets.com/schedules/graphics/C8D9E8DBF7E3A535CA309E4F16A4971039BFFCCFA8B8DA2DEE2FBAD47F8BAED1_200_300_85.jpg",
     "imdb": "https://www.imdb.com/title/tt21357150/",
+    "rating": null
+  },
+  {
+    "title": "DUNE PART 3",
+    "start": "2026-12-28T15:00:00-08:00",
+    "theater": "Laurelhurst Theater",
+    "url": "https://app.formovietickets.com/?id=laurelhurst&rtn=3677",
+    "poster": null,
+    "imdb": null,
     "rating": null
   },
   {
@@ -11637,6 +11142,15 @@
     "rating": null
   },
   {
+    "title": "WERWULF",
+    "start": "2026-12-28T15:45:00-08:00",
+    "theater": "Laurelhurst Theater",
+    "url": "https://app.formovietickets.com/?id=laurelhurst&rtn=3677",
+    "poster": "https://app.formovietickets.com/schedules/graphics/F69866D03AD3227F2CCDC26197494A94DA0CC76EF16DAB6A201AB374643E3797_200_300_85.jpg",
+    "imdb": "https://www.imdb.com/title/tt35514120/",
+    "rating": null
+  },
+  {
     "title": "The Debut",
     "start": "2026-12-28T16:00:00-08:00",
     "theater": "Cinema 21",
@@ -11653,6 +11167,15 @@
     "poster": "https://i0.wp.com/hollywoodtheatre.org/wp-content/uploads/2026/10/werwulf.jpg?fit=1280%2C809&ssl=1",
     "imdb": "https://www.imdb.com/title/tt35514120/",
     "rating": null
+  },
+  {
+    "title": "THE DEBUT",
+    "start": "2026-12-28T16:00:00-08:00",
+    "theater": "Laurelhurst Theater",
+    "url": "https://app.formovietickets.com/?id=laurelhurst&rtn=3677",
+    "poster": "https://app.formovietickets.com/schedules/graphics/86334F7A0C6EFD8E60B08359BB7210A490C822198CFC1109A588712F591FD6CB_200_300_85.jpg",
+    "imdb": "https://www.imdb.com/title/tt34718200/",
+    "rating": 7.8
   },
   {
     "title": "WERWULF",
@@ -11718,12 +11241,30 @@
     "rating": null
   },
   {
+    "title": "DUNE PART 3",
+    "start": "2026-12-28T18:15:00-08:00",
+    "theater": "Laurelhurst Theater",
+    "url": "https://app.formovietickets.com/?id=laurelhurst&rtn=3677",
+    "poster": null,
+    "imdb": null,
+    "rating": null
+  },
+  {
     "title": "JUMANJI: OPEN WORLD",
     "start": "2026-12-28T18:15:00-08:00",
     "theater": "Studio One",
     "url": "https://app.formovietickets.com/?id=studioone&rtn=895645",
     "poster": "https://app.formovietickets.com/schedules/graphics/92483EA38E89C086F133AFFE97886514E62A79550D12C3A3D3D5B6C5E7E9A2EB_200_300_85.jpg",
     "imdb": "https://www.imdb.com/title/tt26735127/",
+    "rating": null
+  },
+  {
+    "title": "WERWULF",
+    "start": "2026-12-28T18:30:00-08:00",
+    "theater": "Laurelhurst Theater",
+    "url": "https://app.formovietickets.com/?id=laurelhurst&rtn=3677",
+    "poster": "https://app.formovietickets.com/schedules/graphics/F69866D03AD3227F2CCDC26197494A94DA0CC76EF16DAB6A201AB374643E3797_200_300_85.jpg",
+    "imdb": "https://www.imdb.com/title/tt35514120/",
     "rating": null
   },
   {
@@ -11734,6 +11275,15 @@
     "poster": "https://app.formovietickets.com/schedules/graphics/B629D6D56778A97FC1FF36A92F03FAAADA7EB07943F38242EF4BA21697DCC123_200_300_85.jpg",
     "imdb": "https://www.imdb.com/title/tt21357150/",
     "rating": null
+  },
+  {
+    "title": "THE DEBUT",
+    "start": "2026-12-28T18:45:00-08:00",
+    "theater": "Laurelhurst Theater",
+    "url": "https://app.formovietickets.com/?id=laurelhurst&rtn=3677",
+    "poster": "https://app.formovietickets.com/schedules/graphics/86334F7A0C6EFD8E60B08359BB7210A490C822198CFC1109A588712F591FD6CB_200_300_85.jpg",
+    "imdb": "https://www.imdb.com/title/tt34718200/",
+    "rating": 7.8
   },
   {
     "title": "Dune: Part Three",
@@ -11916,6 +11466,15 @@
     "rating": null
   },
   {
+    "title": "DUNE PART 3",
+    "start": "2026-12-29T11:45:00-08:00",
+    "theater": "Laurelhurst Theater",
+    "url": "https://app.formovietickets.com/?id=laurelhurst&rtn=3677",
+    "poster": null,
+    "imdb": null,
+    "rating": null
+  },
+  {
     "title": "JUMANJI: OPEN WORLD",
     "start": "2026-12-29T12:00:00-08:00",
     "theater": "Studio One",
@@ -11953,6 +11512,24 @@
   },
   {
     "title": "WERWULF",
+    "start": "2026-12-29T12:30:00-08:00",
+    "theater": "Laurelhurst Theater",
+    "url": "https://app.formovietickets.com/?id=laurelhurst&rtn=3677",
+    "poster": "https://app.formovietickets.com/schedules/graphics/F69866D03AD3227F2CCDC26197494A94DA0CC76EF16DAB6A201AB374643E3797_200_300_85.jpg",
+    "imdb": "https://www.imdb.com/title/tt35514120/",
+    "rating": null
+  },
+  {
+    "title": "THE DEBUT",
+    "start": "2026-12-29T12:45:00-08:00",
+    "theater": "Laurelhurst Theater",
+    "url": "https://app.formovietickets.com/?id=laurelhurst&rtn=3677",
+    "poster": "https://app.formovietickets.com/schedules/graphics/86334F7A0C6EFD8E60B08359BB7210A490C822198CFC1109A588712F591FD6CB_200_300_85.jpg",
+    "imdb": "https://www.imdb.com/title/tt34718200/",
+    "rating": 7.8
+  },
+  {
+    "title": "WERWULF",
     "start": "2026-12-29T13:05:00-08:00",
     "theater": "Studio One",
     "url": "https://app.formovietickets.com/?id=studioone&rtn=895645",
@@ -11976,6 +11553,15 @@
     "url": "https://app.formovietickets.com/?id=studioone&rtn=895645",
     "poster": "https://app.formovietickets.com/schedules/graphics/C8D9E8DBF7E3A535CA309E4F16A4971039BFFCCFA8B8DA2DEE2FBAD47F8BAED1_200_300_85.jpg",
     "imdb": "https://www.imdb.com/title/tt21357150/",
+    "rating": null
+  },
+  {
+    "title": "DUNE PART 3",
+    "start": "2026-12-29T15:00:00-08:00",
+    "theater": "Laurelhurst Theater",
+    "url": "https://app.formovietickets.com/?id=laurelhurst&rtn=3677",
+    "poster": null,
+    "imdb": null,
     "rating": null
   },
   {
@@ -12051,6 +11637,15 @@
     "rating": null
   },
   {
+    "title": "WERWULF",
+    "start": "2026-12-29T15:45:00-08:00",
+    "theater": "Laurelhurst Theater",
+    "url": "https://app.formovietickets.com/?id=laurelhurst&rtn=3677",
+    "poster": "https://app.formovietickets.com/schedules/graphics/F69866D03AD3227F2CCDC26197494A94DA0CC76EF16DAB6A201AB374643E3797_200_300_85.jpg",
+    "imdb": "https://www.imdb.com/title/tt35514120/",
+    "rating": null
+  },
+  {
     "title": "The Debut",
     "start": "2026-12-29T16:00:00-08:00",
     "theater": "Cinema 21",
@@ -12067,6 +11662,15 @@
     "poster": "https://i0.wp.com/hollywoodtheatre.org/wp-content/uploads/2026/10/werwulf.jpg?fit=1280%2C809&ssl=1",
     "imdb": "https://www.imdb.com/title/tt35514120/",
     "rating": null
+  },
+  {
+    "title": "THE DEBUT",
+    "start": "2026-12-29T16:00:00-08:00",
+    "theater": "Laurelhurst Theater",
+    "url": "https://app.formovietickets.com/?id=laurelhurst&rtn=3677",
+    "poster": "https://app.formovietickets.com/schedules/graphics/86334F7A0C6EFD8E60B08359BB7210A490C822198CFC1109A588712F591FD6CB_200_300_85.jpg",
+    "imdb": "https://www.imdb.com/title/tt34718200/",
+    "rating": 7.8
   },
   {
     "title": "WERWULF",
@@ -12123,12 +11727,30 @@
     "rating": null
   },
   {
+    "title": "DUNE PART 3",
+    "start": "2026-12-29T18:15:00-08:00",
+    "theater": "Laurelhurst Theater",
+    "url": "https://app.formovietickets.com/?id=laurelhurst&rtn=3677",
+    "poster": null,
+    "imdb": null,
+    "rating": null
+  },
+  {
     "title": "JUMANJI: OPEN WORLD",
     "start": "2026-12-29T18:15:00-08:00",
     "theater": "Studio One",
     "url": "https://app.formovietickets.com/?id=studioone&rtn=895645",
     "poster": "https://app.formovietickets.com/schedules/graphics/92483EA38E89C086F133AFFE97886514E62A79550D12C3A3D3D5B6C5E7E9A2EB_200_300_85.jpg",
     "imdb": "https://www.imdb.com/title/tt26735127/",
+    "rating": null
+  },
+  {
+    "title": "WERWULF",
+    "start": "2026-12-29T18:30:00-08:00",
+    "theater": "Laurelhurst Theater",
+    "url": "https://app.formovietickets.com/?id=laurelhurst&rtn=3677",
+    "poster": "https://app.formovietickets.com/schedules/graphics/F69866D03AD3227F2CCDC26197494A94DA0CC76EF16DAB6A201AB374643E3797_200_300_85.jpg",
+    "imdb": "https://www.imdb.com/title/tt35514120/",
     "rating": null
   },
   {
@@ -12139,6 +11761,15 @@
     "poster": "https://app.formovietickets.com/schedules/graphics/B629D6D56778A97FC1FF36A92F03FAAADA7EB07943F38242EF4BA21697DCC123_200_300_85.jpg",
     "imdb": "https://www.imdb.com/title/tt21357150/",
     "rating": null
+  },
+  {
+    "title": "THE DEBUT",
+    "start": "2026-12-29T18:45:00-08:00",
+    "theater": "Laurelhurst Theater",
+    "url": "https://app.formovietickets.com/?id=laurelhurst&rtn=3677",
+    "poster": "https://app.formovietickets.com/schedules/graphics/86334F7A0C6EFD8E60B08359BB7210A490C822198CFC1109A588712F591FD6CB_200_300_85.jpg",
+    "imdb": "https://www.imdb.com/title/tt34718200/",
+    "rating": 7.8
   },
   {
     "title": "Dune: Part Three",
@@ -12303,6 +11934,15 @@
     "rating": null
   },
   {
+    "title": "DUNE PART 3 OC",
+    "start": "2026-12-30T11:45:00-08:00",
+    "theater": "Laurelhurst Theater",
+    "url": "https://app.formovietickets.com/?id=laurelhurst&rtn=3677",
+    "poster": null,
+    "imdb": null,
+    "rating": null
+  },
+  {
     "title": "JUMANJI: OPEN WORLD",
     "start": "2026-12-30T12:00:00-08:00",
     "theater": "Studio One",
@@ -12339,6 +11979,24 @@
     "rating": null
   },
   {
+    "title": "WERWULF OC",
+    "start": "2026-12-30T12:30:00-08:00",
+    "theater": "Laurelhurst Theater",
+    "url": "https://app.formovietickets.com/?id=laurelhurst&rtn=3677",
+    "poster": null,
+    "imdb": null,
+    "rating": null
+  },
+  {
+    "title": "THE DEBUT (OPEN CAPTION)",
+    "start": "2026-12-30T12:45:00-08:00",
+    "theater": "Laurelhurst Theater",
+    "url": "https://app.formovietickets.com/?id=laurelhurst&rtn=3677",
+    "poster": "https://m.media-amazon.com/images/M/MV5BNDZmOTRkMTgtYzUwOC00NDlhLWJkNmUtOTk5ZjJhYWZlNmFjXkEyXkFqcGc@._V1_QL75_UX190_.jpg",
+    "imdb": "https://www.imdb.com/title/tt34718200/",
+    "rating": 7.8
+  },
+  {
     "title": "WERWULF",
     "start": "2026-12-30T13:05:00-08:00",
     "theater": "Studio One",
@@ -12363,6 +12021,15 @@
     "url": "https://app.formovietickets.com/?id=studioone&rtn=895645",
     "poster": "https://app.formovietickets.com/schedules/graphics/C8D9E8DBF7E3A535CA309E4F16A4971039BFFCCFA8B8DA2DEE2FBAD47F8BAED1_200_300_85.jpg",
     "imdb": "https://www.imdb.com/title/tt21357150/",
+    "rating": null
+  },
+  {
+    "title": "DUNE PART 3 OC",
+    "start": "2026-12-30T15:00:00-08:00",
+    "theater": "Laurelhurst Theater",
+    "url": "https://app.formovietickets.com/?id=laurelhurst&rtn=3677",
+    "poster": null,
+    "imdb": null,
     "rating": null
   },
   {
@@ -12438,6 +12105,15 @@
     "rating": null
   },
   {
+    "title": "WERWULF OC",
+    "start": "2026-12-30T15:45:00-08:00",
+    "theater": "Laurelhurst Theater",
+    "url": "https://app.formovietickets.com/?id=laurelhurst&rtn=3677",
+    "poster": null,
+    "imdb": null,
+    "rating": null
+  },
+  {
     "title": "The Debut",
     "start": "2026-12-30T16:00:00-08:00",
     "theater": "Cinema 21",
@@ -12454,6 +12130,15 @@
     "poster": "https://i0.wp.com/hollywoodtheatre.org/wp-content/uploads/2026/10/werwulf.jpg?fit=1280%2C809&ssl=1",
     "imdb": "https://www.imdb.com/title/tt35514120/",
     "rating": null
+  },
+  {
+    "title": "THE DEBUT (OPEN CAPTION)",
+    "start": "2026-12-30T16:00:00-08:00",
+    "theater": "Laurelhurst Theater",
+    "url": "https://app.formovietickets.com/?id=laurelhurst&rtn=3677",
+    "poster": "https://m.media-amazon.com/images/M/MV5BNDZmOTRkMTgtYzUwOC00NDlhLWJkNmUtOTk5ZjJhYWZlNmFjXkEyXkFqcGc@._V1_QL75_UX190_.jpg",
+    "imdb": "https://www.imdb.com/title/tt34718200/",
+    "rating": 7.8
   },
   {
     "title": "WERWULF",
@@ -12510,12 +12195,30 @@
     "rating": null
   },
   {
+    "title": "DUNE PART 3 OC",
+    "start": "2026-12-30T18:15:00-08:00",
+    "theater": "Laurelhurst Theater",
+    "url": "https://app.formovietickets.com/?id=laurelhurst&rtn=3677",
+    "poster": null,
+    "imdb": null,
+    "rating": null
+  },
+  {
     "title": "JUMANJI: OPEN WORLD",
     "start": "2026-12-30T18:15:00-08:00",
     "theater": "Studio One",
     "url": "https://app.formovietickets.com/?id=studioone&rtn=895645",
     "poster": "https://app.formovietickets.com/schedules/graphics/92483EA38E89C086F133AFFE97886514E62A79550D12C3A3D3D5B6C5E7E9A2EB_200_300_85.jpg",
     "imdb": "https://www.imdb.com/title/tt26735127/",
+    "rating": null
+  },
+  {
+    "title": "WERWULF OC",
+    "start": "2026-12-30T18:30:00-08:00",
+    "theater": "Laurelhurst Theater",
+    "url": "https://app.formovietickets.com/?id=laurelhurst&rtn=3677",
+    "poster": null,
+    "imdb": null,
     "rating": null
   },
   {
@@ -12526,6 +12229,15 @@
     "poster": "https://app.formovietickets.com/schedules/graphics/B629D6D56778A97FC1FF36A92F03FAAADA7EB07943F38242EF4BA21697DCC123_200_300_85.jpg",
     "imdb": "https://www.imdb.com/title/tt21357150/",
     "rating": null
+  },
+  {
+    "title": "THE DEBUT (OPEN CAPTION)",
+    "start": "2026-12-30T18:45:00-08:00",
+    "theater": "Laurelhurst Theater",
+    "url": "https://app.formovietickets.com/?id=laurelhurst&rtn=3677",
+    "poster": "https://m.media-amazon.com/images/M/MV5BNDZmOTRkMTgtYzUwOC00NDlhLWJkNmUtOTk5ZjJhYWZlNmFjXkEyXkFqcGc@._V1_QL75_UX190_.jpg",
+    "imdb": "https://www.imdb.com/title/tt34718200/",
+    "rating": 7.8
   },
   {
     "title": "Dune: Part Three",
@@ -12690,6 +12402,15 @@
     "rating": null
   },
   {
+    "title": "DUNE PART 3",
+    "start": "2026-12-31T11:45:00-08:00",
+    "theater": "Laurelhurst Theater",
+    "url": "https://app.formovietickets.com/?id=laurelhurst&rtn=3677",
+    "poster": null,
+    "imdb": null,
+    "rating": null
+  },
+  {
     "title": "JUMANJI: OPEN WORLD",
     "start": "2026-12-31T12:00:00-08:00",
     "theater": "Studio One",
@@ -12745,6 +12466,24 @@
   },
   {
     "title": "WERWULF",
+    "start": "2026-12-31T12:30:00-08:00",
+    "theater": "Laurelhurst Theater",
+    "url": "https://app.formovietickets.com/?id=laurelhurst&rtn=3677",
+    "poster": "https://app.formovietickets.com/schedules/graphics/F69866D03AD3227F2CCDC26197494A94DA0CC76EF16DAB6A201AB374643E3797_200_300_85.jpg",
+    "imdb": "https://www.imdb.com/title/tt35514120/",
+    "rating": null
+  },
+  {
+    "title": "THE DEBUT",
+    "start": "2026-12-31T12:45:00-08:00",
+    "theater": "Laurelhurst Theater",
+    "url": "https://app.formovietickets.com/?id=laurelhurst&rtn=3677",
+    "poster": "https://app.formovietickets.com/schedules/graphics/86334F7A0C6EFD8E60B08359BB7210A490C822198CFC1109A588712F591FD6CB_200_300_85.jpg",
+    "imdb": "https://www.imdb.com/title/tt34718200/",
+    "rating": 7.8
+  },
+  {
+    "title": "WERWULF",
     "start": "2026-12-31T13:00:00-08:00",
     "theater": "Studio One",
     "url": "https://app.formovietickets.com/?id=studioone&rtn=895645",
@@ -12768,6 +12507,15 @@
     "url": "https://app.formovietickets.com/?id=studioone&rtn=895645",
     "poster": "https://app.formovietickets.com/schedules/graphics/C8D9E8DBF7E3A535CA309E4F16A4971039BFFCCFA8B8DA2DEE2FBAD47F8BAED1_200_300_85.jpg",
     "imdb": "https://www.imdb.com/title/tt21357150/",
+    "rating": null
+  },
+  {
+    "title": "DUNE PART 3",
+    "start": "2026-12-31T15:00:00-08:00",
+    "theater": "Laurelhurst Theater",
+    "url": "https://app.formovietickets.com/?id=laurelhurst&rtn=3677",
+    "poster": null,
+    "imdb": null,
     "rating": null
   },
   {
@@ -12852,6 +12600,15 @@
     "rating": 7.8
   },
   {
+    "title": "WERWULF",
+    "start": "2026-12-31T15:45:00-08:00",
+    "theater": "Laurelhurst Theater",
+    "url": "https://app.formovietickets.com/?id=laurelhurst&rtn=3677",
+    "poster": "https://app.formovietickets.com/schedules/graphics/F69866D03AD3227F2CCDC26197494A94DA0CC76EF16DAB6A201AB374643E3797_200_300_85.jpg",
+    "imdb": "https://www.imdb.com/title/tt35514120/",
+    "rating": null
+  },
+  {
     "title": "WERWULF in 35mm",
     "start": "2026-12-31T16:00:00-08:00",
     "theater": "Hollywood Theatre",
@@ -12859,6 +12616,15 @@
     "poster": "https://i0.wp.com/hollywoodtheatre.org/wp-content/uploads/2026/10/werwulf.jpg?fit=1280%2C809&ssl=1",
     "imdb": "https://www.imdb.com/title/tt35514120/",
     "rating": null
+  },
+  {
+    "title": "THE DEBUT",
+    "start": "2026-12-31T16:00:00-08:00",
+    "theater": "Laurelhurst Theater",
+    "url": "https://app.formovietickets.com/?id=laurelhurst&rtn=3677",
+    "poster": "https://app.formovietickets.com/schedules/graphics/86334F7A0C6EFD8E60B08359BB7210A490C822198CFC1109A588712F591FD6CB_200_300_85.jpg",
+    "imdb": "https://www.imdb.com/title/tt34718200/",
+    "rating": 7.8
   },
   {
     "title": "WERWULF",
@@ -12915,12 +12681,30 @@
     "rating": null
   },
   {
+    "title": "DUNE PART 3",
+    "start": "2026-12-31T18:15:00-08:00",
+    "theater": "Laurelhurst Theater",
+    "url": "https://app.formovietickets.com/?id=laurelhurst&rtn=3677",
+    "poster": null,
+    "imdb": null,
+    "rating": null
+  },
+  {
     "title": "JUMANJI: OPEN WORLD",
     "start": "2026-12-31T18:15:00-08:00",
     "theater": "Studio One",
     "url": "https://app.formovietickets.com/?id=studioone&rtn=895645",
     "poster": "https://app.formovietickets.com/schedules/graphics/92483EA38E89C086F133AFFE97886514E62A79550D12C3A3D3D5B6C5E7E9A2EB_200_300_85.jpg",
     "imdb": "https://www.imdb.com/title/tt26735127/",
+    "rating": null
+  },
+  {
+    "title": "WERWULF",
+    "start": "2026-12-31T18:30:00-08:00",
+    "theater": "Laurelhurst Theater",
+    "url": "https://app.formovietickets.com/?id=laurelhurst&rtn=3677",
+    "poster": "https://app.formovietickets.com/schedules/graphics/F69866D03AD3227F2CCDC26197494A94DA0CC76EF16DAB6A201AB374643E3797_200_300_85.jpg",
+    "imdb": "https://www.imdb.com/title/tt35514120/",
     "rating": null
   },
   {
@@ -12931,6 +12715,15 @@
     "poster": "https://app.formovietickets.com/schedules/graphics/B629D6D56778A97FC1FF36A92F03FAAADA7EB07943F38242EF4BA21697DCC123_200_300_85.jpg",
     "imdb": "https://www.imdb.com/title/tt21357150/",
     "rating": null
+  },
+  {
+    "title": "THE DEBUT",
+    "start": "2026-12-31T18:45:00-08:00",
+    "theater": "Laurelhurst Theater",
+    "url": "https://app.formovietickets.com/?id=laurelhurst&rtn=3677",
+    "poster": "https://app.formovietickets.com/schedules/graphics/86334F7A0C6EFD8E60B08359BB7210A490C822198CFC1109A588712F591FD6CB_200_300_85.jpg",
+    "imdb": "https://www.imdb.com/title/tt34718200/",
+    "rating": 7.8
   },
   {
     "title": "Dune: Part Three",
@@ -13185,7 +12978,7 @@
     "rating": null
   },
   {
-    "title": "Wild Strawberries (1957), Sweden 35mm",
+    "title": "Wild Strawberries (1957), Sweden",
     "start": "2027-01-02T14:00:00-07:00",
     "theater": "PAM CUT / Whitsell",
     "url": "https://portlandartmuseum.org/event/wild-strawberries-1957-35mm/",
@@ -13372,6 +13165,15 @@
     "poster": "https://indy-systems.imgix.net/9hj9px0aken5a9xfy5sy8m5mzcqi?fit=crop&w=400&h=600&fm=jpeg&auto=format,compress",
     "imdb": "https://www.imdb.com/title/tt31378509/",
     "rating": null
+  },
+  {
+    "title": "Princess Mononoke",
+    "start": "2027-01-03T15:30:00-08:00",
+    "theater": "Tomorrow Theater",
+    "url": "https://tomorrowtheater.org/movies/princess-mononoke/",
+    "poster": "https://s3.amazonaws.com/nightjarprod/content/uploads/sites/243/2026/10/27142454/cMYCDADoLKLbB83g4WnJegaZimC-scaled.jpg",
+    "imdb": "https://www.imdb.com/title/tt0119698/",
+    "rating": 8.3
   },
   {
     "title": "WERWULF",
@@ -13903,5 +13705,14 @@
     "poster": "https://cstpdx.com/wp-content/uploads/2026/11/purplerain.jpg",
     "imdb": "https://www.imdb.com/title/tt0087957/",
     "rating": 6.5
+  },
+  {
+    "title": "Darkness (1993)",
+    "start": "2027-01-11T19:00:00-08:00",
+    "theater": "Clinton Street Theater",
+    "url": "https://cstpdx.com/event/darkness-1993/",
+    "poster": "https://cstpdx.com/wp-content/uploads/2026/10/DARK-27x40-Style-A.jpg",
+    "imdb": "https://www.imdb.com/title/tt0106669/",
+    "rating": 5.6
   }
 ]

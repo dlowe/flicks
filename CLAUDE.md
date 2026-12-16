@@ -2,7 +2,8 @@
 
 Builds a combined webpage of upcoming screenings from Portland indie/rep movie
 theaters, with wide releases and non-film events filtered out. Runs locally and
-uses **no LLM/tokens at runtime** — it's plain HTTP + parsing. (LLMs were used at
+uses **no LLM/tokens at runtime** — it's plain HTTP + parsing (one optional API
+key: TMDB, from `TMDB_ACCESS_TOKEN`/`TMDB_API_KEY`). (LLMs were used at
 build time to discover each theater's data source and write its adapter.)
 
 ## Design goal: works offline (hard requirement)
@@ -83,6 +84,10 @@ before, so treat it as a constraint on every change, not a nice-to-have:
   so a film isn't split from itself; used by both `filter.key()` and rendering.
 - `flicks/filter.py` + `filter.toml` — wide-release / non-film filtering (below).
 - `flicks/multiplex.py` — Cinemark now-playing + coming-soon → wide-release denylist.
+- `flicks/tmdb.py` — per-film release **footprint** from TMDB: anchor = original US
+  theatrical date, plus how many countries opened within ±30 days of it. Cached in
+  `tmdb.json` (re-checked every 3 days until a year past the anchor); matches by
+  IMDb id, else a title search that must be unambiguous. No key → cache only.
 - `flicks/imdb.py` — build-time enrichment (no key): resolves titles to IMDb ids via
   the keyless suggestion endpoint (year-disambiguated, conservative exact-title match)
   and attaches ratings from IMDb's official `title.ratings.tsv.gz`. Ids cached in
@@ -109,7 +114,7 @@ the theater runs on a summer hiatus so payoff is low).
 
 ## Filtering
 
-Decision order per film: **allow > deny > non-film keyword > multiplex > cross-theater > density**.
+Decision order per film: **allow > deny > non-film keyword > multiplex > TMDB footprint > cross-theater > density**.
 
 - `filter.key()` is the loose matching key: lowercased, trailing `(...)` and
   accessibility qualifiers ("Open Captions") stripped, punctuation→space, leading
@@ -122,6 +127,13 @@ Decision order per film: **allow > deny > non-film keyword > multiplex > cross-t
   Spares revivals by construction — old films aren't in the multiplex slate. This is
   why old wide releases shown as revivals (Iron Giant, Scooby-Doo) are kept; see the
   recency principle in this project's memory.
+- **TMDB footprint** (`tmdb.py`): the leading-edge fix — indie theaters can list a
+  wide release before Cinemark's coming-soon has it. TMDB's release *type* can't
+  tell wide from limited (arthouse first-runs are "Theatrical" too), but a studio
+  release opens in dozens of countries at once (≥20; indie first-runs ≤~10).
+  Applies only up to `wide_release_current_days` after the original US date, so
+  revivals are spared. Catches the big ones; small wide releases (≲15 countries)
+  still rely on multiplex-subtract.
 - `allow`/`deny`/`nonfilm_keywords` in `filter.toml` are the manual overrides.
 - The page also has a per-film **hide button** (localStorage) for "not my thing".
 
@@ -135,7 +147,7 @@ Decision order per film: **allow > deny > non-film keyword > multiplex > cross-t
   `.venv/.requirements-installed`) so a dep bump can't silently break a cron build.
 - `./render.sh` rebuilds index.html from the cached `events.json` + `multiplex.json`
   with no network (~0.1s) — for iterating on filtering/rendering. (= `python -m
-  flicks.main --render-only`.) `health.json`/`multiplex.json` are gitignored caches.
+  flicks.main --render-only`.) `health.json`/`multiplex.json`/`tmdb.json` are gitignored caches.
 - `./test.sh` runs `tests/*.test.js`: `seen` ("new to you"/leaks/sessions), `ui`
   (undo button, filters/paste, by-film theater), `offline` (see the design goal
   above). `tests/harness.js` runs the real in-page scripts from the template

@@ -21,11 +21,14 @@ python3 -m venv .venv
 open index.html   # view the page
 ```
 
-Re-run `./run.sh` whenever you want fresh listings. It needs no API keys and
-makes no LLM calls — just plain web requests.
+Re-run `./run.sh` whenever you want fresh listings. It makes no LLM calls — just
+plain web requests. One optional key: `TMDB_ACCESS_TOKEN` (or `TMDB_API_KEY`) in
+the environment enables the TMDB early wide-release check; without it the last
+cached `tmdb.json` is used.
 
 To iterate on filtering or the page without re-fetching, `./render.sh` rebuilds
-`index.html` from the cached `events.json` (and the last run's multiplex denylist)
+`index.html` from the cached `events.json` (and the last run's multiplex denylist
+and TMDB footprints)
 in a fraction of a second.
 
 ## The page
@@ -146,6 +149,9 @@ Edit **`filter.toml`** (then re-run `./run.sh`):
 - `nonfilm_keywords` — substrings that mark non-film events (e.g. `"trivia"`).
 - `wide_release_theater_count` / `dense_showings_per_day` — heuristic thresholds.
 - `subtract_multiplex` — drop anything currently/soon playing at a big multiplex.
+- `wide_release_countries` / `wide_release_current_days` — drop a current or
+  upcoming film that TMDB shows opening in many countries at once (catches wide
+  releases listed before Cinemark's coming-soon has them).
 
 Each run prints a report of what was filtered and why, so you can see what to adjust.
 `events.json` holds the full unfiltered listings if you want to inspect them.

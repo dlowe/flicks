@@ -12,6 +12,7 @@ from zoneinfo import ZoneInfo
 from . import filter as filters
 from . import imdb
 from . import multiplex
+from . import tmdb
 from .models import Event
 from .adapters import (
     cinema21,
@@ -103,7 +104,14 @@ def main() -> None:
         print(f"multiplex denylist unavailable: {e}")
         wide_keys = frozenset()
 
-    kept, dropped = filters.apply(events, wide_keys)
+    try:
+        footprints = tmdb.footprints(events)
+        print(f"tmdb: {len(footprints)} release footprints")
+    except Exception as e:  # likewise a TMDB hiccup
+        print(f"tmdb footprints unavailable: {e}")
+        footprints = {}
+
+    kept, dropped = filters.apply(events, wide_keys, footprints)
     _report_drops(dropped)
 
     render(kept, OUT_DIR / "index.html", health=ailing)
@@ -111,10 +119,10 @@ def main() -> None:
 
 
 def render_only() -> None:
-    """Rebuild index.html from the cached events.json + multiplex.json — no network.
+    """Rebuild index.html from the cached events.json + multiplex.json + tmdb.json — no network.
 
     For iterating on filtering/rendering without re-fetching every theater. Uses
-    the last full run's multiplex denylist; health banners are omitted (nothing
+    the last full run's multiplex denylist and TMDB footprints; health banners are omitted (nothing
     was fetched this pass).
     """
     events = _load_cached_events()
@@ -124,7 +132,7 @@ def render_only() -> None:
         print("no cached multiplex denylist (run ./run.sh once); rendering without it")
         wide_keys = frozenset()
 
-    kept, dropped = filters.apply(events, wide_keys)
+    kept, dropped = filters.apply(events, wide_keys, tmdb.footprints(events, network=False))
     _report_drops(dropped)
     render(kept, OUT_DIR / "index.html", health=[])
     print(f"{len(kept)} showings after filter (render-only); wrote {OUT_DIR / 'index.html'}")

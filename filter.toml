@@ -1,5 +1,6 @@
 # Filtering rules for the indie-cinema calendar. Edit by hand; re-run ./run.sh.
-# Decision order per film: allow > deny > non-film keyword > wide-release heuristics.
+# Decision order per film: allow > deny > non-film keyword > multiplex > TMDB
+# footprint > cross-theater > density.
 #
 # Multiplex-subtract (see subtract_multiplex below) handles single-theater and
 # advance wide releases by subtracting Cinemark's now-playing + coming-soon,
@@ -14,6 +15,14 @@ dense_showings_per_day = 6
 # Subtract titles currently playing or coming soon at a big multiplex (Cinemark).
 # Catches single-theater/advance wide releases the above heuristics can't see.
 subtract_multiplex = true
+# Early wide-release signal from TMDB (flicks/tmdb.py), for films an indie theater
+# lists before Cinemark's coming-soon has them: drop a title that opened in at
+# least this many countries within ±30 days of its original US release (studio
+# day-and-date footprint; indie first-runs sit at ~1-10). 0 disables.
+wide_release_countries = 20
+# ...but only while it's current: up to this many days after that US release (and
+# any time before it). Revivals anchor at their original date, so they're spared.
+wide_release_current_days = 90
 
 [lists]
 # Force-KEEP these even if a heuristic would drop them (matched loosely: case,

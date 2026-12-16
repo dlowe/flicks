@@ -9,6 +9,7 @@ __pycache__/
 /events.json
 /health.json
 /multiplex.json
+/tmdb.json
 /imdb_ids.json
 /imdb_posters.json
 /imdb_ratings.tsv.gz

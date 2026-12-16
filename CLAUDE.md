@@ -35,7 +35,8 @@ before, so treat it as a constraint on every change, not a nice-to-have:
 - `flicks/main.py` — the registry (`SOURCES`, each `(theater label, callable)`) and
   orchestration. One flaky theater can't sink the page. `_health()` records a
   per-theater fetch count in `health.json` and flags a source that errored or went
-  empty after previously having listings (≠ a theater that's legitimately empty);
+  empty after previously having listings (≠ a theater that's legitimately empty;
+  an adapter that can see a later run raises `models.EmptyForNow` — OMSI does);
   flagged theaters surface as a banner on the page.
 - `flicks/models.py` — `Event` (title, tz-aware start, theater, url, poster, and
   optional `imdb` link where the source exposes an IMDb id).

@@ -4,6 +4,16 @@ from dataclasses import dataclass
 from datetime import datetime
 
 
+class EmptyForNow(Exception):
+    """Raised by an adapter whose source works but has nothing in the fetch window,
+    though it does have something later (a programming gap, not a broken scraper).
+    The health check treats it as healthy rather than flagging the theater."""
+
+    def __init__(self, next_start: datetime):
+        super().__init__(f"nothing until {next_start:%Y-%m-%d}")
+        self.next_start = next_start
+
+
 @dataclass(frozen=True)
 class Event:
     """A single film screening at one theater."""

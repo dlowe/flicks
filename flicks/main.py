@@ -13,7 +13,7 @@ from . import filter as filters
 from . import imdb
 from . import multiplex
 from . import tmdb
-from .models import Event
+from .models import EmptyForNow, Event
 from .adapters import (
     cinema21,
     events_calendar,
@@ -67,17 +67,22 @@ SOURCES = [
 def main() -> None:
     events = []
     raw_counts: dict[str, int | None] = {}  # None == fetch raised
+    quiet: set[str] = set()  # healthy but nothing in the window (EmptyForNow)
     for label, source in SOURCES:
         try:
             got = source()
             raw_counts[label] = len(got)
             print(f"  {len(got):3} from {label}")
             events.extend(got)
+        except EmptyForNow as e:
+            raw_counts[label] = 0
+            quiet.add(label)
+            print(f"    0 from {label} ({e})")
         except Exception as e:  # one flaky theater shouldn't sink the page
             raw_counts[label] = None
             print(f"  ERR {label}: {e}")
 
-    ailing = _health(raw_counts)
+    ailing = _health(raw_counts, quiet)
     if ailing:
         print(f"health: {len(ailing)} source(s) need attention: {', '.join(ailing)}")
 
@@ -151,11 +156,13 @@ def _load_cached_events() -> list[Event]:
 # Per-source fetch health. A source is "ailing" if its fetch raised, or if it
 # returned nothing this run despite having returned listings on a prior run
 # (a likely sign its site changed) — distinguishing that from a theater that is
-# simply, legitimately empty right now. State persists in health.json.
+# simply, legitimately empty right now. An adapter that can see past its window
+# raises EmptyForNow for a programming gap; that's healthy, and leaves its history
+# intact so a later genuine zero still flags. State persists in health.json.
 HEALTH_STATE = OUT_DIR / "health.json"
 
 
-def _health(raw_counts: dict[str, int | None]) -> list[str]:
+def _health(raw_counts: dict[str, int | None], quiet: set[str] = frozenset()) -> list[str]:
     try:
         state = json.loads(HEALTH_STATE.read_text(encoding="utf-8"))
     except (OSError, ValueError):
@@ -165,6 +172,8 @@ def _health(raw_counts: dict[str, int | None]) -> list[str]:
     ailing: list[str] = []
     for label, count in raw_counts.items():
         prev = state.get(label, {})
+        if label in quiet:
+            continue  # empty for now, by the source's own account: healthy, history kept
         if count is None:
             ailing.append(label)
         elif count == 0:

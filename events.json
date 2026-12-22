@@ -1,753 +1,6 @@
 [
   {
     "title": "AVENGERS: DOOMSDAY",
-    "start": "2026-12-21T11:30:00-08:00",
-    "theater": "Academy Theater",
-    "url": "https://app.formovietickets.com/?id=academytheater&rtn=862660",
-    "poster": "https://app.formovietickets.com/schedules/graphics/B629D6D56778A97FC1FF36A92F03FAAADA7EB07943F38242EF4BA21697DCC123_200_300_85.jpg",
-    "imdb": "https://www.imdb.com/title/tt21357150/",
-    "rating": 6.8
-  },
-  {
-    "title": "DUNE: PART THREE",
-    "start": "2026-12-21T11:45:00-08:00",
-    "theater": "Academy Theater",
-    "url": "https://app.formovietickets.com/?id=academytheater&rtn=862660",
-    "poster": "https://app.formovietickets.com/schedules/graphics/7EF6480342482E1D23BB8EBEC7924D321D4DC91313EE7BA79CF6332B6FEB511E_200_300_85.jpg",
-    "imdb": "https://www.imdb.com/title/tt31378509/",
-    "rating": 7.9
-  },
-  {
-    "title": "DUNE PART 3",
-    "start": "2026-12-21T11:45:00-08:00",
-    "theater": "Laurelhurst Theater",
-    "url": "https://app.formovietickets.com/?id=laurelhurst&rtn=3677",
-    "poster": null,
-    "imdb": null,
-    "rating": null
-  },
-  {
-    "title": "All of a Sudden",
-    "start": "2026-12-21T11:50:00-08:00",
-    "theater": "Living Room Theaters",
-    "url": "https://pdx.livingroomtheaters.com/movie/all-of-a-sudden",
-    "poster": "https://indy-systems.imgix.net/dkyah4144a7xc5ez16av8tipr77u?fit=crop&w=400&h=600&fm=jpeg&auto=format,compress",
-    "imdb": "https://www.imdb.com/title/tt36834996/",
-    "rating": 7.8
-  },
-  {
-    "title": "WILDWOOD",
-    "start": "2026-12-21T12:00:00-08:00",
-    "theater": "Laurelhurst Theater",
-    "url": "https://app.formovietickets.com/?id=laurelhurst&rtn=3677",
-    "poster": "https://app.formovietickets.com/schedules/graphics/973EFC45DFE2F07EB4E70D4C835010018611C4E6A3200087D820FEC10C3FBEC4_200_300_85.jpg",
-    "imdb": "https://www.imdb.com/title/tt2056785/",
-    "rating": 8.4
-  },
-  {
-    "title": "George Michael: The Faith Tour",
-    "start": "2026-12-21T12:00:00-08:00",
-    "theater": "Living Room Theaters",
-    "url": "https://pdx.livingroomtheaters.com/movie/george-michael-the-faith-tour",
-    "poster": "https://indy-systems.imgix.net/44tbs9iqzsiausg6bjj5hahco032?fit=crop&w=400&h=600&fm=jpeg&auto=format,compress",
-    "imdb": "https://www.imdb.com/title/tt40564737/",
-    "rating": 8.6
-  },
-  {
-    "title": "Wild Horse Nine",
-    "start": "2026-12-21T12:10:00-08:00",
-    "theater": "Living Room Theaters",
-    "url": "https://pdx.livingroomtheaters.com/movie/wild-horse-nine",
-    "poster": "https://indy-systems.imgix.net/wsf7pzfjcfanco8l29kc2olpv2i5?fit=crop&w=400&h=600&fm=jpeg&auto=format,compress",
-    "imdb": "https://www.imdb.com/title/tt15799564/",
-    "rating": 8.1
-  },
-  {
-    "title": "IT'S A WONDERFUL LIFE (1946)",
-    "start": "2026-12-21T12:15:00-08:00",
-    "theater": "Academy Theater",
-    "url": "https://app.formovietickets.com/?id=academytheater&rtn=862660",
-    "poster": "https://m.media-amazon.com/images/M/MV5BMDM4OWFhYjEtNTE5Yy00NjcyLTg5N2UtZDQwNDZlYjlmNDU5XkEyXkFqcGc@._V1_QL75_UX190_.jpg",
-    "imdb": "https://www.imdb.com/title/tt0038650/",
-    "rating": 8.6
-  },
-  {
-    "title": "THE FURTHER MISADVENTURES OF CLIFF BOOTH",
-    "start": "2026-12-21T12:15:00-08:00",
-    "theater": "Laurelhurst Theater",
-    "url": "https://app.formovietickets.com/?id=laurelhurst&rtn=3677",
-    "poster": null,
-    "imdb": null,
-    "rating": null
-  },
-  {
-    "title": "Dune: Part Three",
-    "start": "2026-12-21T12:15:00-08:00",
-    "theater": "Living Room Theaters",
-    "url": "https://pdx.livingroomtheaters.com/movie/dune-part-three",
-    "poster": "https://indy-systems.imgix.net/9hj9px0aken5a9xfy5sy8m5mzcqi?fit=crop&w=400&h=600&fm=jpeg&auto=format,compress",
-    "imdb": "https://www.imdb.com/title/tt31378509/",
-    "rating": 7.9
-  },
-  {
-    "title": "DUNE PART THREE",
-    "start": "2026-12-21T12:15:00-08:00",
-    "theater": "Moreland Theater",
-    "url": "https://app.formovietickets.com/?id=moreland&rtn=697452",
-    "poster": "https://app.formovietickets.com/schedules/graphics/1BCBCF26DE56025F33B742CBD236F386FF72E51085AC934DFD6A12FE5F45FE24_200_300_85.jpg",
-    "imdb": "https://www.imdb.com/title/tt31378509/",
-    "rating": 7.9
-  },
-  {
-    "title": "AVENGERS: DOOMSDAY",
-    "start": "2026-12-21T12:15:00-08:00",
-    "theater": "Studio One",
-    "url": "https://app.formovietickets.com/?id=studioone&rtn=895645",
-    "poster": "https://app.formovietickets.com/schedules/graphics/C8D9E8DBF7E3A535CA309E4F16A4971039BFFCCFA8B8DA2DEE2FBAD47F8BAED1_200_300_85.jpg",
-    "imdb": "https://www.imdb.com/title/tt21357150/",
-    "rating": 6.8
-  },
-  {
-    "title": "ELSINORE",
-    "start": "2026-12-21T12:30:00-08:00",
-    "theater": "Laurelhurst Theater",
-    "url": "https://app.formovietickets.com/?id=laurelhurst&rtn=3677",
-    "poster": "https://app.formovietickets.com/schedules/graphics/6406B3034CD3C81A6264DB530D24507F28A7392F94138D94E24C4B55F696D283_200_300_85.jpg",
-    "imdb": "https://www.imdb.com/title/tt37363222/",
-    "rating": 7.8
-  },
-  {
-    "title": "Avengers: Doomsday",
-    "start": "2026-12-21T12:30:00-08:00",
-    "theater": "Living Room Theaters",
-    "url": "https://pdx.livingroomtheaters.com/movie/avengers-doomsday",
-    "poster": "https://indy-systems.imgix.net/giczpa8981ad7cw73ekbrviy7n55?fit=crop&w=400&h=600&fm=jpeg&auto=format,compress",
-    "imdb": "https://www.imdb.com/title/tt21357150/",
-    "rating": 6.8
-  },
-  {
-    "title": "Wildwood",
-    "start": "2026-12-21T13:30:00-08:00",
-    "theater": "Living Room Theaters",
-    "url": "https://pdx.livingroomtheaters.com/movie/wildwood",
-    "poster": "https://indy-systems.imgix.net/nn9pf8dq1oivvs27l4mwcf21ei9a?fit=crop&w=400&h=600&fm=jpeg&auto=format,compress",
-    "imdb": "https://www.imdb.com/title/tt2056785/",
-    "rating": 8.4
-  },
-  {
-    "title": "WILDWOOD",
-    "start": "2026-12-21T13:30:00-08:00",
-    "theater": "Studio One",
-    "url": "https://app.formovietickets.com/?id=studioone&rtn=895645",
-    "poster": "https://app.formovietickets.com/schedules/graphics/22AEC3EF7F4480876CEA647FCCF6093E57D2133173DA6BCE3A1DF67574079DDB_200_300_85.jpg",
-    "imdb": "https://www.imdb.com/title/tt2056785/",
-    "rating": 8.4
-  },
-  {
-    "title": "DUNE: PART 3 in 70mm",
-    "start": "2026-12-21T14:00:00-08:00",
-    "theater": "Hollywood Theatre",
-    "url": "https://hollywoodtheatre.org/show/dune-part-3-in-70mm/",
-    "poster": "https://i0.wp.com/hollywoodtheatre.org/wp-content/uploads/2026/08/dune33.jpg?fit=540%2C237&ssl=1",
-    "imdb": null,
-    "rating": null
-  },
-  {
-    "title": "AVENGERS: DOOMSDAY",
-    "start": "2026-12-21T14:05:00-08:00",
-    "theater": "Studio One",
-    "url": "https://app.formovietickets.com/?id=studioone&rtn=895645",
-    "poster": "https://app.formovietickets.com/schedules/graphics/C8D9E8DBF7E3A535CA309E4F16A4971039BFFCCFA8B8DA2DEE2FBAD47F8BAED1_200_300_85.jpg",
-    "imdb": "https://www.imdb.com/title/tt21357150/",
-    "rating": 6.8
-  },
-  {
-    "title": "HUNGER GAMES SUNRISE  ON THE REAPING",
-    "start": "2026-12-21T14:25:00-08:00",
-    "theater": "Studio One",
-    "url": "https://app.formovietickets.com/?id=studioone&rtn=895645",
-    "poster": "https://app.formovietickets.com/schedules/graphics/C0E48E66DFBA42C29E8F690F32B98D780C21D24E2BA4F1D5CB5D41E26F341949_200_300_85.jpg",
-    "imdb": "https://www.imdb.com/title/tt32558705/",
-    "rating": 7.4
-  },
-  {
-    "title": "All of a Sudden",
-    "start": "2026-12-21T14:30:00-08:00",
-    "theater": "Living Room Theaters",
-    "url": "https://pdx.livingroomtheaters.com/movie/all-of-a-sudden",
-    "poster": "https://indy-systems.imgix.net/dkyah4144a7xc5ez16av8tipr77u?fit=crop&w=400&h=600&fm=jpeg&auto=format,compress",
-    "imdb": "https://www.imdb.com/title/tt36834996/",
-    "rating": 7.8
-  },
-  {
-    "title": "Wild Horse Nine",
-    "start": "2026-12-21T14:35:00-08:00",
-    "theater": "Living Room Theaters",
-    "url": "https://pdx.livingroomtheaters.com/movie/wild-horse-nine",
-    "poster": "https://indy-systems.imgix.net/wsf7pzfjcfanco8l29kc2olpv2i5?fit=crop&w=400&h=600&fm=jpeg&auto=format,compress",
-    "imdb": "https://www.imdb.com/title/tt15799564/",
-    "rating": 8.1
-  },
-  {
-    "title": "DUNE PART THREE",
-    "start": "2026-12-21T14:45:00-08:00",
-    "theater": "Studio One",
-    "url": "https://app.formovietickets.com/?id=studioone&rtn=895645",
-    "poster": "https://app.formovietickets.com/schedules/graphics/1BCBCF26DE56025F33B742CBD236F386FF72E51085AC934DFD6A12FE5F45FE24_200_300_85.jpg",
-    "imdb": "https://www.imdb.com/title/tt31378509/",
-    "rating": 7.9
-  },
-  {
-    "title": "THE FURTHER MIS-ADVENTURES OF CLIFF BOOTH (Digital)",
-    "start": "2026-12-21T15:00:00-08:00",
-    "theater": "Hollywood Theatre",
-    "url": "https://hollywoodtheatre.org/show/the-further-mis-adventures-of-cliff-booth-digital/",
-    "poster": "https://i0.wp.com/hollywoodtheatre.org/wp-content/uploads/2026/12/cliff-booth2.jpg?fit=1280%2C719&ssl=1",
-    "imdb": "https://www.imdb.com/title/tt36408401/",
-    "rating": 7.7
-  },
-  {
-    "title": "DUNE PART 3",
-    "start": "2026-12-21T15:00:00-08:00",
-    "theater": "Laurelhurst Theater",
-    "url": "https://app.formovietickets.com/?id=laurelhurst&rtn=3677",
-    "poster": null,
-    "imdb": null,
-    "rating": null
-  },
-  {
-    "title": "AVENGERS: DOOMSDAY",
-    "start": "2026-12-21T15:15:00-08:00",
-    "theater": "Academy Theater",
-    "url": "https://app.formovietickets.com/?id=academytheater&rtn=862660",
-    "poster": "https://app.formovietickets.com/schedules/graphics/B629D6D56778A97FC1FF36A92F03FAAADA7EB07943F38242EF4BA21697DCC123_200_300_85.jpg",
-    "imdb": "https://www.imdb.com/title/tt21357150/",
-    "rating": 6.8
-  },
-  {
-    "title": "WILDWOOD",
-    "start": "2026-12-21T15:15:00-08:00",
-    "theater": "Laurelhurst Theater",
-    "url": "https://app.formovietickets.com/?id=laurelhurst&rtn=3677",
-    "poster": "https://app.formovietickets.com/schedules/graphics/973EFC45DFE2F07EB4E70D4C835010018611C4E6A3200087D820FEC10C3FBEC4_200_300_85.jpg",
-    "imdb": "https://www.imdb.com/title/tt2056785/",
-    "rating": 8.4
-  },
-  {
-    "title": "Avengers: Doomsday",
-    "start": "2026-12-21T15:15:00-08:00",
-    "theater": "St. Johns Cinema",
-    "url": "https://ticketing.useast.veezi.com/purchase/19768?siteToken=wa27tvhkay8eqf8wswr30vk6xg",
-    "poster": "https://ticketing.useast.veezi.com/Media/Poster?siteToken=wa27tvhkay8eqf8wswr30vk6xg&code=0000001664&isHighRes=true",
-    "imdb": "https://www.imdb.com/title/tt21357150/",
-    "rating": 6.8
-  },
-  {
-    "title": "DUNE: PART THREE",
-    "start": "2026-12-21T15:30:00-08:00",
-    "theater": "Academy Theater",
-    "url": "https://app.formovietickets.com/?id=academytheater&rtn=862660",
-    "poster": "https://app.formovietickets.com/schedules/graphics/7EF6480342482E1D23BB8EBEC7924D321D4DC91313EE7BA79CF6332B6FEB511E_200_300_85.jpg",
-    "imdb": "https://www.imdb.com/title/tt31378509/",
-    "rating": 7.9
-  },
-  {
-    "title": "Dune: Part Three",
-    "start": "2026-12-21T15:30:00-08:00",
-    "theater": "Cinema 21",
-    "url": "https://www.cinema21.com/movie/dune-part-three",
-    "poster": "https://img.vwassets.com/cinema21.com/vertical_9332ffcd-c24b-4ed6-98c5-39f76672d8d2.jpg",
-    "imdb": "https://www.imdb.com/title/tt31378509/",
-    "rating": 7.9
-  },
-  {
-    "title": "THE FURTHER MISADVENTURES OF CLIFF BOOTH",
-    "start": "2026-12-21T15:30:00-08:00",
-    "theater": "Laurelhurst Theater",
-    "url": "https://app.formovietickets.com/?id=laurelhurst&rtn=3677",
-    "poster": null,
-    "imdb": null,
-    "rating": null
-  },
-  {
-    "title": "Dune: Part Three",
-    "start": "2026-12-21T15:30:00-08:00",
-    "theater": "Living Room Theaters",
-    "url": "https://pdx.livingroomtheaters.com/movie/dune-part-three",
-    "poster": "https://indy-systems.imgix.net/9hj9px0aken5a9xfy5sy8m5mzcqi?fit=crop&w=400&h=600&fm=jpeg&auto=format,compress",
-    "imdb": "https://www.imdb.com/title/tt31378509/",
-    "rating": 7.9
-  },
-  {
-    "title": "DUNE PART THREE",
-    "start": "2026-12-21T15:30:00-08:00",
-    "theater": "Moreland Theater",
-    "url": "https://app.formovietickets.com/?id=moreland&rtn=697452",
-    "poster": "https://app.formovietickets.com/schedules/graphics/1BCBCF26DE56025F33B742CBD236F386FF72E51085AC934DFD6A12FE5F45FE24_200_300_85.jpg",
-    "imdb": "https://www.imdb.com/title/tt31378509/",
-    "rating": 7.9
-  },
-  {
-    "title": "DUNE PART THREE",
-    "start": "2026-12-21T15:30:00-08:00",
-    "theater": "Studio One",
-    "url": "https://app.formovietickets.com/?id=studioone&rtn=895645",
-    "poster": "https://app.formovietickets.com/schedules/graphics/1BCBCF26DE56025F33B742CBD236F386FF72E51085AC934DFD6A12FE5F45FE24_200_300_85.jpg",
-    "imdb": "https://www.imdb.com/title/tt31378509/",
-    "rating": 7.9
-  },
-  {
-    "title": "Minotaur",
-    "start": "2026-12-21T15:40:00-08:00",
-    "theater": "Living Room Theaters",
-    "url": "https://pdx.livingroomtheaters.com/movie/minotaur",
-    "poster": "https://indy-systems.imgix.net/johkr2sx1ivmyrg5dd7f75gmm1ov?fit=crop&w=400&h=600&fm=jpeg&auto=format,compress",
-    "imdb": "https://www.imdb.com/title/tt37118301/",
-    "rating": 7.6
-  },
-  {
-    "title": "CLUE (1985)",
-    "start": "2026-12-21T15:45:00-08:00",
-    "theater": "Academy Theater",
-    "url": "https://app.formovietickets.com/?id=academytheater&rtn=862660",
-    "poster": "https://app.formovietickets.com/schedules/graphics/6979204B4C65F7698B6F2FEC92F51657B59CE6B34CBD86D6ECEF302ED58AC2F8_200_300_85.jpg",
-    "imdb": "https://www.imdb.com/title/tt0088930/",
-    "rating": 7.3
-  },
-  {
-    "title": "Behemoth!",
-    "start": "2026-12-21T15:45:00-08:00",
-    "theater": "Cinema 21",
-    "url": "https://www.cinema21.com/movie/behemoth",
-    "poster": "https://img.vwassets.com/cinema21.com/vertical_b53c1b18-b3ea-428d-a61f-5d707c1286de.jpg",
-    "imdb": "https://www.imdb.com/title/tt36415529/",
-    "rating": 7.2
-  },
-  {
-    "title": "BEHEMOTH",
-    "start": "2026-12-21T15:45:00-08:00",
-    "theater": "Laurelhurst Theater",
-    "url": "https://app.formovietickets.com/?id=laurelhurst&rtn=3677",
-    "poster": "https://app.formovietickets.com/schedules/graphics/5AD5862CF33873594F9B941894A9B610A8E647750ED50A13CAF799DA80B1063E_200_300_85.jpg",
-    "imdb": "https://www.imdb.com/title/tt36415529/",
-    "rating": 7.2
-  },
-  {
-    "title": "Dune: Part Three",
-    "start": "2026-12-21T15:45:00-08:00",
-    "theater": "St. Johns Cinema",
-    "url": "https://ticketing.useast.veezi.com/purchase/19765?siteToken=wa27tvhkay8eqf8wswr30vk6xg",
-    "poster": "https://ticketing.useast.veezi.com/Media/Poster?siteToken=wa27tvhkay8eqf8wswr30vk6xg&code=0000001656&isHighRes=true",
-    "imdb": "https://www.imdb.com/title/tt31378509/",
-    "rating": 7.9
-  },
-  {
-    "title": "Avengers: Doomsday",
-    "start": "2026-12-21T15:50:00-08:00",
-    "theater": "Living Room Theaters",
-    "url": "https://pdx.livingroomtheaters.com/movie/avengers-doomsday",
-    "poster": "https://indy-systems.imgix.net/giczpa8981ad7cw73ekbrviy7n55?fit=crop&w=400&h=600&fm=jpeg&auto=format,compress",
-    "imdb": "https://www.imdb.com/title/tt21357150/",
-    "rating": 6.8
-  },
-  {
-    "title": "Club Kid",
-    "start": "2026-12-21T16:00:00-08:00",
-    "theater": "Cinema 21",
-    "url": "https://www.cinema21.com/movie/club-kid",
-    "poster": "https://img.vwassets.com/cinema21.com/vertical_52e28a3e-9d09-42a2-91cd-44c780187823.jpg",
-    "imdb": "https://www.imdb.com/title/tt38058097/",
-    "rating": 8.1
-  },
-  {
-    "title": "AVENGERS: DOOMSDAY",
-    "start": "2026-12-21T16:00:00-08:00",
-    "theater": "Studio One",
-    "url": "https://app.formovietickets.com/?id=studioone&rtn=895645",
-    "poster": "https://app.formovietickets.com/schedules/graphics/C8D9E8DBF7E3A535CA309E4F16A4971039BFFCCFA8B8DA2DEE2FBAD47F8BAED1_200_300_85.jpg",
-    "imdb": "https://www.imdb.com/title/tt21357150/",
-    "rating": 6.8
-  },
-  {
-    "title": "The Holdovers",
-    "start": "2026-12-21T16:10:00-08:00",
-    "theater": "Cinemagic",
-    "url": "https://tickets.thecinemagictheater.com/movie/the-holdovers",
-    "poster": "https://indy-systems.imgix.net/uazbr64sz5uttsg9d0fuvt0kxiko?fit=crop&w=400&h=600&fm=jpeg&auto=format,compress",
-    "imdb": "https://www.imdb.com/title/tt14849194/",
-    "rating": 7.9
-  },
-  {
-    "title": "Wildwood",
-    "start": "2026-12-21T16:15:00-08:00",
-    "theater": "Living Room Theaters",
-    "url": "https://pdx.livingroomtheaters.com/movie/wildwood",
-    "poster": "https://indy-systems.imgix.net/nn9pf8dq1oivvs27l4mwcf21ei9a?fit=crop&w=400&h=600&fm=jpeg&auto=format,compress",
-    "imdb": "https://www.imdb.com/title/tt2056785/",
-    "rating": 8.4
-  },
-  {
-    "title": "WHITE CHRISTMAS",
-    "start": "2026-12-21T16:50:00-08:00",
-    "theater": "Kiggins Theatre",
-    "url": "https://www.kigginstheatre.com/movie/white-christmas",
-    "poster": "https://indy-systems.imgix.net/vfkz0klupfmrif62rlktdyw7zit9?fit=crop&w=400&h=600&fm=jpeg&auto=format,compress",
-    "imdb": "https://www.imdb.com/title/tt0047673/",
-    "rating": 7.6
-  },
-  {
-    "title": "Wild Horse Nine",
-    "start": "2026-12-21T17:00:00-08:00",
-    "theater": "Living Room Theaters",
-    "url": "https://pdx.livingroomtheaters.com/movie/wild-horse-nine",
-    "poster": "https://indy-systems.imgix.net/wsf7pzfjcfanco8l29kc2olpv2i5?fit=crop&w=400&h=600&fm=jpeg&auto=format,compress",
-    "imdb": "https://www.imdb.com/title/tt15799564/",
-    "rating": 8.1
-  },
-  {
-    "title": "AVENGERS: DOOMSDAY",
-    "start": "2026-12-21T17:00:00-08:00",
-    "theater": "Studio One",
-    "url": "https://app.formovietickets.com/?id=studioone&rtn=895645",
-    "poster": "https://app.formovietickets.com/schedules/graphics/C8D9E8DBF7E3A535CA309E4F16A4971039BFFCCFA8B8DA2DEE2FBAD47F8BAED1_200_300_85.jpg",
-    "imdb": "https://www.imdb.com/title/tt21357150/",
-    "rating": 6.8
-  },
-  {
-    "title": "AVENGERS: DOOMSDAY",
-    "start": "2026-12-21T17:40:00-08:00",
-    "theater": "Studio One",
-    "url": "https://app.formovietickets.com/?id=studioone&rtn=895645",
-    "poster": "https://app.formovietickets.com/schedules/graphics/C8D9E8DBF7E3A535CA309E4F16A4971039BFFCCFA8B8DA2DEE2FBAD47F8BAED1_200_300_85.jpg",
-    "imdb": "https://www.imdb.com/title/tt21357150/",
-    "rating": 6.8
-  },
-  {
-    "title": "Vinegar Syndrome Presents \u2013 BLOOD BEAT",
-    "start": "2026-12-21T18:00:00-08:00",
-    "theater": "Hollywood Theatre",
-    "url": "https://moviemadness.org/show/vinegar-syndrome-presents-blood-beat/",
-    "poster": "https://m.media-amazon.com/images/M/MV5BNmIxZGYxOGUtZWNkMC00ZmVhLWEwNGQtOWY0NTk0ZjM0MTE0XkEyXkFqcGc@._V1_QL75_UX190_.jpg",
-    "imdb": "https://www.imdb.com/title/tt0088822/",
-    "rating": 4.5
-  },
-  {
-    "title": "DUNE: PART 3 in 70mm",
-    "start": "2026-12-21T18:00:00-08:00",
-    "theater": "Hollywood Theatre",
-    "url": "https://hollywoodtheatre.org/show/dune-part-3-in-70mm/",
-    "poster": "https://i0.wp.com/hollywoodtheatre.org/wp-content/uploads/2026/08/dune33.jpg?fit=540%2C237&ssl=1",
-    "imdb": null,
-    "rating": null
-  },
-  {
-    "title": "WILDWOOD",
-    "start": "2026-12-21T18:00:00-08:00",
-    "theater": "Laurelhurst Theater",
-    "url": "https://app.formovietickets.com/?id=laurelhurst&rtn=3677",
-    "poster": "https://app.formovietickets.com/schedules/graphics/973EFC45DFE2F07EB4E70D4C835010018611C4E6A3200087D820FEC10C3FBEC4_200_300_85.jpg",
-    "imdb": "https://www.imdb.com/title/tt2056785/",
-    "rating": 8.4
-  },
-  {
-    "title": "HUNGER GAMES SUNRISE  ON THE REAPING",
-    "start": "2026-12-21T18:00:00-08:00",
-    "theater": "Studio One",
-    "url": "https://app.formovietickets.com/?id=studioone&rtn=895645",
-    "poster": "https://app.formovietickets.com/schedules/graphics/C0E48E66DFBA42C29E8F690F32B98D780C21D24E2BA4F1D5CB5D41E26F341949_200_300_85.jpg",
-    "imdb": "https://www.imdb.com/title/tt32558705/",
-    "rating": 7.4
-  },
-  {
-    "title": "DUNE PART 3",
-    "start": "2026-12-21T18:15:00-08:00",
-    "theater": "Laurelhurst Theater",
-    "url": "https://app.formovietickets.com/?id=laurelhurst&rtn=3677",
-    "poster": null,
-    "imdb": null,
-    "rating": null
-  },
-  {
-    "title": "All of a Sudden",
-    "start": "2026-12-21T18:15:00-08:00",
-    "theater": "Living Room Theaters",
-    "url": "https://pdx.livingroomtheaters.com/movie/all-of-a-sudden",
-    "poster": "https://indy-systems.imgix.net/dkyah4144a7xc5ez16av8tipr77u?fit=crop&w=400&h=600&fm=jpeg&auto=format,compress",
-    "imdb": "https://www.imdb.com/title/tt36834996/",
-    "rating": 7.8
-  },
-  {
-    "title": "DUNE PART THREE",
-    "start": "2026-12-21T18:20:00-08:00",
-    "theater": "Studio One",
-    "url": "https://app.formovietickets.com/?id=studioone&rtn=895645",
-    "poster": "https://app.formovietickets.com/schedules/graphics/1BCBCF26DE56025F33B742CBD236F386FF72E51085AC934DFD6A12FE5F45FE24_200_300_85.jpg",
-    "imdb": "https://www.imdb.com/title/tt31378509/",
-    "rating": 7.9
-  },
-  {
-    "title": "George Michael: The Faith Tour",
-    "start": "2026-12-21T18:30:00-08:00",
-    "theater": "Living Room Theaters",
-    "url": "https://pdx.livingroomtheaters.com/movie/george-michael-the-faith-tour",
-    "poster": "https://indy-systems.imgix.net/44tbs9iqzsiausg6bjj5hahco032?fit=crop&w=400&h=600&fm=jpeg&auto=format,compress",
-    "imdb": "https://www.imdb.com/title/tt40564737/",
-    "rating": 8.6
-  },
-  {
-    "title": "AVENGERS: DOOMSDAY",
-    "start": "2026-12-21T18:45:00-08:00",
-    "theater": "Academy Theater",
-    "url": "https://app.formovietickets.com/?id=academytheater&rtn=862660",
-    "poster": "https://app.formovietickets.com/schedules/graphics/B629D6D56778A97FC1FF36A92F03FAAADA7EB07943F38242EF4BA21697DCC123_200_300_85.jpg",
-    "imdb": "https://www.imdb.com/title/tt21357150/",
-    "rating": 6.8
-  },
-  {
-    "title": "Elsinore",
-    "start": "2026-12-21T18:45:00-08:00",
-    "theater": "Cinema 21",
-    "url": "https://www.cinema21.com/movie/elsinore",
-    "poster": "https://img.vwassets.com/cinema21.com/vertical_38b01bfa-d26b-4f67-9698-ce9a98dc9082.jpg",
-    "imdb": "https://www.imdb.com/title/tt37363222/",
-    "rating": 7.8
-  },
-  {
-    "title": "THE FURTHER MISADVENTURES OF CLIFF BOOTH",
-    "start": "2026-12-21T18:45:00-08:00",
-    "theater": "Laurelhurst Theater",
-    "url": "https://app.formovietickets.com/?id=laurelhurst&rtn=3677",
-    "poster": null,
-    "imdb": null,
-    "rating": null
-  },
-  {
-    "title": "Dune: Part Three",
-    "start": "2026-12-21T18:45:00-08:00",
-    "theater": "Living Room Theaters",
-    "url": "https://pdx.livingroomtheaters.com/movie/dune-part-three",
-    "poster": "https://indy-systems.imgix.net/9hj9px0aken5a9xfy5sy8m5mzcqi?fit=crop&w=400&h=600&fm=jpeg&auto=format,compress",
-    "imdb": "https://www.imdb.com/title/tt31378509/",
-    "rating": 7.9
-  },
-  {
-    "title": "DUNE PART THREE",
-    "start": "2026-12-21T18:45:00-08:00",
-    "theater": "Moreland Theater",
-    "url": "https://app.formovietickets.com/?id=moreland&rtn=697452",
-    "poster": "https://app.formovietickets.com/schedules/graphics/1BCBCF26DE56025F33B742CBD236F386FF72E51085AC934DFD6A12FE5F45FE24_200_300_85.jpg",
-    "imdb": "https://www.imdb.com/title/tt31378509/",
-    "rating": 7.9
-  },
-  {
-    "title": "HOW THE GRINCH STOLE CHRISTMAS (2000)",
-    "start": "2026-12-21T19:00:00-08:00",
-    "theater": "Academy Theater",
-    "url": "https://app.formovietickets.com/?id=academytheater&rtn=862660",
-    "poster": "https://m.media-amazon.com/images/M/MV5BZDFhMjEwOWItYmYxNy00NjIxLWFiMmUtNjU5ZDFjNzYwY2I2XkEyXkFqcGc@._V1_QL75_UX190_.jpg",
-    "imdb": "https://www.imdb.com/title/tt0170016/",
-    "rating": 6.4
-  },
-  {
-    "title": "Dune: Part Three",
-    "start": "2026-12-21T19:00:00-08:00",
-    "theater": "Cinema 21",
-    "url": "https://www.cinema21.com/movie/dune-part-three",
-    "poster": "https://img.vwassets.com/cinema21.com/vertical_9332ffcd-c24b-4ed6-98c5-39f76672d8d2.jpg",
-    "imdb": "https://www.imdb.com/title/tt31378509/",
-    "rating": 7.9
-  },
-  {
-    "title": "Die Hard",
-    "start": "2026-12-21T19:00:00-08:00",
-    "theater": "Cinemagic",
-    "url": "https://tickets.thecinemagictheater.com/movie/diehard",
-    "poster": "https://indy-systems.imgix.net/hweab06ynznm69zbmovlbdgvyp5h?fit=crop&w=400&h=600&fm=jpeg&auto=format,compress",
-    "imdb": "https://www.imdb.com/title/tt0095016/",
-    "rating": 8.2
-  },
-  {
-    "title": "The Big Lebowski",
-    "start": "2026-12-21T19:00:00-08:00",
-    "theater": "Clinton Street Theater",
-    "url": "https://cstpdx.com/event/the-big-lebowski-31/",
-    "poster": "https://cstpdx.com/wp-content/uploads/2024/10/big-lebowski.jpeg",
-    "imdb": "https://www.imdb.com/title/tt0118715/",
-    "rating": 8.1
-  },
-  {
-    "title": "THE FURTHER MIS-ADVENTURES OF CLIFF BOOTH (Digital)",
-    "start": "2026-12-21T19:00:00-08:00",
-    "theater": "Hollywood Theatre",
-    "url": "https://hollywoodtheatre.org/show/the-further-mis-adventures-of-cliff-booth-digital/",
-    "poster": "https://i0.wp.com/hollywoodtheatre.org/wp-content/uploads/2026/12/cliff-booth2.jpg?fit=1280%2C719&ssl=1",
-    "imdb": "https://www.imdb.com/title/tt36408401/",
-    "rating": 7.7
-  },
-  {
-    "title": "ELSINORE",
-    "start": "2026-12-21T19:00:00-08:00",
-    "theater": "Laurelhurst Theater",
-    "url": "https://app.formovietickets.com/?id=laurelhurst&rtn=3677",
-    "poster": "https://app.formovietickets.com/schedules/graphics/6406B3034CD3C81A6264DB530D24507F28A7392F94138D94E24C4B55F696D283_200_300_85.jpg",
-    "imdb": "https://www.imdb.com/title/tt37363222/",
-    "rating": 7.8
-  },
-  {
-    "title": "The Further Mis-Adventures Of Cliff Booth",
-    "start": "2026-12-21T19:00:00-08:00",
-    "theater": "Living Room Theaters",
-    "url": "https://pdx.livingroomtheaters.com/movie/the-further-mis-adventures-of-cliff-booth",
-    "poster": "https://indy-systems.imgix.net/1hi1llek32jw8ejcd7bkpcq0f3le?fit=crop&w=400&h=600&fm=jpeg&auto=format,compress",
-    "imdb": "https://www.imdb.com/title/tt36408401/",
-    "rating": 7.7
-  },
-  {
-    "title": "DUNE: PART THREE",
-    "start": "2026-12-21T19:15:00-08:00",
-    "theater": "Academy Theater",
-    "url": "https://app.formovietickets.com/?id=academytheater&rtn=862660",
-    "poster": "https://app.formovietickets.com/schedules/graphics/7EF6480342482E1D23BB8EBEC7924D321D4DC91313EE7BA79CF6332B6FEB511E_200_300_85.jpg",
-    "imdb": "https://www.imdb.com/title/tt31378509/",
-    "rating": 7.9
-  },
-  {
-    "title": "Club Kid",
-    "start": "2026-12-21T19:15:00-08:00",
-    "theater": "Cinema 21",
-    "url": "https://www.cinema21.com/movie/club-kid",
-    "poster": "https://img.vwassets.com/cinema21.com/vertical_52e28a3e-9d09-42a2-91cd-44c780187823.jpg",
-    "imdb": "https://www.imdb.com/title/tt38058097/",
-    "rating": 8.1
-  },
-  {
-    "title": "Avengers: Doomsday",
-    "start": "2026-12-21T19:15:00-08:00",
-    "theater": "Living Room Theaters",
-    "url": "https://pdx.livingroomtheaters.com/movie/avengers-doomsday",
-    "poster": "https://indy-systems.imgix.net/giczpa8981ad7cw73ekbrviy7n55?fit=crop&w=400&h=600&fm=jpeg&auto=format,compress",
-    "imdb": "https://www.imdb.com/title/tt21357150/",
-    "rating": 6.8
-  },
-  {
-    "title": "Avengers: Doomsday",
-    "start": "2026-12-21T19:15:00-08:00",
-    "theater": "St. Johns Cinema",
-    "url": "https://ticketing.useast.veezi.com/purchase/19767?siteToken=wa27tvhkay8eqf8wswr30vk6xg",
-    "poster": "https://ticketing.useast.veezi.com/Media/Poster?siteToken=wa27tvhkay8eqf8wswr30vk6xg&code=0000001664&isHighRes=true",
-    "imdb": "https://www.imdb.com/title/tt21357150/",
-    "rating": 6.8
-  },
-  {
-    "title": "IT\u2019S A WONDERFUL LIFE",
-    "start": "2026-12-21T19:30:00-08:00",
-    "theater": "Hollywood Theatre",
-    "url": "https://hollywoodtheatre.org/show/its-a-wonderful-life/",
-    "poster": "https://hollywoodtheatre.org/wp-content/uploads/2024/11/wonderfullife.jpg",
-    "imdb": "https://www.imdb.com/title/tt0038650/",
-    "rating": 8.6
-  },
-  {
-    "title": "IT'S A WONDERFUL LIFE",
-    "start": "2026-12-21T19:30:00-08:00",
-    "theater": "Kiggins Theatre",
-    "url": "https://www.kigginstheatre.com/movie/its-a-wonderful-life",
-    "poster": "https://indy-systems.imgix.net/np0iqra2v9ua7lutfwno3rvqr5dn?fit=crop&w=400&h=600&fm=jpeg&auto=format,compress",
-    "imdb": "https://www.imdb.com/title/tt0038650/",
-    "rating": 8.6
-  },
-  {
-    "title": "Wild Horse Nine",
-    "start": "2026-12-21T19:30:00-08:00",
-    "theater": "Living Room Theaters",
-    "url": "https://pdx.livingroomtheaters.com/movie/wild-horse-nine",
-    "poster": "https://indy-systems.imgix.net/wsf7pzfjcfanco8l29kc2olpv2i5?fit=crop&w=400&h=600&fm=jpeg&auto=format,compress",
-    "imdb": "https://www.imdb.com/title/tt15799564/",
-    "rating": 8.1
-  },
-  {
-    "title": "Dune: Part Three",
-    "start": "2026-12-21T19:45:00-08:00",
-    "theater": "St. Johns Cinema",
-    "url": "https://ticketing.useast.veezi.com/purchase/19766?siteToken=wa27tvhkay8eqf8wswr30vk6xg",
-    "poster": "https://ticketing.useast.veezi.com/Media/Poster?siteToken=wa27tvhkay8eqf8wswr30vk6xg&code=0000001656&isHighRes=true",
-    "imdb": "https://www.imdb.com/title/tt31378509/",
-    "rating": 7.9
-  },
-  {
-    "title": "AVENGERS: DOOMSDAY",
-    "start": "2026-12-21T19:45:00-08:00",
-    "theater": "Studio One",
-    "url": "https://app.formovietickets.com/?id=studioone&rtn=895645",
-    "poster": "https://app.formovietickets.com/schedules/graphics/C8D9E8DBF7E3A535CA309E4F16A4971039BFFCCFA8B8DA2DEE2FBAD47F8BAED1_200_300_85.jpg",
-    "imdb": "https://www.imdb.com/title/tt21357150/",
-    "rating": 6.8
-  },
-  {
-    "title": "Vinegar Syndrome Presents \u2013 BLOOD BEAT",
-    "start": "2026-12-21T20:00:00-08:00",
-    "theater": "Hollywood Theatre",
-    "url": "https://moviemadness.org/show/vinegar-syndrome-presents-blood-beat/",
-    "poster": "https://m.media-amazon.com/images/M/MV5BNmIxZGYxOGUtZWNkMC00ZmVhLWEwNGQtOWY0NTk0ZjM0MTE0XkEyXkFqcGc@._V1_QL75_UX190_.jpg",
-    "imdb": "https://www.imdb.com/title/tt0088822/",
-    "rating": 4.5
-  },
-  {
-    "title": "DUNE PART THREE",
-    "start": "2026-12-21T20:45:00-08:00",
-    "theater": "Studio One",
-    "url": "https://app.formovietickets.com/?id=studioone&rtn=895645",
-    "poster": "https://app.formovietickets.com/schedules/graphics/1BCBCF26DE56025F33B742CBD236F386FF72E51085AC934DFD6A12FE5F45FE24_200_300_85.jpg",
-    "imdb": "https://www.imdb.com/title/tt31378509/",
-    "rating": 7.9
-  },
-  {
-    "title": "AVENGERS: DOOMSDAY",
-    "start": "2026-12-21T21:20:00-08:00",
-    "theater": "Studio One",
-    "url": "https://app.formovietickets.com/?id=studioone&rtn=895645",
-    "poster": "https://app.formovietickets.com/schedules/graphics/C8D9E8DBF7E3A535CA309E4F16A4971039BFFCCFA8B8DA2DEE2FBAD47F8BAED1_200_300_85.jpg",
-    "imdb": "https://www.imdb.com/title/tt21357150/",
-    "rating": 6.8
-  },
-  {
-    "title": "DUNE PART THREE",
-    "start": "2026-12-21T21:35:00-08:00",
-    "theater": "Studio One",
-    "url": "https://app.formovietickets.com/?id=studioone&rtn=895645",
-    "poster": "https://app.formovietickets.com/schedules/graphics/1BCBCF26DE56025F33B742CBD236F386FF72E51085AC934DFD6A12FE5F45FE24_200_300_85.jpg",
-    "imdb": "https://www.imdb.com/title/tt31378509/",
-    "rating": 7.9
-  },
-  {
-    "title": "AVENGERS: DOOMSDAY",
-    "start": "2026-12-21T21:45:00-08:00",
-    "theater": "Studio One",
-    "url": "https://app.formovietickets.com/?id=studioone&rtn=895645",
-    "poster": "https://app.formovietickets.com/schedules/graphics/C8D9E8DBF7E3A535CA309E4F16A4971039BFFCCFA8B8DA2DEE2FBAD47F8BAED1_200_300_85.jpg",
-    "imdb": "https://www.imdb.com/title/tt21357150/",
-    "rating": 6.8
-  },
-  {
-    "title": "HUNGER GAMES SUNRISE  ON THE REAPING",
-    "start": "2026-12-21T22:00:00-08:00",
-    "theater": "Studio One",
-    "url": "https://app.formovietickets.com/?id=studioone&rtn=895645",
-    "poster": "https://app.formovietickets.com/schedules/graphics/C0E48E66DFBA42C29E8F690F32B98D780C21D24E2BA4F1D5CB5D41E26F341949_200_300_85.jpg",
-    "imdb": "https://www.imdb.com/title/tt32558705/",
-    "rating": 7.4
-  },
-  {
-    "title": "DUNE PART THREE",
-    "start": "2026-12-21T22:15:00-08:00",
-    "theater": "Studio One",
-    "url": "https://app.formovietickets.com/?id=studioone&rtn=895645",
-    "poster": "https://app.formovietickets.com/schedules/graphics/1BCBCF26DE56025F33B742CBD236F386FF72E51085AC934DFD6A12FE5F45FE24_200_300_85.jpg",
-    "imdb": "https://www.imdb.com/title/tt31378509/",
-    "rating": 7.9
-  },
-  {
-    "title": "AVENGERS: DOOMSDAY",
     "start": "2026-12-22T11:30:00-08:00",
     "theater": "Academy Theater",
     "url": "https://app.formovietickets.com/?id=academytheater&rtn=862660",
@@ -762,7 +15,7 @@
     "url": "https://app.formovietickets.com/?id=academytheater&rtn=862660",
     "poster": "https://app.formovietickets.com/schedules/graphics/7EF6480342482E1D23BB8EBEC7924D321D4DC91313EE7BA79CF6332B6FEB511E_200_300_85.jpg",
     "imdb": "https://www.imdb.com/title/tt31378509/",
-    "rating": 7.9
+    "rating": 7.8
   },
   {
     "title": "DUNE PART 3",
@@ -834,7 +87,7 @@
     "url": "https://pdx.livingroomtheaters.com/movie/dune-part-three",
     "poster": "https://indy-systems.imgix.net/9hj9px0aken5a9xfy5sy8m5mzcqi?fit=crop&w=400&h=600&fm=jpeg&auto=format,compress",
     "imdb": "https://www.imdb.com/title/tt31378509/",
-    "rating": 7.9
+    "rating": 7.8
   },
   {
     "title": "DUNE PART THREE",
@@ -843,7 +96,7 @@
     "url": "https://app.formovietickets.com/?id=moreland&rtn=697452",
     "poster": "https://app.formovietickets.com/schedules/graphics/1BCBCF26DE56025F33B742CBD236F386FF72E51085AC934DFD6A12FE5F45FE24_200_300_85.jpg",
     "imdb": "https://www.imdb.com/title/tt31378509/",
-    "rating": 7.9
+    "rating": 7.8
   },
   {
     "title": "ELSINORE",
@@ -951,7 +204,7 @@
     "url": "https://app.formovietickets.com/?id=studioone&rtn=895645",
     "poster": "https://app.formovietickets.com/schedules/graphics/1BCBCF26DE56025F33B742CBD236F386FF72E51085AC934DFD6A12FE5F45FE24_200_300_85.jpg",
     "imdb": "https://www.imdb.com/title/tt31378509/",
-    "rating": 7.9
+    "rating": 7.8
   },
   {
     "title": "AVENGERS: DOOMSDAY",
@@ -996,7 +249,7 @@
     "url": "https://app.formovietickets.com/?id=academytheater&rtn=862660",
     "poster": "https://app.formovietickets.com/schedules/graphics/7EF6480342482E1D23BB8EBEC7924D321D4DC91313EE7BA79CF6332B6FEB511E_200_300_85.jpg",
     "imdb": "https://www.imdb.com/title/tt31378509/",
-    "rating": 7.9
+    "rating": 7.8
   },
   {
     "title": "Dune: Part Three",
@@ -1005,7 +258,7 @@
     "url": "https://www.cinema21.com/movie/dune-part-three",
     "poster": "https://img.vwassets.com/cinema21.com/vertical_9332ffcd-c24b-4ed6-98c5-39f76672d8d2.jpg",
     "imdb": "https://www.imdb.com/title/tt31378509/",
-    "rating": 7.9
+    "rating": 7.8
   },
   {
     "title": "THE FURTHER MISADVENTURES OF CLIFF BOOTH",
@@ -1023,7 +276,7 @@
     "url": "https://pdx.livingroomtheaters.com/movie/dune-part-three",
     "poster": "https://indy-systems.imgix.net/9hj9px0aken5a9xfy5sy8m5mzcqi?fit=crop&w=400&h=600&fm=jpeg&auto=format,compress",
     "imdb": "https://www.imdb.com/title/tt31378509/",
-    "rating": 7.9
+    "rating": 7.8
   },
   {
     "title": "DUNE PART THREE",
@@ -1032,7 +285,7 @@
     "url": "https://app.formovietickets.com/?id=moreland&rtn=697452",
     "poster": "https://app.formovietickets.com/schedules/graphics/1BCBCF26DE56025F33B742CBD236F386FF72E51085AC934DFD6A12FE5F45FE24_200_300_85.jpg",
     "imdb": "https://www.imdb.com/title/tt31378509/",
-    "rating": 7.9
+    "rating": 7.8
   },
   {
     "title": "Minotaur",
@@ -1077,7 +330,7 @@
     "url": "https://ticketing.useast.veezi.com/purchase/19769?siteToken=wa27tvhkay8eqf8wswr30vk6xg",
     "poster": "https://ticketing.useast.veezi.com/Media/Poster?siteToken=wa27tvhkay8eqf8wswr30vk6xg&code=0000001656&isHighRes=true",
     "imdb": "https://www.imdb.com/title/tt31378509/",
-    "rating": 7.9
+    "rating": 7.8
   },
   {
     "title": "Avengers: Doomsday",
@@ -1140,7 +393,7 @@
     "url": "https://app.formovietickets.com/?id=studioone&rtn=895645",
     "poster": "https://app.formovietickets.com/schedules/graphics/1BCBCF26DE56025F33B742CBD236F386FF72E51085AC934DFD6A12FE5F45FE24_200_300_85.jpg",
     "imdb": "https://www.imdb.com/title/tt31378509/",
-    "rating": 7.9
+    "rating": 7.8
   },
   {
     "title": "HUNGER GAMES SUNRISE  ON THE REAPING",
@@ -1248,7 +501,7 @@
     "url": "https://pdx.livingroomtheaters.com/movie/dune-part-three",
     "poster": "https://indy-systems.imgix.net/9hj9px0aken5a9xfy5sy8m5mzcqi?fit=crop&w=400&h=600&fm=jpeg&auto=format,compress",
     "imdb": "https://www.imdb.com/title/tt31378509/",
-    "rating": 7.9
+    "rating": 7.8
   },
   {
     "title": "DUNE PART THREE",
@@ -1257,7 +510,7 @@
     "url": "https://app.formovietickets.com/?id=moreland&rtn=697452",
     "poster": "https://app.formovietickets.com/schedules/graphics/1BCBCF26DE56025F33B742CBD236F386FF72E51085AC934DFD6A12FE5F45FE24_200_300_85.jpg",
     "imdb": "https://www.imdb.com/title/tt31378509/",
-    "rating": 7.9
+    "rating": 7.8
   },
   {
     "title": "CLUE (1985)",
@@ -1275,7 +528,7 @@
     "url": "https://www.cinema21.com/movie/dune-part-three",
     "poster": "https://img.vwassets.com/cinema21.com/vertical_9332ffcd-c24b-4ed6-98c5-39f76672d8d2.jpg",
     "imdb": "https://www.imdb.com/title/tt31378509/",
-    "rating": 7.9
+    "rating": 7.8
   },
   {
     "title": "White Christmas",
@@ -1323,13 +576,22 @@
     "rating": 7.7
   },
   {
+    "title": "AVENGERS: DOOMSDAY",
+    "start": "2026-12-22T19:00:00-08:00",
+    "theater": "Studio One",
+    "url": "https://app.formovietickets.com/?id=studioone&rtn=895645",
+    "poster": "https://app.formovietickets.com/schedules/graphics/C8D9E8DBF7E3A535CA309E4F16A4971039BFFCCFA8B8DA2DEE2FBAD47F8BAED1_200_300_85.jpg",
+    "imdb": "https://www.imdb.com/title/tt21357150/",
+    "rating": 6.8
+  },
+  {
     "title": "DUNE PART THREE",
     "start": "2026-12-22T19:05:00-08:00",
     "theater": "Studio One",
     "url": "https://app.formovietickets.com/?id=studioone&rtn=895645",
     "poster": "https://app.formovietickets.com/schedules/graphics/1BCBCF26DE56025F33B742CBD236F386FF72E51085AC934DFD6A12FE5F45FE24_200_300_85.jpg",
     "imdb": "https://www.imdb.com/title/tt31378509/",
-    "rating": 7.9
+    "rating": 7.8
   },
   {
     "title": "DUNE: PART THREE",
@@ -1338,7 +600,7 @@
     "url": "https://app.formovietickets.com/?id=academytheater&rtn=862660",
     "poster": "https://app.formovietickets.com/schedules/graphics/7EF6480342482E1D23BB8EBEC7924D321D4DC91313EE7BA79CF6332B6FEB511E_200_300_85.jpg",
     "imdb": "https://www.imdb.com/title/tt31378509/",
-    "rating": 7.9
+    "rating": 7.8
   },
   {
     "title": "Club Kid",
@@ -1401,7 +663,7 @@
     "url": "https://ticketing.useast.veezi.com/purchase/19770?siteToken=wa27tvhkay8eqf8wswr30vk6xg",
     "poster": "https://ticketing.useast.veezi.com/Media/Poster?siteToken=wa27tvhkay8eqf8wswr30vk6xg&code=0000001656&isHighRes=true",
     "imdb": "https://www.imdb.com/title/tt31378509/",
-    "rating": 7.9
+    "rating": 7.8
   },
   {
     "title": "AVENGERS: DOOMSDAY",
@@ -1428,7 +690,7 @@
     "url": "https://app.formovietickets.com/?id=studioone&rtn=895645",
     "poster": "https://app.formovietickets.com/schedules/graphics/1BCBCF26DE56025F33B742CBD236F386FF72E51085AC934DFD6A12FE5F45FE24_200_300_85.jpg",
     "imdb": "https://www.imdb.com/title/tt31378509/",
-    "rating": 7.9
+    "rating": 7.8
   },
   {
     "title": "HUNGER GAMES SUNRISE  ON THE REAPING",
@@ -1459,12 +721,12 @@
   },
   {
     "title": "DUNE PART THREE",
-    "start": "2026-12-22T22:30:00-08:00",
+    "start": "2026-12-22T22:15:00-08:00",
     "theater": "Studio One",
     "url": "https://app.formovietickets.com/?id=studioone&rtn=895645",
     "poster": "https://app.formovietickets.com/schedules/graphics/1BCBCF26DE56025F33B742CBD236F386FF72E51085AC934DFD6A12FE5F45FE24_200_300_85.jpg",
     "imdb": "https://www.imdb.com/title/tt31378509/",
-    "rating": 7.9
+    "rating": 7.8
   },
   {
     "title": "AVENGERS: DOOMSDAY",
@@ -1482,7 +744,7 @@
     "url": "https://app.formovietickets.com/?id=academytheater&rtn=862660",
     "poster": "https://app.formovietickets.com/schedules/graphics/7EF6480342482E1D23BB8EBEC7924D321D4DC91313EE7BA79CF6332B6FEB511E_200_300_85.jpg",
     "imdb": "https://www.imdb.com/title/tt31378509/",
-    "rating": 7.9
+    "rating": 7.8
   },
   {
     "title": "DUNE PART 3 OC",
@@ -1527,7 +789,7 @@
     "url": "https://app.formovietickets.com/?id=studioone&rtn=895645",
     "poster": "https://app.formovietickets.com/schedules/graphics/1BCBCF26DE56025F33B742CBD236F386FF72E51085AC934DFD6A12FE5F45FE24_200_300_85.jpg",
     "imdb": "https://www.imdb.com/title/tt31378509/",
-    "rating": 7.9
+    "rating": 7.8
   },
   {
     "title": "Wild Horse Nine",
@@ -1572,7 +834,7 @@
     "url": "https://pdx.livingroomtheaters.com/movie/dune-part-three",
     "poster": "https://indy-systems.imgix.net/9hj9px0aken5a9xfy5sy8m5mzcqi?fit=crop&w=400&h=600&fm=jpeg&auto=format,compress",
     "imdb": "https://www.imdb.com/title/tt31378509/",
-    "rating": 7.9
+    "rating": 7.8
   },
   {
     "title": "DUNE PART THREE",
@@ -1581,7 +843,7 @@
     "url": "https://app.formovietickets.com/?id=moreland&rtn=697452",
     "poster": "https://app.formovietickets.com/schedules/graphics/1BCBCF26DE56025F33B742CBD236F386FF72E51085AC934DFD6A12FE5F45FE24_200_300_85.jpg",
     "imdb": "https://www.imdb.com/title/tt31378509/",
-    "rating": 7.9
+    "rating": 7.8
   },
   {
     "title": "AVENGERS: DOOMSDAY",
@@ -1698,7 +960,7 @@
     "url": "https://app.formovietickets.com/?id=studioone&rtn=895645",
     "poster": "https://app.formovietickets.com/schedules/graphics/1BCBCF26DE56025F33B742CBD236F386FF72E51085AC934DFD6A12FE5F45FE24_200_300_85.jpg",
     "imdb": "https://www.imdb.com/title/tt31378509/",
-    "rating": 7.9
+    "rating": 7.8
   },
   {
     "title": "AVENGERS: DOOMSDAY",
@@ -1743,7 +1005,7 @@
     "url": "https://app.formovietickets.com/?id=academytheater&rtn=862660",
     "poster": "https://app.formovietickets.com/schedules/graphics/7EF6480342482E1D23BB8EBEC7924D321D4DC91313EE7BA79CF6332B6FEB511E_200_300_85.jpg",
     "imdb": "https://www.imdb.com/title/tt31378509/",
-    "rating": 7.9
+    "rating": 7.8
   },
   {
     "title": "Dune: Part Three",
@@ -1752,7 +1014,7 @@
     "url": "https://www.cinema21.com/movie/dune-part-three",
     "poster": "https://img.vwassets.com/cinema21.com/vertical_9332ffcd-c24b-4ed6-98c5-39f76672d8d2.jpg",
     "imdb": "https://www.imdb.com/title/tt31378509/",
-    "rating": 7.9
+    "rating": 7.8
   },
   {
     "title": "THE FURTHER MISADVENTURES OF CLIFF BOOTH (OPEN CAPTION)",
@@ -1779,7 +1041,7 @@
     "url": "https://pdx.livingroomtheaters.com/movie/dune-part-three",
     "poster": "https://indy-systems.imgix.net/9hj9px0aken5a9xfy5sy8m5mzcqi?fit=crop&w=400&h=600&fm=jpeg&auto=format,compress",
     "imdb": "https://www.imdb.com/title/tt31378509/",
-    "rating": 7.9
+    "rating": 7.8
   },
   {
     "title": "DUNE PART THREE",
@@ -1788,7 +1050,7 @@
     "url": "https://app.formovietickets.com/?id=moreland&rtn=697452",
     "poster": "https://app.formovietickets.com/schedules/graphics/1BCBCF26DE56025F33B742CBD236F386FF72E51085AC934DFD6A12FE5F45FE24_200_300_85.jpg",
     "imdb": "https://www.imdb.com/title/tt31378509/",
-    "rating": 7.9
+    "rating": 7.8
   },
   {
     "title": "WILDWOOD",
@@ -1833,7 +1095,7 @@
     "url": "https://ticketing.useast.veezi.com/purchase/19773?siteToken=wa27tvhkay8eqf8wswr30vk6xg",
     "poster": "https://ticketing.useast.veezi.com/Media/Poster?siteToken=wa27tvhkay8eqf8wswr30vk6xg&code=0000001656&isHighRes=true",
     "imdb": "https://www.imdb.com/title/tt31378509/",
-    "rating": 7.9
+    "rating": 7.8
   },
   {
     "title": "Avengers: Doomsday",
@@ -1896,7 +1158,7 @@
     "url": "https://app.formovietickets.com/?id=studioone&rtn=895645",
     "poster": "https://app.formovietickets.com/schedules/graphics/1BCBCF26DE56025F33B742CBD236F386FF72E51085AC934DFD6A12FE5F45FE24_200_300_85.jpg",
     "imdb": "https://www.imdb.com/title/tt31378509/",
-    "rating": 7.9
+    "rating": 7.8
   },
   {
     "title": "HUNGER GAMES SUNRISE  ON THE REAPING",
@@ -1959,7 +1221,7 @@
     "url": "https://app.formovietickets.com/?id=studioone&rtn=895645",
     "poster": "https://app.formovietickets.com/schedules/graphics/1BCBCF26DE56025F33B742CBD236F386FF72E51085AC934DFD6A12FE5F45FE24_200_300_85.jpg",
     "imdb": "https://www.imdb.com/title/tt31378509/",
-    "rating": 7.9
+    "rating": 7.8
   },
   {
     "title": "AVENGERS: DOOMSDAY",
@@ -1995,7 +1257,7 @@
     "url": "https://pdx.livingroomtheaters.com/movie/dune-part-three",
     "poster": "https://indy-systems.imgix.net/9hj9px0aken5a9xfy5sy8m5mzcqi?fit=crop&w=400&h=600&fm=jpeg&auto=format,compress",
     "imdb": "https://www.imdb.com/title/tt31378509/",
-    "rating": 7.9
+    "rating": 7.8
   },
   {
     "title": "DUNE PART THREE",
@@ -2004,7 +1266,7 @@
     "url": "https://app.formovietickets.com/?id=moreland&rtn=697452",
     "poster": "https://app.formovietickets.com/schedules/graphics/1BCBCF26DE56025F33B742CBD236F386FF72E51085AC934DFD6A12FE5F45FE24_200_300_85.jpg",
     "imdb": "https://www.imdb.com/title/tt31378509/",
-    "rating": 7.9
+    "rating": 7.8
   },
   {
     "title": "WILDWOOD",
@@ -2031,7 +1293,7 @@
     "url": "https://www.cinema21.com/movie/dune-part-three",
     "poster": "https://img.vwassets.com/cinema21.com/vertical_9332ffcd-c24b-4ed6-98c5-39f76672d8d2.jpg",
     "imdb": "https://www.imdb.com/title/tt31378509/",
-    "rating": 7.9
+    "rating": 7.8
   },
   {
     "title": "The Holdovers",
@@ -2085,7 +1347,7 @@
     "url": "https://app.formovietickets.com/?id=studioone&rtn=895645",
     "poster": "https://app.formovietickets.com/schedules/graphics/1BCBCF26DE56025F33B742CBD236F386FF72E51085AC934DFD6A12FE5F45FE24_200_300_85.jpg",
     "imdb": "https://www.imdb.com/title/tt31378509/",
-    "rating": 7.9
+    "rating": 7.8
   },
   {
     "title": "DUNE: PART THREE",
@@ -2094,7 +1356,7 @@
     "url": "https://app.formovietickets.com/?id=academytheater&rtn=862660",
     "poster": "https://app.formovietickets.com/schedules/graphics/7EF6480342482E1D23BB8EBEC7924D321D4DC91313EE7BA79CF6332B6FEB511E_200_300_85.jpg",
     "imdb": "https://www.imdb.com/title/tt31378509/",
-    "rating": 7.9
+    "rating": 7.8
   },
   {
     "title": "Club Kid",
@@ -2157,7 +1419,7 @@
     "url": "https://ticketing.useast.veezi.com/purchase/19774?siteToken=wa27tvhkay8eqf8wswr30vk6xg",
     "poster": "https://ticketing.useast.veezi.com/Media/Poster?siteToken=wa27tvhkay8eqf8wswr30vk6xg&code=0000001656&isHighRes=true",
     "imdb": "https://www.imdb.com/title/tt31378509/",
-    "rating": 7.9
+    "rating": 7.8
   },
   {
     "title": "AVENGERS: DOOMSDAY",
@@ -2211,7 +1473,7 @@
     "url": "https://app.formovietickets.com/?id=studioone&rtn=895645",
     "poster": "https://app.formovietickets.com/schedules/graphics/1BCBCF26DE56025F33B742CBD236F386FF72E51085AC934DFD6A12FE5F45FE24_200_300_85.jpg",
     "imdb": "https://www.imdb.com/title/tt31378509/",
-    "rating": 7.9
+    "rating": 7.8
   },
   {
     "title": "WILDWOOD",
@@ -2229,7 +1491,7 @@
     "url": "https://app.formovietickets.com/?id=studioone&rtn=895645",
     "poster": "https://app.formovietickets.com/schedules/graphics/1BCBCF26DE56025F33B742CBD236F386FF72E51085AC934DFD6A12FE5F45FE24_200_300_85.jpg",
     "imdb": "https://www.imdb.com/title/tt31378509/",
-    "rating": 7.9
+    "rating": 7.8
   },
   {
     "title": "AVENGERS: DOOMSDAY",
@@ -2247,7 +1509,7 @@
     "url": "https://app.formovietickets.com/?id=academytheater&rtn=862660",
     "poster": "https://app.formovietickets.com/schedules/graphics/7EF6480342482E1D23BB8EBEC7924D321D4DC91313EE7BA79CF6332B6FEB511E_200_300_85.jpg",
     "imdb": "https://www.imdb.com/title/tt31378509/",
-    "rating": 7.9
+    "rating": 7.8
   },
   {
     "title": "DUNE PART 3",
@@ -2295,6 +1557,15 @@
     "rating": 8.6
   },
   {
+    "title": "WERWULF",
+    "start": "2026-12-24T12:00:00-08:00",
+    "theater": "Studio One",
+    "url": "https://app.formovietickets.com/?id=studioone&rtn=895645",
+    "poster": "https://app.formovietickets.com/schedules/graphics/76C62FED21CBA13DCD0C5B3B0731AEC8C2DCBB4BB17F66FD64190247B0495C9D_200_300_85.jpg",
+    "imdb": "https://www.imdb.com/title/tt35514120/",
+    "rating": null
+  },
+  {
     "title": "WILDWOOD",
     "start": "2026-12-24T12:00:00-08:00",
     "theater": "Studio One",
@@ -2311,15 +1582,6 @@
     "poster": "https://app.formovietickets.com/schedules/graphics/C8D9E8DBF7E3A535CA309E4F16A4971039BFFCCFA8B8DA2DEE2FBAD47F8BAED1_200_300_85.jpg",
     "imdb": "https://www.imdb.com/title/tt21357150/",
     "rating": 6.8
-  },
-  {
-    "title": "JUMANJI: OPEN WORLD",
-    "start": "2026-12-24T12:10:00-08:00",
-    "theater": "Studio One",
-    "url": "https://app.formovietickets.com/?id=studioone&rtn=895645",
-    "poster": "https://app.formovietickets.com/schedules/graphics/92483EA38E89C086F133AFFE97886514E62A79550D12C3A3D3D5B6C5E7E9A2EB_200_300_85.jpg",
-    "imdb": "https://www.imdb.com/title/tt26735127/",
-    "rating": null
   },
   {
     "title": "HOW THE GRINCH STOLE CHRISTMAS (2000)",
@@ -2346,7 +1608,7 @@
     "url": "https://pdx.livingroomtheaters.com/movie/dune-part-three",
     "poster": "https://indy-systems.imgix.net/9hj9px0aken5a9xfy5sy8m5mzcqi?fit=crop&w=400&h=600&fm=jpeg&auto=format,compress",
     "imdb": "https://www.imdb.com/title/tt31378509/",
-    "rating": 7.9
+    "rating": 7.8
   },
   {
     "title": "DUNE PART THREE",
@@ -2355,7 +1617,16 @@
     "url": "https://app.formovietickets.com/?id=moreland&rtn=697452",
     "poster": "https://app.formovietickets.com/schedules/graphics/1BCBCF26DE56025F33B742CBD236F386FF72E51085AC934DFD6A12FE5F45FE24_200_300_85.jpg",
     "imdb": "https://www.imdb.com/title/tt31378509/",
-    "rating": 7.9
+    "rating": 7.8
+  },
+  {
+    "title": "JUMANJI: OPEN WORLD",
+    "start": "2026-12-24T12:15:00-08:00",
+    "theater": "Studio One",
+    "url": "https://app.formovietickets.com/?id=studioone&rtn=895645",
+    "poster": "https://app.formovietickets.com/schedules/graphics/92483EA38E89C086F133AFFE97886514E62A79550D12C3A3D3D5B6C5E7E9A2EB_200_300_85.jpg",
+    "imdb": "https://www.imdb.com/title/tt26735127/",
+    "rating": null
   },
   {
     "title": "Avengers: Doomsday",
@@ -2373,7 +1644,7 @@
     "url": "https://www.cinema21.com/movie/dune-part-three",
     "poster": "https://img.vwassets.com/cinema21.com/vertical_9332ffcd-c24b-4ed6-98c5-39f76672d8d2.jpg",
     "imdb": "https://www.imdb.com/title/tt31378509/",
-    "rating": 7.9
+    "rating": 7.8
   },
   {
     "title": "THE DEBUT",
@@ -2418,7 +1689,7 @@
     "url": "https://app.formovietickets.com/?id=studioone&rtn=895645",
     "poster": "https://app.formovietickets.com/schedules/graphics/1BCBCF26DE56025F33B742CBD236F386FF72E51085AC934DFD6A12FE5F45FE24_200_300_85.jpg",
     "imdb": "https://www.imdb.com/title/tt31378509/",
-    "rating": 7.9
+    "rating": 7.8
   },
   {
     "title": "IT'S A WONDERFUL LIFE",
@@ -2484,22 +1755,22 @@
     "rating": 7.8
   },
   {
-    "title": "WERWULF",
-    "start": "2026-12-24T14:40:00-08:00",
-    "theater": "Studio One",
-    "url": "https://app.formovietickets.com/?id=studioone&rtn=895645",
-    "poster": "https://app.formovietickets.com/schedules/graphics/76C62FED21CBA13DCD0C5B3B0731AEC8C2DCBB4BB17F66FD64190247B0495C9D_200_300_85.jpg",
-    "imdb": "https://www.imdb.com/title/tt35514120/",
-    "rating": null
-  },
-  {
     "title": "Dune: Part Three",
     "start": "2026-12-24T14:45:00-08:00",
     "theater": "St. Johns Cinema",
     "url": "https://ticketing.useast.veezi.com/purchase/19777?siteToken=wa27tvhkay8eqf8wswr30vk6xg",
     "poster": "https://ticketing.useast.veezi.com/Media/Poster?siteToken=wa27tvhkay8eqf8wswr30vk6xg&code=0000001656&isHighRes=true",
     "imdb": "https://www.imdb.com/title/tt31378509/",
-    "rating": 7.9
+    "rating": 7.8
+  },
+  {
+    "title": "WERWULF",
+    "start": "2026-12-24T14:45:00-08:00",
+    "theater": "Studio One",
+    "url": "https://app.formovietickets.com/?id=studioone&rtn=895645",
+    "poster": "https://app.formovietickets.com/schedules/graphics/76C62FED21CBA13DCD0C5B3B0731AEC8C2DCBB4BB17F66FD64190247B0495C9D_200_300_85.jpg",
+    "imdb": "https://www.imdb.com/title/tt35514120/",
+    "rating": null
   },
   {
     "title": "AVENGERS: DOOMSDAY",
@@ -2535,7 +1806,7 @@
     "url": "https://app.formovietickets.com/?id=studioone&rtn=895645",
     "poster": "https://app.formovietickets.com/schedules/graphics/1BCBCF26DE56025F33B742CBD236F386FF72E51085AC934DFD6A12FE5F45FE24_200_300_85.jpg",
     "imdb": "https://www.imdb.com/title/tt31378509/",
-    "rating": 7.9
+    "rating": 7.8
   },
   {
     "title": "DUNE: PART THREE",
@@ -2544,7 +1815,7 @@
     "url": "https://app.formovietickets.com/?id=academytheater&rtn=862660",
     "poster": "https://app.formovietickets.com/schedules/graphics/7EF6480342482E1D23BB8EBEC7924D321D4DC91313EE7BA79CF6332B6FEB511E_200_300_85.jpg",
     "imdb": "https://www.imdb.com/title/tt31378509/",
-    "rating": 7.9
+    "rating": 7.8
   },
   {
     "title": "JUMANJI: OPEN WORLD",
@@ -2580,7 +1851,7 @@
     "url": "https://pdx.livingroomtheaters.com/movie/dune-part-three",
     "poster": "https://indy-systems.imgix.net/9hj9px0aken5a9xfy5sy8m5mzcqi?fit=crop&w=400&h=600&fm=jpeg&auto=format,compress",
     "imdb": "https://www.imdb.com/title/tt31378509/",
-    "rating": 7.9
+    "rating": 7.8
   },
   {
     "title": "DUNE PART THREE",
@@ -2589,7 +1860,7 @@
     "url": "https://app.formovietickets.com/?id=moreland&rtn=697452",
     "poster": "https://app.formovietickets.com/schedules/graphics/1BCBCF26DE56025F33B742CBD236F386FF72E51085AC934DFD6A12FE5F45FE24_200_300_85.jpg",
     "imdb": "https://www.imdb.com/title/tt31378509/",
-    "rating": 7.9
+    "rating": 7.8
   },
   {
     "title": "Minotaur",
@@ -2634,7 +1905,7 @@
     "url": "https://www.cinema21.com/movie/dune-part-three",
     "poster": "https://img.vwassets.com/cinema21.com/vertical_9332ffcd-c24b-4ed6-98c5-39f76672d8d2.jpg",
     "imdb": "https://www.imdb.com/title/tt31378509/",
-    "rating": 7.9
+    "rating": 7.8
   },
   {
     "title": "The Nightmare before Christmas",
@@ -2715,7 +1986,7 @@
     "url": "https://app.formovietickets.com/?id=studioone&rtn=895645",
     "poster": "https://app.formovietickets.com/schedules/graphics/1BCBCF26DE56025F33B742CBD236F386FF72E51085AC934DFD6A12FE5F45FE24_200_300_85.jpg",
     "imdb": "https://www.imdb.com/title/tt31378509/",
-    "rating": 7.9
+    "rating": 7.8
   },
   {
     "title": "WERWULF",
@@ -2787,7 +2058,7 @@
     "url": "https://app.formovietickets.com/?id=studioone&rtn=895645",
     "poster": "https://app.formovietickets.com/schedules/graphics/1BCBCF26DE56025F33B742CBD236F386FF72E51085AC934DFD6A12FE5F45FE24_200_300_85.jpg",
     "imdb": "https://www.imdb.com/title/tt31378509/",
-    "rating": 7.9
+    "rating": 7.8
   },
   {
     "title": "THE DEBUT",
@@ -2823,7 +2094,7 @@
     "url": "https://ticketing.useast.veezi.com/purchase/19778?siteToken=wa27tvhkay8eqf8wswr30vk6xg",
     "poster": "https://ticketing.useast.veezi.com/Media/Poster?siteToken=wa27tvhkay8eqf8wswr30vk6xg&code=0000001656&isHighRes=true",
     "imdb": "https://www.imdb.com/title/tt31378509/",
-    "rating": 7.9
+    "rating": 7.8
   },
   {
     "title": "WERWULF",
@@ -2859,7 +2130,7 @@
     "url": "https://app.formovietickets.com/?id=studioone&rtn=895645",
     "poster": "https://app.formovietickets.com/schedules/graphics/1BCBCF26DE56025F33B742CBD236F386FF72E51085AC934DFD6A12FE5F45FE24_200_300_85.jpg",
     "imdb": "https://www.imdb.com/title/tt31378509/",
-    "rating": 7.9
+    "rating": 7.8
   },
   {
     "title": "WERWULF",
@@ -2895,7 +2166,7 @@
     "url": "https://app.formovietickets.com/?id=studioone&rtn=895645",
     "poster": "https://app.formovietickets.com/schedules/graphics/1BCBCF26DE56025F33B742CBD236F386FF72E51085AC934DFD6A12FE5F45FE24_200_300_85.jpg",
     "imdb": "https://www.imdb.com/title/tt31378509/",
-    "rating": 7.9
+    "rating": 7.8
   },
   {
     "title": "DUNE PART 3",
@@ -2931,7 +2202,7 @@
     "url": "https://www.cinema21.com/movie/dune-part-three",
     "poster": "https://img.vwassets.com/cinema21.com/vertical_9332ffcd-c24b-4ed6-98c5-39f76672d8d2.jpg",
     "imdb": "https://www.imdb.com/title/tt31378509/",
-    "rating": 7.9
+    "rating": 7.8
   },
   {
     "title": "Avengers: Doomsday",
@@ -2949,7 +2220,7 @@
     "url": "https://ticketing.useast.veezi.com/purchase/19786?siteToken=wa27tvhkay8eqf8wswr30vk6xg",
     "poster": "https://ticketing.useast.veezi.com/Media/Poster?siteToken=wa27tvhkay8eqf8wswr30vk6xg&code=0000001656&isHighRes=true",
     "imdb": "https://www.imdb.com/title/tt31378509/",
-    "rating": 7.9
+    "rating": 7.8
   },
   {
     "title": "JUMANJI: OPEN WORLD",
@@ -2976,7 +2247,7 @@
     "url": "https://pdx.livingroomtheaters.com/movie/dune-part-three",
     "poster": "https://indy-systems.imgix.net/9hj9px0aken5a9xfy5sy8m5mzcqi?fit=crop&w=400&h=600&fm=jpeg&auto=format,compress",
     "imdb": "https://www.imdb.com/title/tt31378509/",
-    "rating": 7.9
+    "rating": 7.8
   },
   {
     "title": "WILDWOOD",
@@ -3043,7 +2314,7 @@
   },
   {
     "title": "AVENGERS: DOOMSDAY",
-    "start": "2026-12-25T13:30:00-08:00",
+    "start": "2026-12-25T13:35:00-08:00",
     "theater": "Studio One",
     "url": "https://app.formovietickets.com/?id=studioone&rtn=895645",
     "poster": "https://app.formovietickets.com/schedules/graphics/C8D9E8DBF7E3A535CA309E4F16A4971039BFFCCFA8B8DA2DEE2FBAD47F8BAED1_200_300_85.jpg",
@@ -3138,7 +2409,7 @@
     "url": "https://app.formovietickets.com/?id=studioone&rtn=895645",
     "poster": "https://app.formovietickets.com/schedules/graphics/1BCBCF26DE56025F33B742CBD236F386FF72E51085AC934DFD6A12FE5F45FE24_200_300_85.jpg",
     "imdb": "https://www.imdb.com/title/tt31378509/",
-    "rating": 7.9
+    "rating": 7.8
   },
   {
     "title": "Avengers: Doomsday",
@@ -3174,7 +2445,7 @@
     "url": "https://www.cinema21.com/movie/dune-part-three",
     "poster": "https://img.vwassets.com/cinema21.com/vertical_9332ffcd-c24b-4ed6-98c5-39f76672d8d2.jpg",
     "imdb": "https://www.imdb.com/title/tt31378509/",
-    "rating": 7.9
+    "rating": 7.8
   },
   {
     "title": "Dune: Part Three",
@@ -3183,7 +2454,7 @@
     "url": "https://pdx.livingroomtheaters.com/movie/dune-part-three",
     "poster": "https://indy-systems.imgix.net/9hj9px0aken5a9xfy5sy8m5mzcqi?fit=crop&w=400&h=600&fm=jpeg&auto=format,compress",
     "imdb": "https://www.imdb.com/title/tt31378509/",
-    "rating": 7.9
+    "rating": 7.8
   },
   {
     "title": "DUNE PART THREE",
@@ -3192,7 +2463,7 @@
     "url": "https://app.formovietickets.com/?id=moreland&rtn=697452",
     "poster": "https://app.formovietickets.com/schedules/graphics/1BCBCF26DE56025F33B742CBD236F386FF72E51085AC934DFD6A12FE5F45FE24_200_300_85.jpg",
     "imdb": "https://www.imdb.com/title/tt31378509/",
-    "rating": 7.9
+    "rating": 7.8
   },
   {
     "title": "Werwulf",
@@ -3219,7 +2490,7 @@
     "url": "https://ticketing.useast.veezi.com/purchase/19788?siteToken=wa27tvhkay8eqf8wswr30vk6xg",
     "poster": "https://ticketing.useast.veezi.com/Media/Poster?siteToken=wa27tvhkay8eqf8wswr30vk6xg&code=0000001656&isHighRes=true",
     "imdb": "https://www.imdb.com/title/tt31378509/",
-    "rating": 7.9
+    "rating": 7.8
   },
   {
     "title": "AVENGERS: DOOMSDAY",
@@ -3318,7 +2589,7 @@
     "url": "https://app.formovietickets.com/?id=studioone&rtn=895645",
     "poster": "https://app.formovietickets.com/schedules/graphics/1BCBCF26DE56025F33B742CBD236F386FF72E51085AC934DFD6A12FE5F45FE24_200_300_85.jpg",
     "imdb": "https://www.imdb.com/title/tt31378509/",
-    "rating": 7.9
+    "rating": 7.8
   },
   {
     "title": "AVENGERS: DOOMSDAY",
@@ -3354,7 +2625,7 @@
     "url": "https://app.formovietickets.com/?id=academytheater&rtn=862660",
     "poster": "https://app.formovietickets.com/schedules/graphics/7EF6480342482E1D23BB8EBEC7924D321D4DC91313EE7BA79CF6332B6FEB511E_200_300_85.jpg",
     "imdb": "https://www.imdb.com/title/tt31378509/",
-    "rating": 7.9
+    "rating": 7.8
   },
   {
     "title": "DUNE PART 3",
@@ -3408,7 +2679,7 @@
     "url": "https://app.formovietickets.com/?id=studioone&rtn=895645",
     "poster": "https://app.formovietickets.com/schedules/graphics/1BCBCF26DE56025F33B742CBD236F386FF72E51085AC934DFD6A12FE5F45FE24_200_300_85.jpg",
     "imdb": "https://www.imdb.com/title/tt31378509/",
-    "rating": 7.9
+    "rating": 7.8
   },
   {
     "title": "WERWULF",
@@ -3426,7 +2697,7 @@
     "url": "https://www.cinema21.com/movie/dune-part-three",
     "poster": "https://img.vwassets.com/cinema21.com/vertical_9332ffcd-c24b-4ed6-98c5-39f76672d8d2.jpg",
     "imdb": "https://www.imdb.com/title/tt31378509/",
-    "rating": 7.9
+    "rating": 7.8
   },
   {
     "title": "THE DEBUT",
@@ -3444,7 +2715,7 @@
     "url": "https://pdx.livingroomtheaters.com/movie/dune-part-three",
     "poster": "https://indy-systems.imgix.net/9hj9px0aken5a9xfy5sy8m5mzcqi?fit=crop&w=400&h=600&fm=jpeg&auto=format,compress",
     "imdb": "https://www.imdb.com/title/tt31378509/",
-    "rating": 7.9
+    "rating": 7.8
   },
   {
     "title": "DUNE PART THREE",
@@ -3453,7 +2724,7 @@
     "url": "https://app.formovietickets.com/?id=moreland&rtn=697452",
     "poster": "https://app.formovietickets.com/schedules/graphics/1BCBCF26DE56025F33B742CBD236F386FF72E51085AC934DFD6A12FE5F45FE24_200_300_85.jpg",
     "imdb": "https://www.imdb.com/title/tt31378509/",
-    "rating": 7.9
+    "rating": 7.8
   },
   {
     "title": "The Debut",
@@ -3561,7 +2832,7 @@
     "url": "https://ticketing.useast.veezi.com/purchase/19790?siteToken=wa27tvhkay8eqf8wswr30vk6xg",
     "poster": "https://ticketing.useast.veezi.com/Media/Poster?siteToken=wa27tvhkay8eqf8wswr30vk6xg&code=0000001656&isHighRes=true",
     "imdb": "https://www.imdb.com/title/tt31378509/",
-    "rating": 7.9
+    "rating": 7.8
   },
   {
     "title": "WERWULF",
@@ -3642,7 +2913,7 @@
     "url": "https://app.formovietickets.com/?id=academytheater&rtn=862660",
     "poster": "https://app.formovietickets.com/schedules/graphics/7EF6480342482E1D23BB8EBEC7924D321D4DC91313EE7BA79CF6332B6FEB511E_200_300_85.jpg",
     "imdb": "https://www.imdb.com/title/tt31378509/",
-    "rating": 7.9
+    "rating": 7.8
   },
   {
     "title": "Dune: Part Three",
@@ -3651,7 +2922,7 @@
     "url": "https://pdx.livingroomtheaters.com/movie/dune-part-three",
     "poster": "https://indy-systems.imgix.net/9hj9px0aken5a9xfy5sy8m5mzcqi?fit=crop&w=400&h=600&fm=jpeg&auto=format,compress",
     "imdb": "https://www.imdb.com/title/tt31378509/",
-    "rating": 7.9
+    "rating": 7.8
   },
   {
     "title": "WERWULF",
@@ -3687,7 +2958,7 @@
     "url": "https://app.formovietickets.com/?id=studioone&rtn=895645",
     "poster": "https://app.formovietickets.com/schedules/graphics/1BCBCF26DE56025F33B742CBD236F386FF72E51085AC934DFD6A12FE5F45FE24_200_300_85.jpg",
     "imdb": "https://www.imdb.com/title/tt31378509/",
-    "rating": 7.9
+    "rating": 7.8
   },
   {
     "title": "Wild Horse Nine",
@@ -3723,7 +2994,7 @@
     "url": "https://app.formovietickets.com/?id=studioone&rtn=895645",
     "poster": "https://app.formovietickets.com/schedules/graphics/1BCBCF26DE56025F33B742CBD236F386FF72E51085AC934DFD6A12FE5F45FE24_200_300_85.jpg",
     "imdb": "https://www.imdb.com/title/tt31378509/",
-    "rating": 7.9
+    "rating": 7.8
   },
   {
     "title": "JUMANJI: OPEN WORLD",
@@ -3786,7 +3057,7 @@
     "url": "https://app.formovietickets.com/?id=academytheater&rtn=862660",
     "poster": "https://app.formovietickets.com/schedules/graphics/7EF6480342482E1D23BB8EBEC7924D321D4DC91313EE7BA79CF6332B6FEB511E_200_300_85.jpg",
     "imdb": "https://www.imdb.com/title/tt31378509/",
-    "rating": 7.9
+    "rating": 7.8
   },
   {
     "title": "Wild Horse Nine",
@@ -3849,7 +3120,7 @@
     "url": "https://www.cinema21.com/movie/dune-part-three",
     "poster": "https://img.vwassets.com/cinema21.com/vertical_9332ffcd-c24b-4ed6-98c5-39f76672d8d2.jpg",
     "imdb": "https://www.imdb.com/title/tt31378509/",
-    "rating": 7.9
+    "rating": 7.8
   },
   {
     "title": "Avengers: Doomsday",
@@ -3867,7 +3138,7 @@
     "url": "https://ticketing.useast.veezi.com/purchase/19792?siteToken=wa27tvhkay8eqf8wswr30vk6xg",
     "poster": "https://ticketing.useast.veezi.com/Media/Poster?siteToken=wa27tvhkay8eqf8wswr30vk6xg&code=0000001656&isHighRes=true",
     "imdb": "https://www.imdb.com/title/tt31378509/",
-    "rating": 7.9
+    "rating": 7.8
   },
   {
     "title": "AVENGERS: DOOMSDAY",
@@ -3894,7 +3165,7 @@
     "url": "https://pdx.livingroomtheaters.com/movie/dune-part-three",
     "poster": "https://indy-systems.imgix.net/9hj9px0aken5a9xfy5sy8m5mzcqi?fit=crop&w=400&h=600&fm=jpeg&auto=format,compress",
     "imdb": "https://www.imdb.com/title/tt31378509/",
-    "rating": 7.9
+    "rating": 7.8
   },
   {
     "title": "DUNE PART THREE",
@@ -3903,7 +3174,7 @@
     "url": "https://app.formovietickets.com/?id=moreland&rtn=697452",
     "poster": "https://app.formovietickets.com/schedules/graphics/1BCBCF26DE56025F33B742CBD236F386FF72E51085AC934DFD6A12FE5F45FE24_200_300_85.jpg",
     "imdb": "https://www.imdb.com/title/tt31378509/",
-    "rating": 7.9
+    "rating": 7.8
   },
   {
     "title": "DUNE PART THREE",
@@ -3912,7 +3183,7 @@
     "url": "https://app.formovietickets.com/?id=studioone&rtn=895645",
     "poster": "https://app.formovietickets.com/schedules/graphics/1BCBCF26DE56025F33B742CBD236F386FF72E51085AC934DFD6A12FE5F45FE24_200_300_85.jpg",
     "imdb": "https://www.imdb.com/title/tt31378509/",
-    "rating": 7.9
+    "rating": 7.8
   },
   {
     "title": "Werwulf",
@@ -4083,7 +3354,7 @@
     "url": "https://app.formovietickets.com/?id=academytheater&rtn=862660",
     "poster": "https://app.formovietickets.com/schedules/graphics/7EF6480342482E1D23BB8EBEC7924D321D4DC91313EE7BA79CF6332B6FEB511E_200_300_85.jpg",
     "imdb": "https://www.imdb.com/title/tt31378509/",
-    "rating": 7.9
+    "rating": 7.8
   },
   {
     "title": "The Big Lebowski",
@@ -4119,7 +3390,7 @@
     "url": "https://www.cinema21.com/movie/dune-part-three",
     "poster": "https://img.vwassets.com/cinema21.com/vertical_9332ffcd-c24b-4ed6-98c5-39f76672d8d2.jpg",
     "imdb": "https://www.imdb.com/title/tt31378509/",
-    "rating": 7.9
+    "rating": 7.8
   },
   {
     "title": "Avengers: Doomsday",
@@ -4164,7 +3435,7 @@
     "url": "https://pdx.livingroomtheaters.com/movie/dune-part-three",
     "poster": "https://indy-systems.imgix.net/9hj9px0aken5a9xfy5sy8m5mzcqi?fit=crop&w=400&h=600&fm=jpeg&auto=format,compress",
     "imdb": "https://www.imdb.com/title/tt31378509/",
-    "rating": 7.9
+    "rating": 7.8
   },
   {
     "title": "DUNE PART THREE",
@@ -4173,7 +3444,7 @@
     "url": "https://app.formovietickets.com/?id=moreland&rtn=697452",
     "poster": "https://app.formovietickets.com/schedules/graphics/1BCBCF26DE56025F33B742CBD236F386FF72E51085AC934DFD6A12FE5F45FE24_200_300_85.jpg",
     "imdb": "https://www.imdb.com/title/tt31378509/",
-    "rating": 7.9
+    "rating": 7.8
   },
   {
     "title": "DUNE PART THREE",
@@ -4182,7 +3453,7 @@
     "url": "https://app.formovietickets.com/?id=studioone&rtn=895645",
     "poster": "https://app.formovietickets.com/schedules/graphics/1BCBCF26DE56025F33B742CBD236F386FF72E51085AC934DFD6A12FE5F45FE24_200_300_85.jpg",
     "imdb": "https://www.imdb.com/title/tt31378509/",
-    "rating": 7.9
+    "rating": 7.8
   },
   {
     "title": "AVENGERS: DOOMSDAY",
@@ -4209,7 +3480,7 @@
     "url": "https://ticketing.useast.veezi.com/purchase/19794?siteToken=wa27tvhkay8eqf8wswr30vk6xg",
     "poster": "https://ticketing.useast.veezi.com/Media/Poster?siteToken=wa27tvhkay8eqf8wswr30vk6xg&code=0000001656&isHighRes=true",
     "imdb": "https://www.imdb.com/title/tt31378509/",
-    "rating": 7.9
+    "rating": 7.8
   },
   {
     "title": "WERWULF in 35mm",
@@ -4254,7 +3525,7 @@
     "url": "https://app.formovietickets.com/?id=studioone&rtn=895645",
     "poster": "https://app.formovietickets.com/schedules/graphics/1BCBCF26DE56025F33B742CBD236F386FF72E51085AC934DFD6A12FE5F45FE24_200_300_85.jpg",
     "imdb": "https://www.imdb.com/title/tt31378509/",
-    "rating": 7.9
+    "rating": 7.8
   },
   {
     "title": "Werwulf",
@@ -4308,7 +3579,7 @@
     "url": "https://app.formovietickets.com/?id=studioone&rtn=895645",
     "poster": "https://app.formovietickets.com/schedules/graphics/1BCBCF26DE56025F33B742CBD236F386FF72E51085AC934DFD6A12FE5F45FE24_200_300_85.jpg",
     "imdb": "https://www.imdb.com/title/tt31378509/",
-    "rating": 7.9
+    "rating": 7.8
   },
   {
     "title": "DUNE: PART 3 in 70mm",
@@ -4371,7 +3642,7 @@
     "url": "https://app.formovietickets.com/?id=academytheater&rtn=862660",
     "poster": "https://app.formovietickets.com/schedules/graphics/7EF6480342482E1D23BB8EBEC7924D321D4DC91313EE7BA79CF6332B6FEB511E_200_300_85.jpg",
     "imdb": "https://www.imdb.com/title/tt31378509/",
-    "rating": 7.9
+    "rating": 7.8
   },
   {
     "title": "Dune: Part Three",
@@ -4380,7 +3651,7 @@
     "url": "https://www.cinema21.com/movie/dune-part-three",
     "poster": "https://img.vwassets.com/cinema21.com/vertical_9332ffcd-c24b-4ed6-98c5-39f76672d8d2.jpg",
     "imdb": "https://www.imdb.com/title/tt31378509/",
-    "rating": 7.9
+    "rating": 7.8
   },
   {
     "title": "WERWULF",
@@ -4434,7 +3705,7 @@
     "url": "https://pdx.livingroomtheaters.com/movie/dune-part-three",
     "poster": "https://indy-systems.imgix.net/9hj9px0aken5a9xfy5sy8m5mzcqi?fit=crop&w=400&h=600&fm=jpeg&auto=format,compress",
     "imdb": "https://www.imdb.com/title/tt31378509/",
-    "rating": 7.9
+    "rating": 7.8
   },
   {
     "title": "DUNE PART THREE",
@@ -4443,7 +3714,7 @@
     "url": "https://app.formovietickets.com/?id=moreland&rtn=697452",
     "poster": "https://app.formovietickets.com/schedules/graphics/1BCBCF26DE56025F33B742CBD236F386FF72E51085AC934DFD6A12FE5F45FE24_200_300_85.jpg",
     "imdb": "https://www.imdb.com/title/tt31378509/",
-    "rating": 7.9
+    "rating": 7.8
   },
   {
     "title": "The Debut",
@@ -4515,7 +3786,7 @@
     "url": "https://app.formovietickets.com/?id=studioone&rtn=895645",
     "poster": "https://app.formovietickets.com/schedules/graphics/1BCBCF26DE56025F33B742CBD236F386FF72E51085AC934DFD6A12FE5F45FE24_200_300_85.jpg",
     "imdb": "https://www.imdb.com/title/tt31378509/",
-    "rating": 7.9
+    "rating": 7.8
   },
   {
     "title": "Avengers: Doomsday",
@@ -4569,7 +3840,7 @@
     "url": "https://ticketing.useast.veezi.com/purchase/19796?siteToken=wa27tvhkay8eqf8wswr30vk6xg",
     "poster": "https://ticketing.useast.veezi.com/Media/Poster?siteToken=wa27tvhkay8eqf8wswr30vk6xg&code=0000001656&isHighRes=true",
     "imdb": "https://www.imdb.com/title/tt31378509/",
-    "rating": 7.9
+    "rating": 7.8
   },
   {
     "title": "AVENGERS: DOOMSDAY",
@@ -4668,7 +3939,7 @@
     "url": "https://www.cinema21.com/movie/dune-part-three",
     "poster": "https://img.vwassets.com/cinema21.com/vertical_9332ffcd-c24b-4ed6-98c5-39f76672d8d2.jpg",
     "imdb": "https://www.imdb.com/title/tt31378509/",
-    "rating": 7.9
+    "rating": 7.8
   },
   {
     "title": "Dune: Part Three",
@@ -4677,7 +3948,7 @@
     "url": "https://pdx.livingroomtheaters.com/movie/dune-part-three",
     "poster": "https://indy-systems.imgix.net/9hj9px0aken5a9xfy5sy8m5mzcqi?fit=crop&w=400&h=600&fm=jpeg&auto=format,compress",
     "imdb": "https://www.imdb.com/title/tt31378509/",
-    "rating": 7.9
+    "rating": 7.8
   },
   {
     "title": "DUNE: PART THREE",
@@ -4686,7 +3957,7 @@
     "url": "https://app.formovietickets.com/?id=academytheater&rtn=862660",
     "poster": "https://app.formovietickets.com/schedules/graphics/7EF6480342482E1D23BB8EBEC7924D321D4DC91313EE7BA79CF6332B6FEB511E_200_300_85.jpg",
     "imdb": "https://www.imdb.com/title/tt31378509/",
-    "rating": 7.9
+    "rating": 7.8
   },
   {
     "title": "AVENGERS: DOOMSDAY",
@@ -4740,7 +4011,7 @@
     "url": "https://app.formovietickets.com/?id=studioone&rtn=895645",
     "poster": "https://app.formovietickets.com/schedules/graphics/1BCBCF26DE56025F33B742CBD236F386FF72E51085AC934DFD6A12FE5F45FE24_200_300_85.jpg",
     "imdb": "https://www.imdb.com/title/tt31378509/",
-    "rating": 7.9
+    "rating": 7.8
   },
   {
     "title": "The Rocky Horror Picture Show with Thom Hilton",
@@ -4758,7 +4029,7 @@
     "url": "https://app.formovietickets.com/?id=studioone&rtn=895645",
     "poster": "https://app.formovietickets.com/schedules/graphics/1BCBCF26DE56025F33B742CBD236F386FF72E51085AC934DFD6A12FE5F45FE24_200_300_85.jpg",
     "imdb": "https://www.imdb.com/title/tt31378509/",
-    "rating": 7.9
+    "rating": 7.8
   },
   {
     "title": "JUMANJI: OPEN WORLD",
@@ -4821,7 +4092,7 @@
     "url": "https://app.formovietickets.com/?id=academytheater&rtn=862660",
     "poster": "https://app.formovietickets.com/schedules/graphics/7EF6480342482E1D23BB8EBEC7924D321D4DC91313EE7BA79CF6332B6FEB511E_200_300_85.jpg",
     "imdb": "https://www.imdb.com/title/tt31378509/",
-    "rating": 7.9
+    "rating": 7.8
   },
   {
     "title": "Wild Horse Nine",
@@ -4902,7 +4173,7 @@
     "url": "https://www.cinema21.com/movie/dune-part-three",
     "poster": "https://img.vwassets.com/cinema21.com/vertical_9332ffcd-c24b-4ed6-98c5-39f76672d8d2.jpg",
     "imdb": "https://www.imdb.com/title/tt31378509/",
-    "rating": 7.9
+    "rating": 7.8
   },
   {
     "title": "Avengers: Doomsday",
@@ -4920,7 +4191,7 @@
     "url": "https://ticketing.useast.veezi.com/purchase/19798?siteToken=wa27tvhkay8eqf8wswr30vk6xg",
     "poster": "https://ticketing.useast.veezi.com/Media/Poster?siteToken=wa27tvhkay8eqf8wswr30vk6xg&code=0000001656&isHighRes=true",
     "imdb": "https://www.imdb.com/title/tt31378509/",
-    "rating": 7.9
+    "rating": 7.8
   },
   {
     "title": "JUMANJI: OPEN WORLD",
@@ -4938,7 +4209,7 @@
     "url": "https://pdx.livingroomtheaters.com/movie/dune-part-three",
     "poster": "https://indy-systems.imgix.net/9hj9px0aken5a9xfy5sy8m5mzcqi?fit=crop&w=400&h=600&fm=jpeg&auto=format,compress",
     "imdb": "https://www.imdb.com/title/tt31378509/",
-    "rating": 7.9
+    "rating": 7.8
   },
   {
     "title": "DUNE PART THREE",
@@ -4947,7 +4218,7 @@
     "url": "https://app.formovietickets.com/?id=moreland&rtn=697452",
     "poster": "https://app.formovietickets.com/schedules/graphics/1BCBCF26DE56025F33B742CBD236F386FF72E51085AC934DFD6A12FE5F45FE24_200_300_85.jpg",
     "imdb": "https://www.imdb.com/title/tt31378509/",
-    "rating": 7.9
+    "rating": 7.8
   },
   {
     "title": "DUNE PART THREE",
@@ -4956,7 +4227,7 @@
     "url": "https://app.formovietickets.com/?id=studioone&rtn=895645",
     "poster": "https://app.formovietickets.com/schedules/graphics/1BCBCF26DE56025F33B742CBD236F386FF72E51085AC934DFD6A12FE5F45FE24_200_300_85.jpg",
     "imdb": "https://www.imdb.com/title/tt31378509/",
-    "rating": 7.9
+    "rating": 7.8
   },
   {
     "title": "Werwulf",
@@ -5181,7 +4452,7 @@
     "url": "https://app.formovietickets.com/?id=academytheater&rtn=862660",
     "poster": "https://app.formovietickets.com/schedules/graphics/7EF6480342482E1D23BB8EBEC7924D321D4DC91313EE7BA79CF6332B6FEB511E_200_300_85.jpg",
     "imdb": "https://www.imdb.com/title/tt31378509/",
-    "rating": 7.9
+    "rating": 7.8
   },
   {
     "title": "Dune: Part Three",
@@ -5190,7 +4461,7 @@
     "url": "https://www.cinema21.com/movie/dune-part-three",
     "poster": "https://img.vwassets.com/cinema21.com/vertical_9332ffcd-c24b-4ed6-98c5-39f76672d8d2.jpg",
     "imdb": "https://www.imdb.com/title/tt31378509/",
-    "rating": 7.9
+    "rating": 7.8
   },
   {
     "title": "Dune: Part Three",
@@ -5199,7 +4470,7 @@
     "url": "https://pdx.livingroomtheaters.com/movie/dune-part-three",
     "poster": "https://indy-systems.imgix.net/9hj9px0aken5a9xfy5sy8m5mzcqi?fit=crop&w=400&h=600&fm=jpeg&auto=format,compress",
     "imdb": "https://www.imdb.com/title/tt31378509/",
-    "rating": 7.9
+    "rating": 7.8
   },
   {
     "title": "DUNE PART THREE",
@@ -5208,7 +4479,7 @@
     "url": "https://app.formovietickets.com/?id=moreland&rtn=697452",
     "poster": "https://app.formovietickets.com/schedules/graphics/1BCBCF26DE56025F33B742CBD236F386FF72E51085AC934DFD6A12FE5F45FE24_200_300_85.jpg",
     "imdb": "https://www.imdb.com/title/tt31378509/",
-    "rating": 7.9
+    "rating": 7.8
   },
   {
     "title": "DUNE PART THREE",
@@ -5217,7 +4488,7 @@
     "url": "https://app.formovietickets.com/?id=studioone&rtn=895645",
     "poster": "https://app.formovietickets.com/schedules/graphics/1BCBCF26DE56025F33B742CBD236F386FF72E51085AC934DFD6A12FE5F45FE24_200_300_85.jpg",
     "imdb": "https://www.imdb.com/title/tt31378509/",
-    "rating": 7.9
+    "rating": 7.8
   },
   {
     "title": "WERWULF",
@@ -5253,7 +4524,7 @@
     "url": "https://ticketing.useast.veezi.com/purchase/19800?siteToken=wa27tvhkay8eqf8wswr30vk6xg",
     "poster": "https://ticketing.useast.veezi.com/Media/Poster?siteToken=wa27tvhkay8eqf8wswr30vk6xg&code=0000001656&isHighRes=true",
     "imdb": "https://www.imdb.com/title/tt31378509/",
-    "rating": 7.9
+    "rating": 7.8
   },
   {
     "title": "AVENGERS: DOOMSDAY",
@@ -5352,7 +4623,7 @@
     "url": "https://app.formovietickets.com/?id=studioone&rtn=895645",
     "poster": "https://app.formovietickets.com/schedules/graphics/1BCBCF26DE56025F33B742CBD236F386FF72E51085AC934DFD6A12FE5F45FE24_200_300_85.jpg",
     "imdb": "https://www.imdb.com/title/tt31378509/",
-    "rating": 7.9
+    "rating": 7.8
   },
   {
     "title": "Melange: A Queer and P.O.C. Variety Show",
@@ -5442,7 +4713,7 @@
     "url": "https://www.cinema21.com/movie/dune-part-three",
     "poster": "https://img.vwassets.com/cinema21.com/vertical_9332ffcd-c24b-4ed6-98c5-39f76672d8d2.jpg",
     "imdb": "https://www.imdb.com/title/tt31378509/",
-    "rating": 7.9
+    "rating": 7.8
   },
   {
     "title": "THE DEBUT",
@@ -5460,7 +4731,7 @@
     "url": "https://pdx.livingroomtheaters.com/movie/dune-part-three",
     "poster": "https://indy-systems.imgix.net/9hj9px0aken5a9xfy5sy8m5mzcqi?fit=crop&w=400&h=600&fm=jpeg&auto=format,compress",
     "imdb": "https://www.imdb.com/title/tt31378509/",
-    "rating": 7.9
+    "rating": 7.8
   },
   {
     "title": "DUNE PART THREE",
@@ -5469,7 +4740,7 @@
     "url": "https://app.formovietickets.com/?id=moreland&rtn=697452",
     "poster": "https://app.formovietickets.com/schedules/graphics/1BCBCF26DE56025F33B742CBD236F386FF72E51085AC934DFD6A12FE5F45FE24_200_300_85.jpg",
     "imdb": "https://www.imdb.com/title/tt31378509/",
-    "rating": 7.9
+    "rating": 7.8
   },
   {
     "title": "DUNE PART THREE",
@@ -5478,7 +4749,7 @@
     "url": "https://app.formovietickets.com/?id=studioone&rtn=895645",
     "poster": "https://app.formovietickets.com/schedules/graphics/1BCBCF26DE56025F33B742CBD236F386FF72E51085AC934DFD6A12FE5F45FE24_200_300_85.jpg",
     "imdb": "https://www.imdb.com/title/tt31378509/",
-    "rating": 7.9
+    "rating": 7.8
   },
   {
     "title": "DUNE: PART THREE",
@@ -5487,7 +4758,7 @@
     "url": "https://app.formovietickets.com/?id=academytheater&rtn=862660",
     "poster": "https://app.formovietickets.com/schedules/graphics/7EF6480342482E1D23BB8EBEC7924D321D4DC91313EE7BA79CF6332B6FEB511E_200_300_85.jpg",
     "imdb": "https://www.imdb.com/title/tt31378509/",
-    "rating": 7.9
+    "rating": 7.8
   },
   {
     "title": "The Debut",
@@ -5604,7 +4875,7 @@
     "url": "https://ticketing.useast.veezi.com/purchase/19802?siteToken=wa27tvhkay8eqf8wswr30vk6xg",
     "poster": "https://ticketing.useast.veezi.com/Media/Poster?siteToken=wa27tvhkay8eqf8wswr30vk6xg&code=0000001656&isHighRes=true",
     "imdb": "https://www.imdb.com/title/tt31378509/",
-    "rating": 7.9
+    "rating": 7.8
   },
   {
     "title": "AVENGERS: DOOMSDAY",
@@ -5667,7 +4938,7 @@
     "url": "https://app.formovietickets.com/?id=studioone&rtn=895645",
     "poster": "https://app.formovietickets.com/schedules/graphics/1BCBCF26DE56025F33B742CBD236F386FF72E51085AC934DFD6A12FE5F45FE24_200_300_85.jpg",
     "imdb": "https://www.imdb.com/title/tt31378509/",
-    "rating": 7.9
+    "rating": 7.8
   },
   {
     "title": "AVENGERS: DOOMSDAY",
@@ -5685,7 +4956,7 @@
     "url": "https://app.formovietickets.com/?id=academytheater&rtn=862660",
     "poster": "https://app.formovietickets.com/schedules/graphics/7EF6480342482E1D23BB8EBEC7924D321D4DC91313EE7BA79CF6332B6FEB511E_200_300_85.jpg",
     "imdb": "https://www.imdb.com/title/tt31378509/",
-    "rating": 7.9
+    "rating": 7.8
   },
   {
     "title": "Wild Horse Nine",
@@ -5757,7 +5028,7 @@
     "url": "https://pdx.livingroomtheaters.com/movie/dune-part-three",
     "poster": "https://indy-systems.imgix.net/9hj9px0aken5a9xfy5sy8m5mzcqi?fit=crop&w=400&h=600&fm=jpeg&auto=format,compress",
     "imdb": "https://www.imdb.com/title/tt31378509/",
-    "rating": 7.9
+    "rating": 7.8
   },
   {
     "title": "DUNE PART THREE",
@@ -5766,7 +5037,7 @@
     "url": "https://app.formovietickets.com/?id=moreland&rtn=697452",
     "poster": "https://app.formovietickets.com/schedules/graphics/1BCBCF26DE56025F33B742CBD236F386FF72E51085AC934DFD6A12FE5F45FE24_200_300_85.jpg",
     "imdb": "https://www.imdb.com/title/tt31378509/",
-    "rating": 7.9
+    "rating": 7.8
   },
   {
     "title": "DUNE PART THREE",
@@ -5775,7 +5046,7 @@
     "url": "https://app.formovietickets.com/?id=studioone&rtn=895645",
     "poster": "https://app.formovietickets.com/schedules/graphics/1BCBCF26DE56025F33B742CBD236F386FF72E51085AC934DFD6A12FE5F45FE24_200_300_85.jpg",
     "imdb": "https://www.imdb.com/title/tt31378509/",
-    "rating": 7.9
+    "rating": 7.8
   },
   {
     "title": "WERWULF",
@@ -5883,7 +5154,7 @@
     "url": "https://app.formovietickets.com/?id=academytheater&rtn=862660",
     "poster": "https://app.formovietickets.com/schedules/graphics/7EF6480342482E1D23BB8EBEC7924D321D4DC91313EE7BA79CF6332B6FEB511E_200_300_85.jpg",
     "imdb": "https://www.imdb.com/title/tt31378509/",
-    "rating": 7.9
+    "rating": 7.8
   },
   {
     "title": "Dune: Part Three",
@@ -5892,7 +5163,7 @@
     "url": "https://www.cinema21.com/movie/dune-part-three",
     "poster": "https://img.vwassets.com/cinema21.com/vertical_9332ffcd-c24b-4ed6-98c5-39f76672d8d2.jpg",
     "imdb": "https://www.imdb.com/title/tt31378509/",
-    "rating": 7.9
+    "rating": 7.8
   },
   {
     "title": "Your Mother Your Mother Your Mother",
@@ -5910,7 +5181,7 @@
     "url": "https://pdx.livingroomtheaters.com/movie/dune-part-three",
     "poster": "https://indy-systems.imgix.net/9hj9px0aken5a9xfy5sy8m5mzcqi?fit=crop&w=400&h=600&fm=jpeg&auto=format,compress",
     "imdb": "https://www.imdb.com/title/tt31378509/",
-    "rating": 7.9
+    "rating": 7.8
   },
   {
     "title": "DUNE PART THREE",
@@ -5919,7 +5190,7 @@
     "url": "https://app.formovietickets.com/?id=moreland&rtn=697452",
     "poster": "https://app.formovietickets.com/schedules/graphics/1BCBCF26DE56025F33B742CBD236F386FF72E51085AC934DFD6A12FE5F45FE24_200_300_85.jpg",
     "imdb": "https://www.imdb.com/title/tt31378509/",
-    "rating": 7.9
+    "rating": 7.8
   },
   {
     "title": "DUNE PART THREE",
@@ -5928,7 +5199,7 @@
     "url": "https://app.formovietickets.com/?id=studioone&rtn=895645",
     "poster": "https://app.formovietickets.com/schedules/graphics/1BCBCF26DE56025F33B742CBD236F386FF72E51085AC934DFD6A12FE5F45FE24_200_300_85.jpg",
     "imdb": "https://www.imdb.com/title/tt31378509/",
-    "rating": 7.9
+    "rating": 7.8
   },
   {
     "title": "WERWULF",
@@ -5964,7 +5235,7 @@
     "url": "https://ticketing.useast.veezi.com/purchase/19920?siteToken=wa27tvhkay8eqf8wswr30vk6xg",
     "poster": "https://ticketing.useast.veezi.com/Media/Poster?siteToken=wa27tvhkay8eqf8wswr30vk6xg&code=0000001656&isHighRes=true",
     "imdb": "https://www.imdb.com/title/tt31378509/",
-    "rating": 7.9
+    "rating": 7.8
   },
   {
     "title": "The Debut",
@@ -6045,7 +5316,7 @@
     "url": "https://app.formovietickets.com/?id=studioone&rtn=895645",
     "poster": "https://app.formovietickets.com/schedules/graphics/1BCBCF26DE56025F33B742CBD236F386FF72E51085AC934DFD6A12FE5F45FE24_200_300_85.jpg",
     "imdb": "https://www.imdb.com/title/tt31378509/",
-    "rating": 7.9
+    "rating": 7.8
   },
   {
     "title": "Severin Presents \u2013 VIY",
@@ -6135,7 +5406,7 @@
     "url": "https://www.cinema21.com/movie/dune-part-three",
     "poster": "https://img.vwassets.com/cinema21.com/vertical_9332ffcd-c24b-4ed6-98c5-39f76672d8d2.jpg",
     "imdb": "https://www.imdb.com/title/tt31378509/",
-    "rating": 7.9
+    "rating": 7.8
   },
   {
     "title": "THE DEBUT",
@@ -6153,7 +5424,7 @@
     "url": "https://pdx.livingroomtheaters.com/movie/dune-part-three",
     "poster": "https://indy-systems.imgix.net/9hj9px0aken5a9xfy5sy8m5mzcqi?fit=crop&w=400&h=600&fm=jpeg&auto=format,compress",
     "imdb": "https://www.imdb.com/title/tt31378509/",
-    "rating": 7.9
+    "rating": 7.8
   },
   {
     "title": "DUNE PART THREE",
@@ -6162,7 +5433,7 @@
     "url": "https://app.formovietickets.com/?id=moreland&rtn=697452",
     "poster": "https://app.formovietickets.com/schedules/graphics/1BCBCF26DE56025F33B742CBD236F386FF72E51085AC934DFD6A12FE5F45FE24_200_300_85.jpg",
     "imdb": "https://www.imdb.com/title/tt31378509/",
-    "rating": 7.9
+    "rating": 7.8
   },
   {
     "title": "DUNE: PART THREE",
@@ -6171,7 +5442,7 @@
     "url": "https://app.formovietickets.com/?id=academytheater&rtn=862660",
     "poster": "https://app.formovietickets.com/schedules/graphics/7EF6480342482E1D23BB8EBEC7924D321D4DC91313EE7BA79CF6332B6FEB511E_200_300_85.jpg",
     "imdb": "https://www.imdb.com/title/tt31378509/",
-    "rating": 7.9
+    "rating": 7.8
   },
   {
     "title": "The Debut",
@@ -6216,7 +5487,7 @@
     "url": "https://app.formovietickets.com/?id=studioone&rtn=895645",
     "poster": "https://app.formovietickets.com/schedules/graphics/1BCBCF26DE56025F33B742CBD236F386FF72E51085AC934DFD6A12FE5F45FE24_200_300_85.jpg",
     "imdb": "https://www.imdb.com/title/tt31378509/",
-    "rating": 7.9
+    "rating": 7.8
   },
   {
     "title": "WERWULF",
@@ -6288,7 +5559,7 @@
     "url": "https://ticketing.useast.veezi.com/purchase/19922?siteToken=wa27tvhkay8eqf8wswr30vk6xg",
     "poster": "https://ticketing.useast.veezi.com/Media/Poster?siteToken=wa27tvhkay8eqf8wswr30vk6xg&code=0000001656&isHighRes=true",
     "imdb": "https://www.imdb.com/title/tt31378509/",
-    "rating": 7.9
+    "rating": 7.8
   },
   {
     "title": "Severin Presents \u2013 VIY",
@@ -6324,7 +5595,7 @@
     "url": "https://app.formovietickets.com/?id=studioone&rtn=895645",
     "poster": "https://app.formovietickets.com/schedules/graphics/1BCBCF26DE56025F33B742CBD236F386FF72E51085AC934DFD6A12FE5F45FE24_200_300_85.jpg",
     "imdb": "https://www.imdb.com/title/tt31378509/",
-    "rating": 7.9
+    "rating": 7.8
   },
   {
     "title": "WERWULF",
@@ -6351,7 +5622,7 @@
     "url": "https://app.formovietickets.com/?id=academytheater&rtn=862660",
     "poster": "https://app.formovietickets.com/schedules/graphics/7EF6480342482E1D23BB8EBEC7924D321D4DC91313EE7BA79CF6332B6FEB511E_200_300_85.jpg",
     "imdb": "https://www.imdb.com/title/tt31378509/",
-    "rating": 7.9
+    "rating": 7.8
   },
   {
     "title": "Wild Horse Nine",
@@ -6423,7 +5694,7 @@
     "url": "https://pdx.livingroomtheaters.com/movie/dune-part-three",
     "poster": "https://indy-systems.imgix.net/9hj9px0aken5a9xfy5sy8m5mzcqi?fit=crop&w=400&h=600&fm=jpeg&auto=format,compress",
     "imdb": "https://www.imdb.com/title/tt31378509/",
-    "rating": 7.9
+    "rating": 7.8
   },
   {
     "title": "DUNE PART THREE",
@@ -6432,7 +5703,7 @@
     "url": "https://app.formovietickets.com/?id=moreland&rtn=697452",
     "poster": "https://app.formovietickets.com/schedules/graphics/1BCBCF26DE56025F33B742CBD236F386FF72E51085AC934DFD6A12FE5F45FE24_200_300_85.jpg",
     "imdb": "https://www.imdb.com/title/tt31378509/",
-    "rating": 7.9
+    "rating": 7.8
   },
   {
     "title": "DUNE PART THREE",
@@ -6441,7 +5712,7 @@
     "url": "https://app.formovietickets.com/?id=studioone&rtn=895645",
     "poster": "https://app.formovietickets.com/schedules/graphics/1BCBCF26DE56025F33B742CBD236F386FF72E51085AC934DFD6A12FE5F45FE24_200_300_85.jpg",
     "imdb": "https://www.imdb.com/title/tt31378509/",
-    "rating": 7.9
+    "rating": 7.8
   },
   {
     "title": "WERWULF",
@@ -6558,7 +5829,7 @@
     "url": "https://app.formovietickets.com/?id=academytheater&rtn=862660",
     "poster": "https://app.formovietickets.com/schedules/graphics/7EF6480342482E1D23BB8EBEC7924D321D4DC91313EE7BA79CF6332B6FEB511E_200_300_85.jpg",
     "imdb": "https://www.imdb.com/title/tt31378509/",
-    "rating": 7.9
+    "rating": 7.8
   },
   {
     "title": "Dune: Part Three",
@@ -6567,7 +5838,7 @@
     "url": "https://www.cinema21.com/movie/dune-part-three",
     "poster": "https://img.vwassets.com/cinema21.com/vertical_9332ffcd-c24b-4ed6-98c5-39f76672d8d2.jpg",
     "imdb": "https://www.imdb.com/title/tt31378509/",
-    "rating": 7.9
+    "rating": 7.8
   },
   {
     "title": "Dune: Part Three",
@@ -6576,7 +5847,7 @@
     "url": "https://pdx.livingroomtheaters.com/movie/dune-part-three",
     "poster": "https://indy-systems.imgix.net/9hj9px0aken5a9xfy5sy8m5mzcqi?fit=crop&w=400&h=600&fm=jpeg&auto=format,compress",
     "imdb": "https://www.imdb.com/title/tt31378509/",
-    "rating": 7.9
+    "rating": 7.8
   },
   {
     "title": "DUNE PART THREE",
@@ -6585,7 +5856,7 @@
     "url": "https://app.formovietickets.com/?id=moreland&rtn=697452",
     "poster": "https://app.formovietickets.com/schedules/graphics/1BCBCF26DE56025F33B742CBD236F386FF72E51085AC934DFD6A12FE5F45FE24_200_300_85.jpg",
     "imdb": "https://www.imdb.com/title/tt31378509/",
-    "rating": 7.9
+    "rating": 7.8
   },
   {
     "title": "DUNE PART THREE",
@@ -6594,7 +5865,7 @@
     "url": "https://app.formovietickets.com/?id=studioone&rtn=895645",
     "poster": "https://app.formovietickets.com/schedules/graphics/1BCBCF26DE56025F33B742CBD236F386FF72E51085AC934DFD6A12FE5F45FE24_200_300_85.jpg",
     "imdb": "https://www.imdb.com/title/tt31378509/",
-    "rating": 7.9
+    "rating": 7.8
   },
   {
     "title": "WERWULF",
@@ -6630,7 +5901,7 @@
     "url": "https://ticketing.useast.veezi.com/purchase/19924?siteToken=wa27tvhkay8eqf8wswr30vk6xg",
     "poster": "https://ticketing.useast.veezi.com/Media/Poster?siteToken=wa27tvhkay8eqf8wswr30vk6xg&code=0000001656&isHighRes=true",
     "imdb": "https://www.imdb.com/title/tt31378509/",
-    "rating": 7.9
+    "rating": 7.8
   },
   {
     "title": "The Debut",
@@ -6720,7 +5991,7 @@
     "url": "https://app.formovietickets.com/?id=studioone&rtn=895645",
     "poster": "https://app.formovietickets.com/schedules/graphics/1BCBCF26DE56025F33B742CBD236F386FF72E51085AC934DFD6A12FE5F45FE24_200_300_85.jpg",
     "imdb": "https://www.imdb.com/title/tt31378509/",
-    "rating": 7.9
+    "rating": 7.8
   },
   {
     "title": "DUNE: PART 3 in 70mm",
@@ -6801,7 +6072,7 @@
     "url": "https://www.cinema21.com/movie/dune-part-three",
     "poster": "https://img.vwassets.com/cinema21.com/vertical_9332ffcd-c24b-4ed6-98c5-39f76672d8d2.jpg",
     "imdb": "https://www.imdb.com/title/tt31378509/",
-    "rating": 7.9
+    "rating": 7.8
   },
   {
     "title": "THE DEBUT",
@@ -6819,7 +6090,7 @@
     "url": "https://pdx.livingroomtheaters.com/movie/dune-part-three",
     "poster": "https://indy-systems.imgix.net/9hj9px0aken5a9xfy5sy8m5mzcqi?fit=crop&w=400&h=600&fm=jpeg&auto=format,compress",
     "imdb": "https://www.imdb.com/title/tt31378509/",
-    "rating": 7.9
+    "rating": 7.8
   },
   {
     "title": "DUNE PART THREE",
@@ -6828,7 +6099,7 @@
     "url": "https://app.formovietickets.com/?id=moreland&rtn=697452",
     "poster": "https://app.formovietickets.com/schedules/graphics/1BCBCF26DE56025F33B742CBD236F386FF72E51085AC934DFD6A12FE5F45FE24_200_300_85.jpg",
     "imdb": "https://www.imdb.com/title/tt31378509/",
-    "rating": 7.9
+    "rating": 7.8
   },
   {
     "title": "DUNE: PART THREE",
@@ -6837,7 +6108,7 @@
     "url": "https://app.formovietickets.com/?id=academytheater&rtn=862660",
     "poster": "https://app.formovietickets.com/schedules/graphics/7EF6480342482E1D23BB8EBEC7924D321D4DC91313EE7BA79CF6332B6FEB511E_200_300_85.jpg",
     "imdb": "https://www.imdb.com/title/tt31378509/",
-    "rating": 7.9
+    "rating": 7.8
   },
   {
     "title": "The Debut",
@@ -6882,7 +6153,7 @@
     "url": "https://app.formovietickets.com/?id=studioone&rtn=895645",
     "poster": "https://app.formovietickets.com/schedules/graphics/1BCBCF26DE56025F33B742CBD236F386FF72E51085AC934DFD6A12FE5F45FE24_200_300_85.jpg",
     "imdb": "https://www.imdb.com/title/tt31378509/",
-    "rating": 7.9
+    "rating": 7.8
   },
   {
     "title": "WERWULF",
@@ -6954,7 +6225,7 @@
     "url": "https://ticketing.useast.veezi.com/purchase/19926?siteToken=wa27tvhkay8eqf8wswr30vk6xg",
     "poster": "https://ticketing.useast.veezi.com/Media/Poster?siteToken=wa27tvhkay8eqf8wswr30vk6xg&code=0000001656&isHighRes=true",
     "imdb": "https://www.imdb.com/title/tt31378509/",
-    "rating": 7.9
+    "rating": 7.8
   },
   {
     "title": "AVENGERS: DOOMSDAY",
@@ -6981,7 +6252,7 @@
     "url": "https://app.formovietickets.com/?id=studioone&rtn=895645",
     "poster": "https://app.formovietickets.com/schedules/graphics/1BCBCF26DE56025F33B742CBD236F386FF72E51085AC934DFD6A12FE5F45FE24_200_300_85.jpg",
     "imdb": "https://www.imdb.com/title/tt31378509/",
-    "rating": 7.9
+    "rating": 7.8
   },
   {
     "title": "WERWULF",
@@ -7008,7 +6279,7 @@
     "url": "https://app.formovietickets.com/?id=academytheater&rtn=862660",
     "poster": "https://app.formovietickets.com/schedules/graphics/7EF6480342482E1D23BB8EBEC7924D321D4DC91313EE7BA79CF6332B6FEB511E_200_300_85.jpg",
     "imdb": "https://www.imdb.com/title/tt31378509/",
-    "rating": 7.9
+    "rating": 7.8
   },
   {
     "title": "Wild Horse Nine",
@@ -7080,7 +6351,7 @@
     "url": "https://pdx.livingroomtheaters.com/movie/dune-part-three",
     "poster": "https://indy-systems.imgix.net/9hj9px0aken5a9xfy5sy8m5mzcqi?fit=crop&w=400&h=600&fm=jpeg&auto=format,compress",
     "imdb": "https://www.imdb.com/title/tt31378509/",
-    "rating": 7.9
+    "rating": 7.8
   },
   {
     "title": "DUNE PART THREE",
@@ -7089,7 +6360,7 @@
     "url": "https://app.formovietickets.com/?id=moreland&rtn=697452",
     "poster": "https://app.formovietickets.com/schedules/graphics/1BCBCF26DE56025F33B742CBD236F386FF72E51085AC934DFD6A12FE5F45FE24_200_300_85.jpg",
     "imdb": "https://www.imdb.com/title/tt31378509/",
-    "rating": 7.9
+    "rating": 7.8
   },
   {
     "title": "DUNE PART THREE",
@@ -7098,7 +6369,7 @@
     "url": "https://app.formovietickets.com/?id=studioone&rtn=895645",
     "poster": "https://app.formovietickets.com/schedules/graphics/1BCBCF26DE56025F33B742CBD236F386FF72E51085AC934DFD6A12FE5F45FE24_200_300_85.jpg",
     "imdb": "https://www.imdb.com/title/tt31378509/",
-    "rating": 7.9
+    "rating": 7.8
   },
   {
     "title": "WERWULF OC",
@@ -7224,7 +6495,7 @@
     "url": "https://app.formovietickets.com/?id=academytheater&rtn=862660",
     "poster": "https://app.formovietickets.com/schedules/graphics/7EF6480342482E1D23BB8EBEC7924D321D4DC91313EE7BA79CF6332B6FEB511E_200_300_85.jpg",
     "imdb": "https://www.imdb.com/title/tt31378509/",
-    "rating": 7.9
+    "rating": 7.8
   },
   {
     "title": "Dune: Part Three",
@@ -7233,7 +6504,7 @@
     "url": "https://www.cinema21.com/movie/dune-part-three",
     "poster": "https://img.vwassets.com/cinema21.com/vertical_9332ffcd-c24b-4ed6-98c5-39f76672d8d2.jpg",
     "imdb": "https://www.imdb.com/title/tt31378509/",
-    "rating": 7.9
+    "rating": 7.8
   },
   {
     "title": "Dune: Part Three",
@@ -7242,7 +6513,7 @@
     "url": "https://pdx.livingroomtheaters.com/movie/dune-part-three",
     "poster": "https://indy-systems.imgix.net/9hj9px0aken5a9xfy5sy8m5mzcqi?fit=crop&w=400&h=600&fm=jpeg&auto=format,compress",
     "imdb": "https://www.imdb.com/title/tt31378509/",
-    "rating": 7.9
+    "rating": 7.8
   },
   {
     "title": "DUNE PART THREE",
@@ -7251,7 +6522,7 @@
     "url": "https://app.formovietickets.com/?id=moreland&rtn=697452",
     "poster": "https://app.formovietickets.com/schedules/graphics/1BCBCF26DE56025F33B742CBD236F386FF72E51085AC934DFD6A12FE5F45FE24_200_300_85.jpg",
     "imdb": "https://www.imdb.com/title/tt31378509/",
-    "rating": 7.9
+    "rating": 7.8
   },
   {
     "title": "DUNE PART THREE",
@@ -7260,7 +6531,7 @@
     "url": "https://app.formovietickets.com/?id=studioone&rtn=895645",
     "poster": "https://app.formovietickets.com/schedules/graphics/1BCBCF26DE56025F33B742CBD236F386FF72E51085AC934DFD6A12FE5F45FE24_200_300_85.jpg",
     "imdb": "https://www.imdb.com/title/tt31378509/",
-    "rating": 7.9
+    "rating": 7.8
   },
   {
     "title": "WERWULF",
@@ -7296,7 +6567,7 @@
     "url": "https://ticketing.useast.veezi.com/purchase/19928?siteToken=wa27tvhkay8eqf8wswr30vk6xg",
     "poster": "https://ticketing.useast.veezi.com/Media/Poster?siteToken=wa27tvhkay8eqf8wswr30vk6xg&code=0000001656&isHighRes=true",
     "imdb": "https://www.imdb.com/title/tt31378509/",
-    "rating": 7.9
+    "rating": 7.8
   },
   {
     "title": "The Debut",
@@ -7386,7 +6657,7 @@
     "url": "https://app.formovietickets.com/?id=studioone&rtn=895645",
     "poster": "https://app.formovietickets.com/schedules/graphics/1BCBCF26DE56025F33B742CBD236F386FF72E51085AC934DFD6A12FE5F45FE24_200_300_85.jpg",
     "imdb": "https://www.imdb.com/title/tt31378509/",
-    "rating": 7.9
+    "rating": 7.8
   },
   {
     "title": "DUNE: PART 3 in 70mm",
@@ -7476,7 +6747,7 @@
     "url": "https://www.cinema21.com/movie/dune-part-three",
     "poster": "https://img.vwassets.com/cinema21.com/vertical_9332ffcd-c24b-4ed6-98c5-39f76672d8d2.jpg",
     "imdb": "https://www.imdb.com/title/tt31378509/",
-    "rating": 7.9
+    "rating": 7.8
   },
   {
     "title": "THE DEBUT (OPEN CAPTION)",
@@ -7494,7 +6765,7 @@
     "url": "https://pdx.livingroomtheaters.com/movie/dune-part-three",
     "poster": "https://indy-systems.imgix.net/9hj9px0aken5a9xfy5sy8m5mzcqi?fit=crop&w=400&h=600&fm=jpeg&auto=format,compress",
     "imdb": "https://www.imdb.com/title/tt31378509/",
-    "rating": 7.9
+    "rating": 7.8
   },
   {
     "title": "DUNE PART THREE",
@@ -7503,7 +6774,7 @@
     "url": "https://app.formovietickets.com/?id=moreland&rtn=697452",
     "poster": "https://app.formovietickets.com/schedules/graphics/1BCBCF26DE56025F33B742CBD236F386FF72E51085AC934DFD6A12FE5F45FE24_200_300_85.jpg",
     "imdb": "https://www.imdb.com/title/tt31378509/",
-    "rating": 7.9
+    "rating": 7.8
   },
   {
     "title": "DUNE: PART THREE",
@@ -7512,7 +6783,7 @@
     "url": "https://app.formovietickets.com/?id=academytheater&rtn=862660",
     "poster": "https://app.formovietickets.com/schedules/graphics/7EF6480342482E1D23BB8EBEC7924D321D4DC91313EE7BA79CF6332B6FEB511E_200_300_85.jpg",
     "imdb": "https://www.imdb.com/title/tt31378509/",
-    "rating": 7.9
+    "rating": 7.8
   },
   {
     "title": "The Debut",
@@ -7557,7 +6828,7 @@
     "url": "https://app.formovietickets.com/?id=studioone&rtn=895645",
     "poster": "https://app.formovietickets.com/schedules/graphics/1BCBCF26DE56025F33B742CBD236F386FF72E51085AC934DFD6A12FE5F45FE24_200_300_85.jpg",
     "imdb": "https://www.imdb.com/title/tt31378509/",
-    "rating": 7.9
+    "rating": 7.8
   },
   {
     "title": "WERWULF",
@@ -7629,7 +6900,7 @@
     "url": "https://ticketing.useast.veezi.com/purchase/19930?siteToken=wa27tvhkay8eqf8wswr30vk6xg",
     "poster": "https://ticketing.useast.veezi.com/Media/Poster?siteToken=wa27tvhkay8eqf8wswr30vk6xg&code=0000001656&isHighRes=true",
     "imdb": "https://www.imdb.com/title/tt31378509/",
-    "rating": 7.9
+    "rating": 7.8
   },
   {
     "title": "AVENGERS: DOOMSDAY",
@@ -7656,7 +6927,7 @@
     "url": "https://app.formovietickets.com/?id=studioone&rtn=895645",
     "poster": "https://app.formovietickets.com/schedules/graphics/1BCBCF26DE56025F33B742CBD236F386FF72E51085AC934DFD6A12FE5F45FE24_200_300_85.jpg",
     "imdb": "https://www.imdb.com/title/tt31378509/",
-    "rating": 7.9
+    "rating": 7.8
   },
   {
     "title": "WERWULF",
@@ -7683,7 +6954,7 @@
     "url": "https://app.formovietickets.com/?id=academytheater&rtn=862660",
     "poster": "https://app.formovietickets.com/schedules/graphics/7EF6480342482E1D23BB8EBEC7924D321D4DC91313EE7BA79CF6332B6FEB511E_200_300_85.jpg",
     "imdb": "https://www.imdb.com/title/tt31378509/",
-    "rating": 7.9
+    "rating": 7.8
   },
   {
     "title": "Wild Horse Nine",
@@ -7693,6 +6964,15 @@
     "poster": "https://indy-systems.imgix.net/wsf7pzfjcfanco8l29kc2olpv2i5?fit=crop&w=400&h=600&fm=jpeg&auto=format,compress",
     "imdb": "https://www.imdb.com/title/tt15799564/",
     "rating": 8.1
+  },
+  {
+    "title": "Avengers: Doomsday",
+    "start": "2026-12-31T11:30:00-08:00",
+    "theater": "St. Johns Cinema",
+    "url": "https://ticketing.useast.veezi.com/purchase/19955?siteToken=wa27tvhkay8eqf8wswr30vk6xg",
+    "poster": "https://ticketing.useast.veezi.com/Media/Poster?siteToken=wa27tvhkay8eqf8wswr30vk6xg&code=0000001664&isHighRes=true",
+    "imdb": "https://www.imdb.com/title/tt21357150/",
+    "rating": 6.8
   },
   {
     "title": "WERWULF",
@@ -7737,7 +7017,7 @@
     "url": "https://www.cinema21.com/movie/dune-part-three",
     "poster": "https://img.vwassets.com/cinema21.com/vertical_9332ffcd-c24b-4ed6-98c5-39f76672d8d2.jpg",
     "imdb": "https://www.imdb.com/title/tt31378509/",
-    "rating": 7.9
+    "rating": 7.8
   },
   {
     "title": "Avengers: Doomsday",
@@ -7747,6 +7027,15 @@
     "poster": "https://indy-systems.imgix.net/giczpa8981ad7cw73ekbrviy7n55?fit=crop&w=400&h=600&fm=jpeg&auto=format,compress",
     "imdb": "https://www.imdb.com/title/tt21357150/",
     "rating": 6.8
+  },
+  {
+    "title": "Dune: Part Three",
+    "start": "2026-12-31T12:00:00-08:00",
+    "theater": "St. Johns Cinema",
+    "url": "https://ticketing.useast.veezi.com/purchase/19956?siteToken=wa27tvhkay8eqf8wswr30vk6xg",
+    "poster": "https://ticketing.useast.veezi.com/Media/Poster?siteToken=wa27tvhkay8eqf8wswr30vk6xg&code=0000001656&isHighRes=true",
+    "imdb": "https://www.imdb.com/title/tt31378509/",
+    "rating": 7.8
   },
   {
     "title": "JUMANJI: OPEN WORLD",
@@ -7773,7 +7062,7 @@
     "url": "https://pdx.livingroomtheaters.com/movie/dune-part-three",
     "poster": "https://indy-systems.imgix.net/9hj9px0aken5a9xfy5sy8m5mzcqi?fit=crop&w=400&h=600&fm=jpeg&auto=format,compress",
     "imdb": "https://www.imdb.com/title/tt31378509/",
-    "rating": 7.9
+    "rating": 7.8
   },
   {
     "title": "DUNE PART THREE",
@@ -7782,7 +7071,7 @@
     "url": "https://app.formovietickets.com/?id=moreland&rtn=697452",
     "poster": "https://app.formovietickets.com/schedules/graphics/1BCBCF26DE56025F33B742CBD236F386FF72E51085AC934DFD6A12FE5F45FE24_200_300_85.jpg",
     "imdb": "https://www.imdb.com/title/tt31378509/",
-    "rating": 7.9
+    "rating": 7.8
   },
   {
     "title": "DUNE PART THREE",
@@ -7791,7 +7080,7 @@
     "url": "https://app.formovietickets.com/?id=studioone&rtn=895645",
     "poster": "https://app.formovietickets.com/schedules/graphics/1BCBCF26DE56025F33B742CBD236F386FF72E51085AC934DFD6A12FE5F45FE24_200_300_85.jpg",
     "imdb": "https://www.imdb.com/title/tt31378509/",
-    "rating": 7.9
+    "rating": 7.8
   },
   {
     "title": "The Debut",
@@ -7908,7 +7197,7 @@
     "url": "https://www.cinema21.com/movie/dune-part-three",
     "poster": "https://img.vwassets.com/cinema21.com/vertical_9332ffcd-c24b-4ed6-98c5-39f76672d8d2.jpg",
     "imdb": "https://www.imdb.com/title/tt31378509/",
-    "rating": 7.9
+    "rating": 7.8
   },
   {
     "title": "Avengers: Doomsday",
@@ -7916,6 +7205,15 @@
     "theater": "Living Room Theaters",
     "url": "https://pdx.livingroomtheaters.com/movie/avengers-doomsday",
     "poster": "https://indy-systems.imgix.net/giczpa8981ad7cw73ekbrviy7n55?fit=crop&w=400&h=600&fm=jpeg&auto=format,compress",
+    "imdb": "https://www.imdb.com/title/tt21357150/",
+    "rating": 6.8
+  },
+  {
+    "title": "Avengers: Doomsday",
+    "start": "2026-12-31T15:15:00-08:00",
+    "theater": "St. Johns Cinema",
+    "url": "https://ticketing.useast.veezi.com/purchase/19957?siteToken=wa27tvhkay8eqf8wswr30vk6xg",
+    "poster": "https://ticketing.useast.veezi.com/Media/Poster?siteToken=wa27tvhkay8eqf8wswr30vk6xg&code=0000001664&isHighRes=true",
     "imdb": "https://www.imdb.com/title/tt21357150/",
     "rating": 6.8
   },
@@ -7935,7 +7233,7 @@
     "url": "https://app.formovietickets.com/?id=academytheater&rtn=862660",
     "poster": "https://app.formovietickets.com/schedules/graphics/7EF6480342482E1D23BB8EBEC7924D321D4DC91313EE7BA79CF6332B6FEB511E_200_300_85.jpg",
     "imdb": "https://www.imdb.com/title/tt31378509/",
-    "rating": 7.9
+    "rating": 7.8
   },
   {
     "title": "Werwulf",
@@ -7953,7 +7251,7 @@
     "url": "https://pdx.livingroomtheaters.com/movie/dune-part-three",
     "poster": "https://indy-systems.imgix.net/9hj9px0aken5a9xfy5sy8m5mzcqi?fit=crop&w=400&h=600&fm=jpeg&auto=format,compress",
     "imdb": "https://www.imdb.com/title/tt31378509/",
-    "rating": 7.9
+    "rating": 7.8
   },
   {
     "title": "DUNE PART THREE",
@@ -7962,7 +7260,7 @@
     "url": "https://app.formovietickets.com/?id=moreland&rtn=697452",
     "poster": "https://app.formovietickets.com/schedules/graphics/1BCBCF26DE56025F33B742CBD236F386FF72E51085AC934DFD6A12FE5F45FE24_200_300_85.jpg",
     "imdb": "https://www.imdb.com/title/tt31378509/",
-    "rating": 7.9
+    "rating": 7.8
   },
   {
     "title": "DUNE PART THREE",
@@ -7971,7 +7269,7 @@
     "url": "https://app.formovietickets.com/?id=studioone&rtn=895645",
     "poster": "https://app.formovietickets.com/schedules/graphics/1BCBCF26DE56025F33B742CBD236F386FF72E51085AC934DFD6A12FE5F45FE24_200_300_85.jpg",
     "imdb": "https://www.imdb.com/title/tt31378509/",
-    "rating": 7.9
+    "rating": 7.8
   },
   {
     "title": "WERWULF",
@@ -7999,6 +7297,15 @@
     "poster": "https://app.formovietickets.com/schedules/graphics/F69866D03AD3227F2CCDC26197494A94DA0CC76EF16DAB6A201AB374643E3797_200_300_85.jpg",
     "imdb": "https://www.imdb.com/title/tt35514120/",
     "rating": null
+  },
+  {
+    "title": "Dune: Part Three",
+    "start": "2026-12-31T15:45:00-08:00",
+    "theater": "St. Johns Cinema",
+    "url": "https://ticketing.useast.veezi.com/purchase/19958?siteToken=wa27tvhkay8eqf8wswr30vk6xg",
+    "poster": "https://ticketing.useast.veezi.com/Media/Poster?siteToken=wa27tvhkay8eqf8wswr30vk6xg&code=0000001656&isHighRes=true",
+    "imdb": "https://www.imdb.com/title/tt31378509/",
+    "rating": 7.8
   },
   {
     "title": "WERWULF in 35mm",
@@ -8070,7 +7377,7 @@
     "url": "https://app.formovietickets.com/?id=studioone&rtn=895645",
     "poster": "https://app.formovietickets.com/schedules/graphics/1BCBCF26DE56025F33B742CBD236F386FF72E51085AC934DFD6A12FE5F45FE24_200_300_85.jpg",
     "imdb": "https://www.imdb.com/title/tt31378509/",
-    "rating": 7.9
+    "rating": 7.8
   },
   {
     "title": "DUNE: PART 3 in 70mm",
@@ -8160,7 +7467,7 @@
     "url": "https://pdx.livingroomtheaters.com/movie/dune-part-three",
     "poster": "https://indy-systems.imgix.net/9hj9px0aken5a9xfy5sy8m5mzcqi?fit=crop&w=400&h=600&fm=jpeg&auto=format,compress",
     "imdb": "https://www.imdb.com/title/tt31378509/",
-    "rating": 7.9
+    "rating": 7.8
   },
   {
     "title": "DUNE PART THREE",
@@ -8169,7 +7476,7 @@
     "url": "https://app.formovietickets.com/?id=moreland&rtn=697452",
     "poster": "https://app.formovietickets.com/schedules/graphics/1BCBCF26DE56025F33B742CBD236F386FF72E51085AC934DFD6A12FE5F45FE24_200_300_85.jpg",
     "imdb": "https://www.imdb.com/title/tt31378509/",
-    "rating": 7.9
+    "rating": 7.8
   },
   {
     "title": "DUNE: PART THREE",
@@ -8178,7 +7485,7 @@
     "url": "https://app.formovietickets.com/?id=academytheater&rtn=862660",
     "poster": "https://app.formovietickets.com/schedules/graphics/7EF6480342482E1D23BB8EBEC7924D321D4DC91313EE7BA79CF6332B6FEB511E_200_300_85.jpg",
     "imdb": "https://www.imdb.com/title/tt31378509/",
-    "rating": 7.9
+    "rating": 7.8
   },
   {
     "title": "WERWULF in 35mm",
@@ -8205,7 +7512,7 @@
     "url": "https://app.formovietickets.com/?id=studioone&rtn=895645",
     "poster": "https://app.formovietickets.com/schedules/graphics/1BCBCF26DE56025F33B742CBD236F386FF72E51085AC934DFD6A12FE5F45FE24_200_300_85.jpg",
     "imdb": "https://www.imdb.com/title/tt31378509/",
-    "rating": 7.9
+    "rating": 7.8
   },
   {
     "title": "WERWULF",
@@ -8222,6 +7529,15 @@
     "theater": "Living Room Theaters",
     "url": "https://pdx.livingroomtheaters.com/movie/avengers-doomsday",
     "poster": "https://indy-systems.imgix.net/giczpa8981ad7cw73ekbrviy7n55?fit=crop&w=400&h=600&fm=jpeg&auto=format,compress",
+    "imdb": "https://www.imdb.com/title/tt21357150/",
+    "rating": 6.8
+  },
+  {
+    "title": "Avengers: Doomsday",
+    "start": "2026-12-31T19:15:00-08:00",
+    "theater": "St. Johns Cinema",
+    "url": "https://ticketing.useast.veezi.com/purchase/19959?siteToken=wa27tvhkay8eqf8wswr30vk6xg",
+    "poster": "https://ticketing.useast.veezi.com/Media/Poster?siteToken=wa27tvhkay8eqf8wswr30vk6xg&code=0000001664&isHighRes=true",
     "imdb": "https://www.imdb.com/title/tt21357150/",
     "rating": 6.8
   },
@@ -8262,6 +7578,15 @@
     "rating": 6.9
   },
   {
+    "title": "Dune: Part Three",
+    "start": "2026-12-31T19:45:00-08:00",
+    "theater": "St. Johns Cinema",
+    "url": "https://ticketing.useast.veezi.com/purchase/19960?siteToken=wa27tvhkay8eqf8wswr30vk6xg",
+    "poster": "https://ticketing.useast.veezi.com/Media/Poster?siteToken=wa27tvhkay8eqf8wswr30vk6xg&code=0000001656&isHighRes=true",
+    "imdb": "https://www.imdb.com/title/tt31378509/",
+    "rating": 7.8
+  },
+  {
     "title": "AVENGERS: DOOMSDAY",
     "start": "2026-12-31T20:30:00-08:00",
     "theater": "Studio One",
@@ -8286,7 +7611,7 @@
     "url": "https://app.formovietickets.com/?id=academytheater&rtn=862660",
     "poster": "https://app.formovietickets.com/schedules/graphics/7EF6480342482E1D23BB8EBEC7924D321D4DC91313EE7BA79CF6332B6FEB511E_200_300_85.jpg",
     "imdb": "https://www.imdb.com/title/tt31378509/",
-    "rating": 7.9
+    "rating": 7.8
   },
   {
     "title": "WERWULF",
@@ -8304,7 +7629,7 @@
     "url": "https://pdx.livingroomtheaters.com/movie/dune-part-three",
     "poster": "https://indy-systems.imgix.net/9hj9px0aken5a9xfy5sy8m5mzcqi?fit=crop&w=400&h=600&fm=jpeg&auto=format,compress",
     "imdb": "https://www.imdb.com/title/tt31378509/",
-    "rating": 7.9
+    "rating": 7.8
   },
   {
     "title": "WERWULF in 35mm",
@@ -8325,6 +7650,15 @@
     "rating": 7.7
   },
   {
+    "title": "DUNE: PART 3 (Digital)",
+    "start": "2027-01-01T14:30:00-08:00",
+    "theater": "Hollywood Theatre",
+    "url": "https://hollywoodtheatre.org/show/dune-part-3-digital/",
+    "poster": "https://i0.wp.com/hollywoodtheatre.org/wp-content/uploads/2026/12/dune3digital2.jpg?fit=1280%2C561&ssl=1",
+    "imdb": null,
+    "rating": null
+  },
+  {
     "title": "AVENGERS: DOOMSDAY",
     "start": "2027-01-01T14:45:00-08:00",
     "theater": "Academy Theater",
@@ -8340,7 +7674,7 @@
     "url": "https://app.formovietickets.com/?id=academytheater&rtn=862660",
     "poster": "https://app.formovietickets.com/schedules/graphics/7EF6480342482E1D23BB8EBEC7924D321D4DC91313EE7BA79CF6332B6FEB511E_200_300_85.jpg",
     "imdb": "https://www.imdb.com/title/tt31378509/",
-    "rating": 7.9
+    "rating": 7.8
   },
   {
     "title": "WERWULF",
@@ -8358,7 +7692,7 @@
     "url": "https://pdx.livingroomtheaters.com/movie/dune-part-three",
     "poster": "https://indy-systems.imgix.net/9hj9px0aken5a9xfy5sy8m5mzcqi?fit=crop&w=400&h=600&fm=jpeg&auto=format,compress",
     "imdb": "https://www.imdb.com/title/tt31378509/",
-    "rating": 7.9
+    "rating": 7.8
   },
   {
     "title": "WERWULF in 35mm",
@@ -8379,6 +7713,15 @@
     "rating": null
   },
   {
+    "title": "DUNE: PART 3 (Digital)",
+    "start": "2027-01-01T18:00:00-08:00",
+    "theater": "Hollywood Theatre",
+    "url": "https://hollywoodtheatre.org/show/dune-part-3-digital/",
+    "poster": "https://i0.wp.com/hollywoodtheatre.org/wp-content/uploads/2026/12/dune3digital2.jpg?fit=1280%2C561&ssl=1",
+    "imdb": null,
+    "rating": null
+  },
+  {
     "title": "AVENGERS: DOOMSDAY",
     "start": "2027-01-01T18:15:00-08:00",
     "theater": "Academy Theater",
@@ -8394,7 +7737,7 @@
     "url": "https://app.formovietickets.com/?id=academytheater&rtn=862660",
     "poster": "https://app.formovietickets.com/schedules/graphics/7EF6480342482E1D23BB8EBEC7924D321D4DC91313EE7BA79CF6332B6FEB511E_200_300_85.jpg",
     "imdb": "https://www.imdb.com/title/tt31378509/",
-    "rating": 7.9
+    "rating": 7.8
   },
   {
     "title": "THE DEBUT",
@@ -8421,7 +7764,7 @@
     "url": "https://pdx.livingroomtheaters.com/movie/dune-part-three",
     "poster": "https://indy-systems.imgix.net/9hj9px0aken5a9xfy5sy8m5mzcqi?fit=crop&w=400&h=600&fm=jpeg&auto=format,compress",
     "imdb": "https://www.imdb.com/title/tt31378509/",
-    "rating": 7.9
+    "rating": 7.8
   },
   {
     "title": "Essene on 16mm",
@@ -8484,7 +7827,7 @@
     "url": "https://pdx.livingroomtheaters.com/movie/dune-part-three",
     "poster": "https://indy-systems.imgix.net/9hj9px0aken5a9xfy5sy8m5mzcqi?fit=crop&w=400&h=600&fm=jpeg&auto=format,compress",
     "imdb": "https://www.imdb.com/title/tt31378509/",
-    "rating": 7.9
+    "rating": 7.8
   },
   {
     "title": "DUNE: PART THREE",
@@ -8493,7 +7836,7 @@
     "url": "https://app.formovietickets.com/?id=academytheater&rtn=862660",
     "poster": "https://app.formovietickets.com/schedules/graphics/7EF6480342482E1D23BB8EBEC7924D321D4DC91313EE7BA79CF6332B6FEB511E_200_300_85.jpg",
     "imdb": "https://www.imdb.com/title/tt31378509/",
-    "rating": 7.9
+    "rating": 7.8
   },
   {
     "title": "Notorious (1946)",
@@ -8520,7 +7863,7 @@
     "url": "https://app.formovietickets.com/?id=academytheater&rtn=862660",
     "poster": "https://app.formovietickets.com/schedules/graphics/7EF6480342482E1D23BB8EBEC7924D321D4DC91313EE7BA79CF6332B6FEB511E_200_300_85.jpg",
     "imdb": "https://www.imdb.com/title/tt31378509/",
-    "rating": 7.9
+    "rating": 7.8
   },
   {
     "title": "WERWULF",
@@ -8538,7 +7881,7 @@
     "url": "https://pdx.livingroomtheaters.com/movie/dune-part-three",
     "poster": "https://indy-systems.imgix.net/9hj9px0aken5a9xfy5sy8m5mzcqi?fit=crop&w=400&h=600&fm=jpeg&auto=format,compress",
     "imdb": "https://www.imdb.com/title/tt31378509/",
-    "rating": 7.9
+    "rating": 7.8
   },
   {
     "title": "WERWULF in 35mm",
@@ -8577,6 +7920,15 @@
     "rating": null
   },
   {
+    "title": "DUNE: PART 3 (Digital)",
+    "start": "2027-01-02T14:30:00-08:00",
+    "theater": "Hollywood Theatre",
+    "url": "https://hollywoodtheatre.org/show/dune-part-3-digital/",
+    "poster": "https://i0.wp.com/hollywoodtheatre.org/wp-content/uploads/2026/12/dune3digital2.jpg?fit=1280%2C561&ssl=1",
+    "imdb": null,
+    "rating": null
+  },
+  {
     "title": "AVENGERS: DOOMSDAY",
     "start": "2027-01-02T14:45:00-08:00",
     "theater": "Academy Theater",
@@ -8592,7 +7944,7 @@
     "url": "https://app.formovietickets.com/?id=academytheater&rtn=862660",
     "poster": "https://app.formovietickets.com/schedules/graphics/7EF6480342482E1D23BB8EBEC7924D321D4DC91313EE7BA79CF6332B6FEB511E_200_300_85.jpg",
     "imdb": "https://www.imdb.com/title/tt31378509/",
-    "rating": 7.9
+    "rating": 7.8
   },
   {
     "title": "WERWULF",
@@ -8610,7 +7962,7 @@
     "url": "https://pdx.livingroomtheaters.com/movie/dune-part-three",
     "poster": "https://indy-systems.imgix.net/9hj9px0aken5a9xfy5sy8m5mzcqi?fit=crop&w=400&h=600&fm=jpeg&auto=format,compress",
     "imdb": "https://www.imdb.com/title/tt31378509/",
-    "rating": 7.9
+    "rating": 7.8
   },
   {
     "title": "WERWULF in 35mm",
@@ -8631,6 +7983,15 @@
     "rating": null
   },
   {
+    "title": "DUNE: PART 3 (Digital)",
+    "start": "2027-01-02T18:00:00-08:00",
+    "theater": "Hollywood Theatre",
+    "url": "https://hollywoodtheatre.org/show/dune-part-3-digital/",
+    "poster": "https://i0.wp.com/hollywoodtheatre.org/wp-content/uploads/2026/12/dune3digital2.jpg?fit=1280%2C561&ssl=1",
+    "imdb": null,
+    "rating": null
+  },
+  {
     "title": "AVENGERS: DOOMSDAY",
     "start": "2027-01-02T18:15:00-08:00",
     "theater": "Academy Theater",
@@ -8646,7 +8007,7 @@
     "url": "https://app.formovietickets.com/?id=academytheater&rtn=862660",
     "poster": "https://app.formovietickets.com/schedules/graphics/7EF6480342482E1D23BB8EBEC7924D321D4DC91313EE7BA79CF6332B6FEB511E_200_300_85.jpg",
     "imdb": "https://www.imdb.com/title/tt31378509/",
-    "rating": 7.9
+    "rating": 7.8
   },
   {
     "title": "THE DEBUT",
@@ -8673,7 +8034,7 @@
     "url": "https://pdx.livingroomtheaters.com/movie/dune-part-three",
     "poster": "https://indy-systems.imgix.net/9hj9px0aken5a9xfy5sy8m5mzcqi?fit=crop&w=400&h=600&fm=jpeg&auto=format,compress",
     "imdb": "https://www.imdb.com/title/tt31378509/",
-    "rating": 7.9
+    "rating": 7.8
   },
   {
     "title": "My Own Private Miniplex",
@@ -8736,7 +8097,7 @@
     "url": "https://pdx.livingroomtheaters.com/movie/dune-part-three",
     "poster": "https://indy-systems.imgix.net/9hj9px0aken5a9xfy5sy8m5mzcqi?fit=crop&w=400&h=600&fm=jpeg&auto=format,compress",
     "imdb": "https://www.imdb.com/title/tt31378509/",
-    "rating": 7.9
+    "rating": 7.8
   },
   {
     "title": "DUNE: PART THREE",
@@ -8745,7 +8106,7 @@
     "url": "https://app.formovietickets.com/?id=academytheater&rtn=862660",
     "poster": "https://app.formovietickets.com/schedules/graphics/7EF6480342482E1D23BB8EBEC7924D321D4DC91313EE7BA79CF6332B6FEB511E_200_300_85.jpg",
     "imdb": "https://www.imdb.com/title/tt31378509/",
-    "rating": 7.9
+    "rating": 7.8
   },
   {
     "title": "The Rocky Horror Picture Show with the Clinton Street Cabaret",
@@ -8772,7 +8133,7 @@
     "url": "https://app.formovietickets.com/?id=academytheater&rtn=862660",
     "poster": "https://app.formovietickets.com/schedules/graphics/7EF6480342482E1D23BB8EBEC7924D321D4DC91313EE7BA79CF6332B6FEB511E_200_300_85.jpg",
     "imdb": "https://www.imdb.com/title/tt31378509/",
-    "rating": 7.9
+    "rating": 7.8
   },
   {
     "title": "WERWULF",
@@ -8790,7 +8151,7 @@
     "url": "https://pdx.livingroomtheaters.com/movie/dune-part-three",
     "poster": "https://indy-systems.imgix.net/9hj9px0aken5a9xfy5sy8m5mzcqi?fit=crop&w=400&h=600&fm=jpeg&auto=format,compress",
     "imdb": "https://www.imdb.com/title/tt31378509/",
-    "rating": 7.9
+    "rating": 7.8
   },
   {
     "title": "WERWULF in 35mm",
@@ -8847,6 +8208,15 @@
     "rating": null
   },
   {
+    "title": "DUNE: PART 3 (Digital)",
+    "start": "2027-01-03T14:30:00-08:00",
+    "theater": "Hollywood Theatre",
+    "url": "https://hollywoodtheatre.org/show/dune-part-3-digital/",
+    "poster": "https://i0.wp.com/hollywoodtheatre.org/wp-content/uploads/2026/12/dune3digital2.jpg?fit=1280%2C561&ssl=1",
+    "imdb": null,
+    "rating": null
+  },
+  {
     "title": "AVENGERS: DOOMSDAY",
     "start": "2027-01-03T15:15:00-08:00",
     "theater": "Academy Theater",
@@ -8862,7 +8232,7 @@
     "url": "https://app.formovietickets.com/?id=academytheater&rtn=862660",
     "poster": "https://app.formovietickets.com/schedules/graphics/7EF6480342482E1D23BB8EBEC7924D321D4DC91313EE7BA79CF6332B6FEB511E_200_300_85.jpg",
     "imdb": "https://www.imdb.com/title/tt31378509/",
-    "rating": 7.9
+    "rating": 7.8
   },
   {
     "title": "Dune: Part Three",
@@ -8871,7 +8241,16 @@
     "url": "https://pdx.livingroomtheaters.com/movie/dune-part-three",
     "poster": "https://indy-systems.imgix.net/9hj9px0aken5a9xfy5sy8m5mzcqi?fit=crop&w=400&h=600&fm=jpeg&auto=format,compress",
     "imdb": "https://www.imdb.com/title/tt31378509/",
-    "rating": 7.9
+    "rating": 7.8
+  },
+  {
+    "title": "Princess Mononoke",
+    "start": "2027-01-03T15:30:00-08:00",
+    "theater": "Tomorrow Theater",
+    "url": "https://tomorrowtheater.org/movies/princess-mononoke/",
+    "poster": "https://s3.amazonaws.com/nightjarprod/content/uploads/sites/243/2026/10/27142454/cMYCDADoLKLbB83g4WnJegaZimC-scaled.jpg",
+    "imdb": "https://www.imdb.com/title/tt0119698/",
+    "rating": 8.3
   },
   {
     "title": "WERWULF",
@@ -8898,6 +8277,15 @@
     "url": "https://hollywoodtheatre.org/show/werwulf-in-35mm/",
     "poster": "https://i0.wp.com/hollywoodtheatre.org/wp-content/uploads/2026/10/werwulf.jpg?fit=1280%2C809&ssl=1",
     "imdb": "https://www.imdb.com/title/tt35514120/",
+    "rating": null
+  },
+  {
+    "title": "DUNE: PART 3 (Digital)",
+    "start": "2027-01-03T18:00:00-08:00",
+    "theater": "Hollywood Theatre",
+    "url": "https://hollywoodtheatre.org/show/dune-part-3-digital/",
+    "poster": "https://i0.wp.com/hollywoodtheatre.org/wp-content/uploads/2026/12/dune3digital2.jpg?fit=1280%2C561&ssl=1",
+    "imdb": null,
     "rating": null
   },
   {
@@ -8934,7 +8322,7 @@
     "url": "https://pdx.livingroomtheaters.com/movie/dune-part-three",
     "poster": "https://indy-systems.imgix.net/9hj9px0aken5a9xfy5sy8m5mzcqi?fit=crop&w=400&h=600&fm=jpeg&auto=format,compress",
     "imdb": "https://www.imdb.com/title/tt31378509/",
-    "rating": 7.9
+    "rating": 7.8
   },
   {
     "title": "DUNE: PART THREE",
@@ -8943,7 +8331,7 @@
     "url": "https://app.formovietickets.com/?id=academytheater&rtn=862660",
     "poster": "https://app.formovietickets.com/schedules/graphics/7EF6480342482E1D23BB8EBEC7924D321D4DC91313EE7BA79CF6332B6FEB511E_200_300_85.jpg",
     "imdb": "https://www.imdb.com/title/tt31378509/",
-    "rating": 7.9
+    "rating": 7.8
   },
   {
     "title": "WERWULF",
@@ -8988,7 +8376,7 @@
     "url": "https://app.formovietickets.com/?id=academytheater&rtn=862660",
     "poster": "https://app.formovietickets.com/schedules/graphics/7EF6480342482E1D23BB8EBEC7924D321D4DC91313EE7BA79CF6332B6FEB511E_200_300_85.jpg",
     "imdb": "https://www.imdb.com/title/tt31378509/",
-    "rating": 7.9
+    "rating": 7.8
   },
   {
     "title": "WERWULF",
@@ -9006,7 +8394,7 @@
     "url": "https://pdx.livingroomtheaters.com/movie/dune-part-three",
     "poster": "https://indy-systems.imgix.net/9hj9px0aken5a9xfy5sy8m5mzcqi?fit=crop&w=400&h=600&fm=jpeg&auto=format,compress",
     "imdb": "https://www.imdb.com/title/tt31378509/",
-    "rating": 7.9
+    "rating": 7.8
   },
   {
     "title": "AVENGERS: DOOMSDAY",
@@ -9024,7 +8412,7 @@
     "url": "https://app.formovietickets.com/?id=academytheater&rtn=862660",
     "poster": "https://app.formovietickets.com/schedules/graphics/7EF6480342482E1D23BB8EBEC7924D321D4DC91313EE7BA79CF6332B6FEB511E_200_300_85.jpg",
     "imdb": "https://www.imdb.com/title/tt31378509/",
-    "rating": 7.9
+    "rating": 7.8
   },
   {
     "title": "Dune: Part Three",
@@ -9033,7 +8421,7 @@
     "url": "https://pdx.livingroomtheaters.com/movie/dune-part-three",
     "poster": "https://indy-systems.imgix.net/9hj9px0aken5a9xfy5sy8m5mzcqi?fit=crop&w=400&h=600&fm=jpeg&auto=format,compress",
     "imdb": "https://www.imdb.com/title/tt31378509/",
-    "rating": 7.9
+    "rating": 7.8
   },
   {
     "title": "WERWULF",
@@ -9087,7 +8475,7 @@
     "url": "https://pdx.livingroomtheaters.com/movie/dune-part-three",
     "poster": "https://indy-systems.imgix.net/9hj9px0aken5a9xfy5sy8m5mzcqi?fit=crop&w=400&h=600&fm=jpeg&auto=format,compress",
     "imdb": "https://www.imdb.com/title/tt31378509/",
-    "rating": 7.9
+    "rating": 7.8
   },
   {
     "title": "DUNE: PART THREE",
@@ -9096,7 +8484,7 @@
     "url": "https://app.formovietickets.com/?id=academytheater&rtn=862660",
     "poster": "https://app.formovietickets.com/schedules/graphics/7EF6480342482E1D23BB8EBEC7924D321D4DC91313EE7BA79CF6332B6FEB511E_200_300_85.jpg",
     "imdb": "https://www.imdb.com/title/tt31378509/",
-    "rating": 7.9
+    "rating": 7.8
   },
   {
     "title": "My Own Private Miniplex",
@@ -9135,6 +8523,15 @@
     "rating": null
   },
   {
+    "title": "DUNE: PART 3 (Digital)",
+    "start": "2027-01-04T20:45:00-08:00",
+    "theater": "Hollywood Theatre",
+    "url": "https://hollywoodtheatre.org/show/dune-part-3-digital/",
+    "poster": "https://i0.wp.com/hollywoodtheatre.org/wp-content/uploads/2026/12/dune3digital2.jpg?fit=1280%2C561&ssl=1",
+    "imdb": null,
+    "rating": null
+  },
+  {
     "title": "WERWULF in 35mm",
     "start": "2027-01-04T21:30:00-08:00",
     "theater": "Hollywood Theatre",
@@ -9159,7 +8556,7 @@
     "url": "https://app.formovietickets.com/?id=academytheater&rtn=862660",
     "poster": "https://app.formovietickets.com/schedules/graphics/7EF6480342482E1D23BB8EBEC7924D321D4DC91313EE7BA79CF6332B6FEB511E_200_300_85.jpg",
     "imdb": "https://www.imdb.com/title/tt31378509/",
-    "rating": 7.9
+    "rating": 7.8
   },
   {
     "title": "WERWULF",
@@ -9177,7 +8574,7 @@
     "url": "https://pdx.livingroomtheaters.com/movie/dune-part-three",
     "poster": "https://indy-systems.imgix.net/9hj9px0aken5a9xfy5sy8m5mzcqi?fit=crop&w=400&h=600&fm=jpeg&auto=format,compress",
     "imdb": "https://www.imdb.com/title/tt31378509/",
-    "rating": 7.9
+    "rating": 7.8
   },
   {
     "title": "AVENGERS: DOOMSDAY",
@@ -9195,7 +8592,7 @@
     "url": "https://app.formovietickets.com/?id=academytheater&rtn=862660",
     "poster": "https://app.formovietickets.com/schedules/graphics/7EF6480342482E1D23BB8EBEC7924D321D4DC91313EE7BA79CF6332B6FEB511E_200_300_85.jpg",
     "imdb": "https://www.imdb.com/title/tt31378509/",
-    "rating": 7.9
+    "rating": 7.8
   },
   {
     "title": "WERWULF",
@@ -9213,7 +8610,7 @@
     "url": "https://pdx.livingroomtheaters.com/movie/dune-part-three",
     "poster": "https://indy-systems.imgix.net/9hj9px0aken5a9xfy5sy8m5mzcqi?fit=crop&w=400&h=600&fm=jpeg&auto=format,compress",
     "imdb": "https://www.imdb.com/title/tt31378509/",
-    "rating": 7.9
+    "rating": 7.8
   },
   {
     "title": "WERWULF",
@@ -9234,6 +8631,15 @@
     "rating": 7.7
   },
   {
+    "title": "WERWULF (Digital)",
+    "start": "2027-01-05T18:30:00-08:00",
+    "theater": "Hollywood Theatre",
+    "url": "https://hollywoodtheatre.org/show/werwulf-digital/",
+    "poster": "https://i0.wp.com/hollywoodtheatre.org/wp-content/uploads/2026/12/werwulfdigital1.jpg?fit=600%2C337&ssl=1",
+    "imdb": "https://www.imdb.com/title/tt35514120/",
+    "rating": null
+  },
+  {
     "title": "Die My Love with the OPC",
     "start": "2027-01-05T18:30:00-08:00",
     "theater": "Hollywood Theatre",
@@ -9249,7 +8655,16 @@
     "url": "https://pdx.livingroomtheaters.com/movie/dune-part-three",
     "poster": "https://indy-systems.imgix.net/9hj9px0aken5a9xfy5sy8m5mzcqi?fit=crop&w=400&h=600&fm=jpeg&auto=format,compress",
     "imdb": "https://www.imdb.com/title/tt31378509/",
-    "rating": 7.9
+    "rating": 7.8
+  },
+  {
+    "title": "ROYAL WARRIORS",
+    "start": "2027-01-05T19:30:00-08:00",
+    "theater": "Hollywood Theatre",
+    "url": "https://hollywoodtheatre.org/show/royal-warriors/",
+    "poster": "https://i0.wp.com/hollywoodtheatre.org/wp-content/uploads/2026/12/royalw_16x9.jpg?fit=540%2C303&ssl=1",
+    "imdb": "https://www.imdb.com/title/tt0091229/",
+    "rating": 7.0
   },
   {
     "title": "WERWULF",
@@ -9257,6 +8672,24 @@
     "theater": "Kiggins Theatre",
     "url": "https://www.kigginstheatre.com/movie/werwulf",
     "poster": "https://indy-systems.imgix.net/emht4syqnpau8b81ovcyybodyvsx?fit=crop&w=400&h=600&fm=jpeg&auto=format,compress",
+    "imdb": "https://www.imdb.com/title/tt35514120/",
+    "rating": null
+  },
+  {
+    "title": "DUNE: PART 3 (Digital)",
+    "start": "2027-01-05T20:45:00-08:00",
+    "theater": "Hollywood Theatre",
+    "url": "https://hollywoodtheatre.org/show/dune-part-3-digital/",
+    "poster": "https://i0.wp.com/hollywoodtheatre.org/wp-content/uploads/2026/12/dune3digital2.jpg?fit=1280%2C561&ssl=1",
+    "imdb": null,
+    "rating": null
+  },
+  {
+    "title": "WERWULF (Digital)",
+    "start": "2027-01-05T21:30:00-08:00",
+    "theater": "Hollywood Theatre",
+    "url": "https://hollywoodtheatre.org/show/werwulf-digital/",
+    "poster": "https://i0.wp.com/hollywoodtheatre.org/wp-content/uploads/2026/12/werwulfdigital1.jpg?fit=600%2C337&ssl=1",
     "imdb": "https://www.imdb.com/title/tt35514120/",
     "rating": null
   },
@@ -9276,7 +8709,7 @@
     "url": "https://app.formovietickets.com/?id=academytheater&rtn=862660",
     "poster": "https://app.formovietickets.com/schedules/graphics/7EF6480342482E1D23BB8EBEC7924D321D4DC91313EE7BA79CF6332B6FEB511E_200_300_85.jpg",
     "imdb": "https://www.imdb.com/title/tt31378509/",
-    "rating": 7.9
+    "rating": 7.8
   },
   {
     "title": "WERWULF",
@@ -9294,7 +8727,7 @@
     "url": "https://pdx.livingroomtheaters.com/movie/dune-part-three",
     "poster": "https://indy-systems.imgix.net/9hj9px0aken5a9xfy5sy8m5mzcqi?fit=crop&w=400&h=600&fm=jpeg&auto=format,compress",
     "imdb": "https://www.imdb.com/title/tt31378509/",
-    "rating": 7.9
+    "rating": 7.8
   },
   {
     "title": "AVENGERS: DOOMSDAY",
@@ -9312,7 +8745,7 @@
     "url": "https://app.formovietickets.com/?id=academytheater&rtn=862660",
     "poster": "https://app.formovietickets.com/schedules/graphics/7EF6480342482E1D23BB8EBEC7924D321D4DC91313EE7BA79CF6332B6FEB511E_200_300_85.jpg",
     "imdb": "https://www.imdb.com/title/tt31378509/",
-    "rating": 7.9
+    "rating": 7.8
   },
   {
     "title": "Dune: Part Three",
@@ -9321,7 +8754,7 @@
     "url": "https://pdx.livingroomtheaters.com/movie/dune-part-three",
     "poster": "https://indy-systems.imgix.net/9hj9px0aken5a9xfy5sy8m5mzcqi?fit=crop&w=400&h=600&fm=jpeg&auto=format,compress",
     "imdb": "https://www.imdb.com/title/tt31378509/",
-    "rating": 7.9
+    "rating": 7.8
   },
   {
     "title": "WERWULF",
@@ -9351,6 +8784,15 @@
     "rating": 7.7
   },
   {
+    "title": "WERWULF (Digital)",
+    "start": "2027-01-06T18:30:00-08:00",
+    "theater": "Hollywood Theatre",
+    "url": "https://hollywoodtheatre.org/show/werwulf-digital/",
+    "poster": "https://i0.wp.com/hollywoodtheatre.org/wp-content/uploads/2026/12/werwulfdigital1.jpg?fit=600%2C337&ssl=1",
+    "imdb": "https://www.imdb.com/title/tt35514120/",
+    "rating": null
+  },
+  {
     "title": "Reel Modieval: Modern Films & the Middle Ages",
     "start": "2027-01-06T18:30:00-08:00",
     "theater": "Hollywood Theatre",
@@ -9375,7 +8817,7 @@
     "url": "https://pdx.livingroomtheaters.com/movie/dune-part-three",
     "poster": "https://indy-systems.imgix.net/9hj9px0aken5a9xfy5sy8m5mzcqi?fit=crop&w=400&h=600&fm=jpeg&auto=format,compress",
     "imdb": "https://www.imdb.com/title/tt31378509/",
-    "rating": 7.9
+    "rating": 7.8
   },
   {
     "title": "DUNE: PART THREE",
@@ -9384,7 +8826,7 @@
     "url": "https://app.formovietickets.com/?id=academytheater&rtn=862660",
     "poster": "https://app.formovietickets.com/schedules/graphics/7EF6480342482E1D23BB8EBEC7924D321D4DC91313EE7BA79CF6332B6FEB511E_200_300_85.jpg",
     "imdb": "https://www.imdb.com/title/tt31378509/",
-    "rating": 7.9
+    "rating": 7.8
   },
   {
     "title": "WERWULF",
@@ -9414,6 +8856,24 @@
     "rating": null
   },
   {
+    "title": "DUNE: PART 3 (Digital)",
+    "start": "2027-01-06T20:45:00-08:00",
+    "theater": "Hollywood Theatre",
+    "url": "https://hollywoodtheatre.org/show/dune-part-3-digital/",
+    "poster": "https://i0.wp.com/hollywoodtheatre.org/wp-content/uploads/2026/12/dune3digital2.jpg?fit=1280%2C561&ssl=1",
+    "imdb": null,
+    "rating": null
+  },
+  {
+    "title": "WERWULF (Digital)",
+    "start": "2027-01-06T21:30:00-08:00",
+    "theater": "Hollywood Theatre",
+    "url": "https://hollywoodtheatre.org/show/werwulf-digital/",
+    "poster": "https://i0.wp.com/hollywoodtheatre.org/wp-content/uploads/2026/12/werwulfdigital1.jpg?fit=600%2C337&ssl=1",
+    "imdb": "https://www.imdb.com/title/tt35514120/",
+    "rating": null
+  },
+  {
     "title": "AVENGERS: DOOMSDAY",
     "start": "2027-01-07T11:15:00-08:00",
     "theater": "Academy Theater",
@@ -9429,7 +8889,7 @@
     "url": "https://app.formovietickets.com/?id=academytheater&rtn=862660",
     "poster": "https://app.formovietickets.com/schedules/graphics/7EF6480342482E1D23BB8EBEC7924D321D4DC91313EE7BA79CF6332B6FEB511E_200_300_85.jpg",
     "imdb": "https://www.imdb.com/title/tt31378509/",
-    "rating": 7.9
+    "rating": 7.8
   },
   {
     "title": "WERWULF",
@@ -9447,7 +8907,7 @@
     "url": "https://pdx.livingroomtheaters.com/movie/dune-part-three",
     "poster": "https://indy-systems.imgix.net/9hj9px0aken5a9xfy5sy8m5mzcqi?fit=crop&w=400&h=600&fm=jpeg&auto=format,compress",
     "imdb": "https://www.imdb.com/title/tt31378509/",
-    "rating": 7.9
+    "rating": 7.8
   },
   {
     "title": "AVENGERS: DOOMSDAY",
@@ -9465,7 +8925,7 @@
     "url": "https://app.formovietickets.com/?id=academytheater&rtn=862660",
     "poster": "https://app.formovietickets.com/schedules/graphics/7EF6480342482E1D23BB8EBEC7924D321D4DC91313EE7BA79CF6332B6FEB511E_200_300_85.jpg",
     "imdb": "https://www.imdb.com/title/tt31378509/",
-    "rating": 7.9
+    "rating": 7.8
   },
   {
     "title": "WERWULF",
@@ -9483,7 +8943,7 @@
     "url": "https://pdx.livingroomtheaters.com/movie/dune-part-three",
     "poster": "https://indy-systems.imgix.net/9hj9px0aken5a9xfy5sy8m5mzcqi?fit=crop&w=400&h=600&fm=jpeg&auto=format,compress",
     "imdb": "https://www.imdb.com/title/tt31378509/",
-    "rating": 7.9
+    "rating": 7.8
   },
   {
     "title": "THE TRAVELER",
@@ -9528,7 +8988,16 @@
     "url": "https://app.formovietickets.com/?id=academytheater&rtn=862660",
     "poster": "https://app.formovietickets.com/schedules/graphics/7EF6480342482E1D23BB8EBEC7924D321D4DC91313EE7BA79CF6332B6FEB511E_200_300_85.jpg",
     "imdb": "https://www.imdb.com/title/tt31378509/",
-    "rating": 7.9
+    "rating": 7.8
+  },
+  {
+    "title": "WERWULF in 35mm",
+    "start": "2027-01-07T18:30:00-08:00",
+    "theater": "Hollywood Theatre",
+    "url": "https://hollywoodtheatre.org/show/werwulf-in-35mm/",
+    "poster": "https://i0.wp.com/hollywoodtheatre.org/wp-content/uploads/2026/10/werwulf.jpg?fit=1280%2C809&ssl=1",
+    "imdb": "https://www.imdb.com/title/tt35514120/",
+    "rating": null
   },
   {
     "title": "Tsai Ming-Liang: Transgression, Desire, & Care",
@@ -9555,7 +9024,7 @@
     "url": "https://pdx.livingroomtheaters.com/movie/dune-part-three",
     "poster": "https://indy-systems.imgix.net/9hj9px0aken5a9xfy5sy8m5mzcqi?fit=crop&w=400&h=600&fm=jpeg&auto=format,compress",
     "imdb": "https://www.imdb.com/title/tt31378509/",
-    "rating": 7.9
+    "rating": 7.8
   },
   {
     "title": "Artificial",
@@ -9603,6 +9072,15 @@
     "rating": null
   },
   {
+    "title": "DUNE: PART 3 (Digital)",
+    "start": "2027-01-07T20:45:00-08:00",
+    "theater": "Hollywood Theatre",
+    "url": "https://hollywoodtheatre.org/show/dune-part-3-digital/",
+    "poster": "https://i0.wp.com/hollywoodtheatre.org/wp-content/uploads/2026/12/dune3digital2.jpg?fit=1280%2C561&ssl=1",
+    "imdb": null,
+    "rating": null
+  },
+  {
     "title": "AVENGERS: DOOMSDAY",
     "start": "2027-01-07T21:20:00-08:00",
     "theater": "Academy Theater",
@@ -9621,13 +9099,22 @@
     "rating": null
   },
   {
+    "title": "WERWULF in 35mm",
+    "start": "2027-01-07T21:30:00-08:00",
+    "theater": "Hollywood Theatre",
+    "url": "https://hollywoodtheatre.org/show/werwulf-in-35mm/",
+    "poster": "https://i0.wp.com/hollywoodtheatre.org/wp-content/uploads/2026/10/werwulf.jpg?fit=1280%2C809&ssl=1",
+    "imdb": "https://www.imdb.com/title/tt35514120/",
+    "rating": null
+  },
+  {
     "title": "DUNE: PART THREE",
     "start": "2027-01-07T21:45:00-08:00",
     "theater": "Academy Theater",
     "url": "https://app.formovietickets.com/?id=academytheater&rtn=862660",
     "poster": "https://app.formovietickets.com/schedules/graphics/7EF6480342482E1D23BB8EBEC7924D321D4DC91313EE7BA79CF6332B6FEB511E_200_300_85.jpg",
     "imdb": "https://www.imdb.com/title/tt31378509/",
-    "rating": 7.9
+    "rating": 7.8
   },
   {
     "title": "Artificial",
@@ -9637,6 +9124,15 @@
     "poster": "https://img.vwassets.com/cinema21.com/vertical_3f978abd-c23b-4c47-abf1-76d0ce29a961.jpg",
     "imdb": "https://www.imdb.com/title/tt37171180/",
     "rating": 7.2
+  },
+  {
+    "title": "WERWULF in 35mm",
+    "start": "2027-01-08T16:00:00-08:00",
+    "theater": "Hollywood Theatre",
+    "url": "https://hollywoodtheatre.org/show/werwulf-in-35mm/",
+    "poster": "https://i0.wp.com/hollywoodtheatre.org/wp-content/uploads/2026/10/werwulf.jpg?fit=1280%2C809&ssl=1",
+    "imdb": "https://www.imdb.com/title/tt35514120/",
+    "rating": null
   },
   {
     "title": "Artificial",
@@ -9655,6 +9151,15 @@
     "poster": "https://indy-systems.imgix.net/q3hsdkoxn9vqcl3wso1mwhatgayr?fit=crop&w=400&h=600&fm=jpeg&auto=format,compress",
     "imdb": "https://www.imdb.com/title/tt37171180/",
     "rating": 7.2
+  },
+  {
+    "title": "WERWULF in 35mm",
+    "start": "2027-01-08T19:00:00-08:00",
+    "theater": "Hollywood Theatre",
+    "url": "https://hollywoodtheatre.org/show/werwulf-in-35mm/",
+    "poster": "https://i0.wp.com/hollywoodtheatre.org/wp-content/uploads/2026/10/werwulf.jpg?fit=1280%2C809&ssl=1",
+    "imdb": "https://www.imdb.com/title/tt35514120/",
+    "rating": null
   },
   {
     "title": "My Own Private Miniplex",
@@ -9729,6 +9234,15 @@
     "rating": 7.2
   },
   {
+    "title": "WERWULF in 35mm",
+    "start": "2027-01-09T16:00:00-08:00",
+    "theater": "Hollywood Theatre",
+    "url": "https://hollywoodtheatre.org/show/werwulf-in-35mm/",
+    "poster": "https://i0.wp.com/hollywoodtheatre.org/wp-content/uploads/2026/10/werwulf.jpg?fit=1280%2C809&ssl=1",
+    "imdb": "https://www.imdb.com/title/tt35514120/",
+    "rating": null
+  },
+  {
     "title": "Artificial",
     "start": "2027-01-09T18:00:00-08:00",
     "theater": "Cinema 21",
@@ -9756,6 +9270,15 @@
     "rating": 6.1
   },
   {
+    "title": "WERWULF in 35mm",
+    "start": "2027-01-09T19:00:00-08:00",
+    "theater": "Hollywood Theatre",
+    "url": "https://hollywoodtheatre.org/show/werwulf-in-35mm/",
+    "poster": "https://i0.wp.com/hollywoodtheatre.org/wp-content/uploads/2026/10/werwulf.jpg?fit=1280%2C809&ssl=1",
+    "imdb": "https://www.imdb.com/title/tt35514120/",
+    "rating": null
+  },
+  {
     "title": "My Own Private Miniplex",
     "start": "2027-01-09T19:00:00-08:00",
     "theater": "Hollywood Theatre",
@@ -9771,7 +9294,7 @@
     "url": "https://tomorrowtheater.org/movies/filipinana/",
     "poster": "https://s3.amazonaws.com/nightjarprod/content/uploads/sites/243/2026/10/29111803/64hnrTmeJEvUYoJyuOM7taE3CqT.jpg",
     "imdb": "https://www.imdb.com/title/tt29512008/",
-    "rating": 6.5
+    "rating": 6.4
   },
   {
     "title": "Artificial",
@@ -9864,6 +9387,15 @@
     "rating": 7.2
   },
   {
+    "title": "WERWULF in 35mm",
+    "start": "2027-01-10T16:00:00-08:00",
+    "theater": "Hollywood Theatre",
+    "url": "https://hollywoodtheatre.org/show/werwulf-in-35mm/",
+    "poster": "https://i0.wp.com/hollywoodtheatre.org/wp-content/uploads/2026/10/werwulf.jpg?fit=1280%2C809&ssl=1",
+    "imdb": "https://www.imdb.com/title/tt35514120/",
+    "rating": null
+  },
+  {
     "title": "The Wrong Girls",
     "start": "2027-01-10T16:00:00-08:00",
     "theater": "Tomorrow Theater",
@@ -9918,6 +9450,15 @@
     "rating": 7.2
   },
   {
+    "title": "WERWULF (Digital)",
+    "start": "2027-01-11T18:30:00-08:00",
+    "theater": "Hollywood Theatre",
+    "url": "https://hollywoodtheatre.org/show/werwulf-digital/",
+    "poster": "https://i0.wp.com/hollywoodtheatre.org/wp-content/uploads/2026/12/werwulfdigital1.jpg?fit=600%2C337&ssl=1",
+    "imdb": "https://www.imdb.com/title/tt35514120/",
+    "rating": null
+  },
+  {
     "title": "Artificial",
     "start": "2027-01-11T19:00:00-08:00",
     "theater": "Cinema 21",
@@ -9945,6 +9486,15 @@
     "rating": 7.3
   },
   {
+    "title": "WERWULF (Digital)",
+    "start": "2027-01-11T21:30:00-08:00",
+    "theater": "Hollywood Theatre",
+    "url": "https://hollywoodtheatre.org/show/werwulf-digital/",
+    "poster": "https://i0.wp.com/hollywoodtheatre.org/wp-content/uploads/2026/12/werwulfdigital1.jpg?fit=600%2C337&ssl=1",
+    "imdb": "https://www.imdb.com/title/tt35514120/",
+    "rating": null
+  },
+  {
     "title": "Artificial",
     "start": "2027-01-12T15:45:00-08:00",
     "theater": "Cinema 21",
@@ -9952,6 +9502,15 @@
     "poster": "https://img.vwassets.com/cinema21.com/vertical_3f978abd-c23b-4c47-abf1-76d0ce29a961.jpg",
     "imdb": "https://www.imdb.com/title/tt37171180/",
     "rating": 7.2
+  },
+  {
+    "title": "WERWULF (Digital)",
+    "start": "2027-01-12T18:30:00-08:00",
+    "theater": "Hollywood Theatre",
+    "url": "https://hollywoodtheatre.org/show/werwulf-digital/",
+    "poster": "https://i0.wp.com/hollywoodtheatre.org/wp-content/uploads/2026/12/werwulfdigital1.jpg?fit=600%2C337&ssl=1",
+    "imdb": "https://www.imdb.com/title/tt35514120/",
+    "rating": null
   },
   {
     "title": "Jewish Women Directing in 1970s New York",
@@ -9990,6 +9549,15 @@
     "rating": 7.0
   },
   {
+    "title": "WERWULF (Digital)",
+    "start": "2027-01-12T21:30:00-08:00",
+    "theater": "Hollywood Theatre",
+    "url": "https://hollywoodtheatre.org/show/werwulf-digital/",
+    "poster": "https://i0.wp.com/hollywoodtheatre.org/wp-content/uploads/2026/12/werwulfdigital1.jpg?fit=600%2C337&ssl=1",
+    "imdb": "https://www.imdb.com/title/tt35514120/",
+    "rating": null
+  },
+  {
     "title": "Artificial",
     "start": "2027-01-13T15:45:00-08:00",
     "theater": "Cinema 21",
@@ -9997,6 +9565,15 @@
     "poster": "https://img.vwassets.com/cinema21.com/vertical_3f978abd-c23b-4c47-abf1-76d0ce29a961.jpg",
     "imdb": "https://www.imdb.com/title/tt37171180/",
     "rating": 7.2
+  },
+  {
+    "title": "WERWULF (Digital)",
+    "start": "2027-01-13T18:30:00-08:00",
+    "theater": "Hollywood Theatre",
+    "url": "https://hollywoodtheatre.org/show/werwulf-digital/",
+    "poster": "https://i0.wp.com/hollywoodtheatre.org/wp-content/uploads/2026/12/werwulfdigital1.jpg?fit=600%2C337&ssl=1",
+    "imdb": "https://www.imdb.com/title/tt35514120/",
+    "rating": null
   },
   {
     "title": "Artificial",
@@ -10026,6 +9603,15 @@
     "rating": 6.5
   },
   {
+    "title": "WERWULF (Digital)",
+    "start": "2027-01-13T21:30:00-08:00",
+    "theater": "Hollywood Theatre",
+    "url": "https://hollywoodtheatre.org/show/werwulf-digital/",
+    "poster": "https://i0.wp.com/hollywoodtheatre.org/wp-content/uploads/2026/12/werwulfdigital1.jpg?fit=600%2C337&ssl=1",
+    "imdb": "https://www.imdb.com/title/tt35514120/",
+    "rating": null
+  },
+  {
     "title": "Artificial",
     "start": "2027-01-14T15:45:00-08:00",
     "theater": "Cinema 21",
@@ -10041,6 +9627,15 @@
     "url": "https://hollywoodtheatre.org/show/the-short-films-of-abbas-kiarostami/",
     "poster": "https://i0.wp.com/hollywoodtheatre.org/wp-content/uploads/2026/11/1_14_2027-The-Short-Films-of-AK.jpg?fit=540%2C303&ssl=1",
     "imdb": null,
+    "rating": null
+  },
+  {
+    "title": "WERWULF (Digital)",
+    "start": "2027-01-14T18:30:00-08:00",
+    "theater": "Hollywood Theatre",
+    "url": "https://hollywoodtheatre.org/show/werwulf-digital/",
+    "poster": "https://i0.wp.com/hollywoodtheatre.org/wp-content/uploads/2026/12/werwulfdigital1.jpg?fit=600%2C337&ssl=1",
+    "imdb": "https://www.imdb.com/title/tt35514120/",
     "rating": null
   },
   {
@@ -10071,12 +9666,30 @@
     "rating": 7.6
   },
   {
+    "title": "Your Attention Please x Oregon Humanities",
+    "start": "2027-01-14T19:00:00-08:00",
+    "theater": "Tomorrow Theater",
+    "url": "https://tomorrowtheater.org/movies/your-attention-please/",
+    "poster": "https://s3.amazonaws.com/nightjarprod/content/uploads/sites/243/2026/09/29122901/r5iBaVn4xTRF22sz5C6aXYZaatL-scaled.jpg",
+    "imdb": "https://www.imdb.com/title/tt39402045/",
+    "rating": 7.2
+  },
+  {
     "title": "EDDIE COCHRAN: DON\u2019T FORGET ME",
     "start": "2027-01-14T19:30:00-08:00",
     "theater": "Hollywood Theatre",
     "url": "https://hollywoodtheatre.org/show/eddie-cochran-dont-forget-me/",
     "poster": "https://i0.wp.com/hollywoodtheatre.org/wp-content/uploads/2026/12/eddie-cochran1.jpg?fit=800%2C450&ssl=1",
     "imdb": null,
+    "rating": null
+  },
+  {
+    "title": "WERWULF (Digital)",
+    "start": "2027-01-14T21:30:00-08:00",
+    "theater": "Hollywood Theatre",
+    "url": "https://hollywoodtheatre.org/show/werwulf-digital/",
+    "poster": "https://i0.wp.com/hollywoodtheatre.org/wp-content/uploads/2026/12/werwulfdigital1.jpg?fit=600%2C337&ssl=1",
+    "imdb": "https://www.imdb.com/title/tt35514120/",
     "rating": null
   },
   {
@@ -10095,7 +9708,7 @@
     "url": "https://pdx.livingroomtheaters.com/movie/la-gradiva",
     "poster": "https://indy-systems.imgix.net/t49u0ty4pbr7ufbyaxmb9t9zk51q?fit=crop&w=400&h=600&fm=jpeg&auto=format,compress",
     "imdb": "https://www.imdb.com/title/tt36107185/",
-    "rating": 7.5
+    "rating": 7.4
   },
   {
     "title": "40 Years of Fuckin\u2019 Up",
@@ -10152,22 +9765,13 @@
     "rating": 8.1
   },
   {
-    "title": "Who Moves America w/ Q&A",
-    "start": "2027-01-16T16:00:00-08:00",
-    "theater": "Tomorrow Theater",
-    "url": "https://tomorrowtheater.org/movies/who-moves-america-w-qa/",
-    "poster": "https://s3.amazonaws.com/nightjarprod/content/uploads/sites/243/2026/09/15084131/NqC7DoNUYyZde0vK2YDJKoJcnY-scaled.jpg",
-    "imdb": "https://www.imdb.com/title/tt28303275/",
-    "rating": 6.8
-  },
-  {
     "title": "La Gradiva",
     "start": "2027-01-16T18:30:00-08:00",
     "theater": "Living Room Theaters",
     "url": "https://pdx.livingroomtheaters.com/movie/la-gradiva",
     "poster": "https://indy-systems.imgix.net/t49u0ty4pbr7ufbyaxmb9t9zk51q?fit=crop&w=400&h=600&fm=jpeg&auto=format,compress",
     "imdb": "https://www.imdb.com/title/tt36107185/",
-    "rating": 7.5
+    "rating": 7.4
   },
   {
     "title": "Corey Feldman vs. the World",
@@ -10257,7 +9861,7 @@
     "url": "https://pdx.livingroomtheaters.com/movie/la-gradiva",
     "poster": "https://indy-systems.imgix.net/t49u0ty4pbr7ufbyaxmb9t9zk51q?fit=crop&w=400&h=600&fm=jpeg&auto=format,compress",
     "imdb": "https://www.imdb.com/title/tt36107185/",
-    "rating": 7.5
+    "rating": 7.4
   },
   {
     "title": "13th",
@@ -10357,5 +9961,50 @@
     "poster": "https://i0.wp.com/hollywoodtheatre.org/wp-content/uploads/2026/12/gandahar1.jpg?fit=1000%2C547&ssl=1",
     "imdb": "https://www.imdb.com/title/tt0095525/",
     "rating": 6.9
+  },
+  {
+    "title": "WHERE IS THE FRIEND\u2019S HOUSE?",
+    "start": "2027-01-21T16:00:00-08:00",
+    "theater": "Hollywood Theatre",
+    "url": "https://hollywoodtheatre.org/show/where-is-the-friends-house/",
+    "poster": "https://i0.wp.com/hollywoodtheatre.org/wp-content/uploads/2026/11/1_27_2027-WHERE-IS-THE-FRIENDS-HOUSE_.jpg?fit=540%2C303&ssl=1",
+    "imdb": "https://www.imdb.com/title/tt0093342/",
+    "rating": 8.1
+  },
+  {
+    "title": "Studio Ghibli Film Festival",
+    "start": "2027-01-21T16:00:00-08:00",
+    "theater": "OMSI Empirical Theater",
+    "url": "https://omsi.edu/events/studio-ghibli-film-festival/",
+    "poster": "https://omsi.edu/wp-content/uploads/2023/02/Totoro.jpg",
+    "imdb": null,
+    "rating": null
+  },
+  {
+    "title": "Tangles",
+    "start": "2027-01-21T19:00:00-08:00",
+    "theater": "Cinema 21",
+    "url": "https://www.cinema21.com/movie/tangles",
+    "poster": "https://img.vwassets.com/cinema21.com/vertical_a4dfe591-a0ec-4a94-9cea-b851fa2983e7.jpg",
+    "imdb": "https://www.imdb.com/title/tt22183852/",
+    "rating": 8.0
+  },
+  {
+    "title": "All That Jazz",
+    "start": "2027-01-21T19:00:00-08:00",
+    "theater": "Clinton Street Theater",
+    "url": "https://cstpdx.com/event/all-that-jazz/",
+    "poster": "https://cstpdx.com/wp-content/uploads/2026/11/all-that-jazz-scaled.png",
+    "imdb": "https://www.imdb.com/title/tt0078754/",
+    "rating": 7.8
+  },
+  {
+    "title": "VSO presents SUNRISE",
+    "start": "2027-01-21T19:00:00-08:00",
+    "theater": "Kiggins Theatre",
+    "url": "https://www.kigginstheatre.com/movie/vso-presents-sunrise",
+    "poster": "https://indy-systems.imgix.net/w10q2vprnexpqmrvbs3cjjtpgwwb?fit=crop&w=400&h=600&fm=jpeg&auto=format,compress",
+    "imdb": null,
+    "rating": null
   }
 ]

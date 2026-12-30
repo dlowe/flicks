@@ -1,780 +1,6 @@
 [
   {
     "title": "AVENGERS: DOOMSDAY",
-    "start": "2026-12-29T11:15:00-08:00",
-    "theater": "Academy Theater",
-    "url": "https://app.formovietickets.com/?id=academytheater&rtn=862660",
-    "poster": "https://app.formovietickets.com/schedules/graphics/B629D6D56778A97FC1FF36A92F03FAAADA7EB07943F38242EF4BA21697DCC123_200_300_85.jpg",
-    "imdb": "https://www.imdb.com/title/tt21357150/",
-    "rating": 6.6
-  },
-  {
-    "title": "DUNE: PART THREE",
-    "start": "2026-12-29T11:30:00-08:00",
-    "theater": "Academy Theater",
-    "url": "https://app.formovietickets.com/?id=academytheater&rtn=862660",
-    "poster": "https://app.formovietickets.com/schedules/graphics/7EF6480342482E1D23BB8EBEC7924D321D4DC91313EE7BA79CF6332B6FEB511E_200_300_85.jpg",
-    "imdb": "https://www.imdb.com/title/tt31378509/",
-    "rating": 7.8
-  },
-  {
-    "title": "Wild Horse Nine",
-    "start": "2026-12-29T11:30:00-08:00",
-    "theater": "Living Room Theaters",
-    "url": "https://pdx.livingroomtheaters.com/movie/wild-horse-nine",
-    "poster": "https://indy-systems.imgix.net/wsf7pzfjcfanco8l29kc2olpv2i5?fit=crop&w=400&h=600&fm=jpeg&auto=format,compress",
-    "imdb": "https://www.imdb.com/title/tt15799564/",
-    "rating": 8.1
-  },
-  {
-    "title": "WERWULF",
-    "start": "2026-12-29T11:45:00-08:00",
-    "theater": "Academy Theater",
-    "url": "https://app.formovietickets.com/?id=academytheater&rtn=862660",
-    "poster": "https://app.formovietickets.com/schedules/graphics/F69866D03AD3227F2CCDC26197494A94DA0CC76EF16DAB6A201AB374643E3797_200_300_85.jpg",
-    "imdb": "https://www.imdb.com/title/tt35514120/",
-    "rating": 7.6
-  },
-  {
-    "title": "DUNE PART 3",
-    "start": "2026-12-29T11:45:00-08:00",
-    "theater": "Laurelhurst Theater",
-    "url": "https://app.formovietickets.com/?id=laurelhurst&rtn=3677",
-    "poster": null,
-    "imdb": null,
-    "rating": null
-  },
-  {
-    "title": "Werwulf",
-    "start": "2026-12-29T11:45:00-08:00",
-    "theater": "Living Room Theaters",
-    "url": "https://pdx.livingroomtheaters.com/movie/werwulf",
-    "poster": "https://indy-systems.imgix.net/wqqn0diq282zvxjowsisbo12tfbw?fit=crop&w=400&h=600&fm=jpeg&auto=format,compress",
-    "imdb": "https://www.imdb.com/title/tt35514120/",
-    "rating": 7.6
-  },
-  {
-    "title": "All of a Sudden",
-    "start": "2026-12-29T11:50:00-08:00",
-    "theater": "Living Room Theaters",
-    "url": "https://pdx.livingroomtheaters.com/movie/all-of-a-sudden",
-    "poster": "https://indy-systems.imgix.net/dkyah4144a7xc5ez16av8tipr77u?fit=crop&w=400&h=600&fm=jpeg&auto=format,compress",
-    "imdb": "https://www.imdb.com/title/tt36834996/",
-    "rating": 7.8
-  },
-  {
-    "title": "WILDWOOD",
-    "start": "2026-12-29T12:00:00-08:00",
-    "theater": "Laurelhurst Theater",
-    "url": "https://app.formovietickets.com/?id=laurelhurst&rtn=3677",
-    "poster": "https://app.formovietickets.com/schedules/graphics/973EFC45DFE2F07EB4E70D4C835010018611C4E6A3200087D820FEC10C3FBEC4_200_300_85.jpg",
-    "imdb": "https://www.imdb.com/title/tt2056785/",
-    "rating": 8.3
-  },
-  {
-    "title": "Avengers: Doomsday",
-    "start": "2026-12-29T12:00:00-08:00",
-    "theater": "Living Room Theaters",
-    "url": "https://pdx.livingroomtheaters.com/movie/avengers-doomsday",
-    "poster": "https://indy-systems.imgix.net/giczpa8981ad7cw73ekbrviy7n55?fit=crop&w=400&h=600&fm=jpeg&auto=format,compress",
-    "imdb": "https://www.imdb.com/title/tt21357150/",
-    "rating": 6.6
-  },
-  {
-    "title": "WILDWOOD",
-    "start": "2026-12-29T12:00:00-08:00",
-    "theater": "Studio One",
-    "url": "https://app.formovietickets.com/?id=studioone&rtn=895645",
-    "poster": "https://app.formovietickets.com/schedules/graphics/22AEC3EF7F4480876CEA647FCCF6093E57D2133173DA6BCE3A1DF67574079DDB_200_300_85.jpg",
-    "imdb": "https://www.imdb.com/title/tt2056785/",
-    "rating": 8.3
-  },
-  {
-    "title": "JUMANJI: OPEN WORLD",
-    "start": "2026-12-29T12:05:00-08:00",
-    "theater": "Studio One",
-    "url": "https://app.formovietickets.com/?id=studioone&rtn=895645",
-    "poster": "https://app.formovietickets.com/schedules/graphics/92483EA38E89C086F133AFFE97886514E62A79550D12C3A3D3D5B6C5E7E9A2EB_200_300_85.jpg",
-    "imdb": "https://www.imdb.com/title/tt26735127/",
-    "rating": 6.2
-  },
-  {
-    "title": "George Michael: The Faith Tour",
-    "start": "2026-12-29T12:10:00-08:00",
-    "theater": "Living Room Theaters",
-    "url": "https://pdx.livingroomtheaters.com/movie/george-michael-the-faith-tour",
-    "poster": "https://indy-systems.imgix.net/44tbs9iqzsiausg6bjj5hahco032?fit=crop&w=400&h=600&fm=jpeg&auto=format,compress",
-    "imdb": "https://www.imdb.com/title/tt40564737/",
-    "rating": 8.5
-  },
-  {
-    "title": "Dune: Part Three",
-    "start": "2026-12-29T12:15:00-08:00",
-    "theater": "Living Room Theaters",
-    "url": "https://pdx.livingroomtheaters.com/movie/dune-part-three",
-    "poster": "https://indy-systems.imgix.net/9hj9px0aken5a9xfy5sy8m5mzcqi?fit=crop&w=400&h=600&fm=jpeg&auto=format,compress",
-    "imdb": "https://www.imdb.com/title/tt31378509/",
-    "rating": 7.8
-  },
-  {
-    "title": "DUNE PART THREE",
-    "start": "2026-12-29T12:15:00-08:00",
-    "theater": "Moreland Theater",
-    "url": "https://app.formovietickets.com/?id=moreland&rtn=697452",
-    "poster": "https://app.formovietickets.com/schedules/graphics/1BCBCF26DE56025F33B742CBD236F386FF72E51085AC934DFD6A12FE5F45FE24_200_300_85.jpg",
-    "imdb": "https://www.imdb.com/title/tt31378509/",
-    "rating": 7.8
-  },
-  {
-    "title": "DUNE PART THREE",
-    "start": "2026-12-29T12:15:00-08:00",
-    "theater": "Studio One",
-    "url": "https://app.formovietickets.com/?id=studioone&rtn=895645",
-    "poster": "https://app.formovietickets.com/schedules/graphics/1BCBCF26DE56025F33B742CBD236F386FF72E51085AC934DFD6A12FE5F45FE24_200_300_85.jpg",
-    "imdb": "https://www.imdb.com/title/tt31378509/",
-    "rating": 7.8
-  },
-  {
-    "title": "WERWULF",
-    "start": "2026-12-29T12:30:00-08:00",
-    "theater": "Laurelhurst Theater",
-    "url": "https://app.formovietickets.com/?id=laurelhurst&rtn=3677",
-    "poster": "https://app.formovietickets.com/schedules/graphics/F69866D03AD3227F2CCDC26197494A94DA0CC76EF16DAB6A201AB374643E3797_200_300_85.jpg",
-    "imdb": "https://www.imdb.com/title/tt35514120/",
-    "rating": 7.6
-  },
-  {
-    "title": "AVENGERS: DOOMSDAY",
-    "start": "2026-12-29T12:40:00-08:00",
-    "theater": "Studio One",
-    "url": "https://app.formovietickets.com/?id=studioone&rtn=895645",
-    "poster": "https://app.formovietickets.com/schedules/graphics/C8D9E8DBF7E3A535CA309E4F16A4971039BFFCCFA8B8DA2DEE2FBAD47F8BAED1_200_300_85.jpg",
-    "imdb": "https://www.imdb.com/title/tt21357150/",
-    "rating": 6.6
-  },
-  {
-    "title": "THE DEBUT",
-    "start": "2026-12-29T12:45:00-08:00",
-    "theater": "Laurelhurst Theater",
-    "url": "https://app.formovietickets.com/?id=laurelhurst&rtn=3677",
-    "poster": "https://app.formovietickets.com/schedules/graphics/86334F7A0C6EFD8E60B08359BB7210A490C822198CFC1109A588712F591FD6CB_200_300_85.jpg",
-    "imdb": "https://www.imdb.com/title/tt34718200/",
-    "rating": 7.8
-  },
-  {
-    "title": "WERWULF",
-    "start": "2026-12-29T13:05:00-08:00",
-    "theater": "Studio One",
-    "url": "https://app.formovietickets.com/?id=studioone&rtn=895645",
-    "poster": "https://app.formovietickets.com/schedules/graphics/76C62FED21CBA13DCD0C5B3B0731AEC8C2DCBB4BB17F66FD64190247B0495C9D_200_300_85.jpg",
-    "imdb": "https://www.imdb.com/title/tt35514120/",
-    "rating": 7.6
-  },
-  {
-    "title": "DUNE PART THREE INSIDER SCREENINGS",
-    "start": "2026-12-29T13:45:00-08:00",
-    "theater": "Studio One",
-    "url": "https://app.formovietickets.com/?id=studioone&rtn=895645",
-    "poster": "https://app.formovietickets.com/schedules/graphics/2CF73C3B7F2FCF6342E5D3AADB7E87BA05786B0744CCB2CD4EE141715494A152_200_300_85.jpg",
-    "imdb": null,
-    "rating": null
-  },
-  {
-    "title": "Werwulf",
-    "start": "2026-12-29T13:50:00-08:00",
-    "theater": "Living Room Theaters",
-    "url": "https://pdx.livingroomtheaters.com/movie/werwulf",
-    "poster": "https://indy-systems.imgix.net/wqqn0diq282zvxjowsisbo12tfbw?fit=crop&w=400&h=600&fm=jpeg&auto=format,compress",
-    "imdb": "https://www.imdb.com/title/tt35514120/",
-    "rating": 7.6
-  },
-  {
-    "title": "Wild Horse Nine",
-    "start": "2026-12-29T14:10:00-08:00",
-    "theater": "Living Room Theaters",
-    "url": "https://pdx.livingroomtheaters.com/movie/wild-horse-nine",
-    "poster": "https://indy-systems.imgix.net/wsf7pzfjcfanco8l29kc2olpv2i5?fit=crop&w=400&h=600&fm=jpeg&auto=format,compress",
-    "imdb": "https://www.imdb.com/title/tt15799564/",
-    "rating": 8.1
-  },
-  {
-    "title": "AVENGERS: DOOMSDAY",
-    "start": "2026-12-29T14:15:00-08:00",
-    "theater": "Studio One",
-    "url": "https://app.formovietickets.com/?id=studioone&rtn=895645",
-    "poster": "https://app.formovietickets.com/schedules/graphics/C8D9E8DBF7E3A535CA309E4F16A4971039BFFCCFA8B8DA2DEE2FBAD47F8BAED1_200_300_85.jpg",
-    "imdb": "https://www.imdb.com/title/tt21357150/",
-    "rating": 6.6
-  },
-  {
-    "title": "All of a Sudden",
-    "start": "2026-12-29T14:30:00-08:00",
-    "theater": "Living Room Theaters",
-    "url": "https://pdx.livingroomtheaters.com/movie/all-of-a-sudden",
-    "poster": "https://indy-systems.imgix.net/dkyah4144a7xc5ez16av8tipr77u?fit=crop&w=400&h=600&fm=jpeg&auto=format,compress",
-    "imdb": "https://www.imdb.com/title/tt36834996/",
-    "rating": 7.8
-  },
-  {
-    "title": "DUNE PART 3",
-    "start": "2026-12-29T15:00:00-08:00",
-    "theater": "Laurelhurst Theater",
-    "url": "https://app.formovietickets.com/?id=laurelhurst&rtn=3677",
-    "poster": null,
-    "imdb": null,
-    "rating": null
-  },
-  {
-    "title": "JUMANJI: OPEN WORLD",
-    "start": "2026-12-29T15:05:00-08:00",
-    "theater": "Studio One",
-    "url": "https://app.formovietickets.com/?id=studioone&rtn=895645",
-    "poster": "https://app.formovietickets.com/schedules/graphics/92483EA38E89C086F133AFFE97886514E62A79550D12C3A3D3D5B6C5E7E9A2EB_200_300_85.jpg",
-    "imdb": "https://www.imdb.com/title/tt26735127/",
-    "rating": 6.2
-  },
-  {
-    "title": "AVENGERS: DOOMSDAY",
-    "start": "2026-12-29T15:15:00-08:00",
-    "theater": "Academy Theater",
-    "url": "https://app.formovietickets.com/?id=academytheater&rtn=862660",
-    "poster": "https://app.formovietickets.com/schedules/graphics/B629D6D56778A97FC1FF36A92F03FAAADA7EB07943F38242EF4BA21697DCC123_200_300_85.jpg",
-    "imdb": "https://www.imdb.com/title/tt21357150/",
-    "rating": 6.6
-  },
-  {
-    "title": "Avengers: Doomsday",
-    "start": "2026-12-29T15:15:00-08:00",
-    "theater": "Living Room Theaters",
-    "url": "https://pdx.livingroomtheaters.com/movie/avengers-doomsday",
-    "poster": "https://indy-systems.imgix.net/giczpa8981ad7cw73ekbrviy7n55?fit=crop&w=400&h=600&fm=jpeg&auto=format,compress",
-    "imdb": "https://www.imdb.com/title/tt21357150/",
-    "rating": 6.6
-  },
-  {
-    "title": "Avengers: Doomsday",
-    "start": "2026-12-29T15:15:00-08:00",
-    "theater": "St. Johns Cinema",
-    "url": "https://ticketing.useast.veezi.com/purchase/19923?siteToken=wa27tvhkay8eqf8wswr30vk6xg",
-    "poster": "https://ticketing.useast.veezi.com/Media/Poster?siteToken=wa27tvhkay8eqf8wswr30vk6xg&code=0000001664&isHighRes=true",
-    "imdb": "https://www.imdb.com/title/tt21357150/",
-    "rating": 6.6
-  },
-  {
-    "title": "THE DEBUT",
-    "start": "2026-12-29T15:20:00-08:00",
-    "theater": "Laurelhurst Theater",
-    "url": "https://app.formovietickets.com/?id=laurelhurst&rtn=3677",
-    "poster": "https://app.formovietickets.com/schedules/graphics/86334F7A0C6EFD8E60B08359BB7210A490C822198CFC1109A588712F591FD6CB_200_300_85.jpg",
-    "imdb": "https://www.imdb.com/title/tt34718200/",
-    "rating": 7.8
-  },
-  {
-    "title": "WILDWOOD",
-    "start": "2026-12-29T15:25:00-08:00",
-    "theater": "Studio One",
-    "url": "https://app.formovietickets.com/?id=studioone&rtn=895645",
-    "poster": "https://app.formovietickets.com/schedules/graphics/22AEC3EF7F4480876CEA647FCCF6093E57D2133173DA6BCE3A1DF67574079DDB_200_300_85.jpg",
-    "imdb": "https://www.imdb.com/title/tt2056785/",
-    "rating": 8.3
-  },
-  {
-    "title": "DUNE: PART THREE",
-    "start": "2026-12-29T15:30:00-08:00",
-    "theater": "Academy Theater",
-    "url": "https://app.formovietickets.com/?id=academytheater&rtn=862660",
-    "poster": "https://app.formovietickets.com/schedules/graphics/7EF6480342482E1D23BB8EBEC7924D321D4DC91313EE7BA79CF6332B6FEB511E_200_300_85.jpg",
-    "imdb": "https://www.imdb.com/title/tt31378509/",
-    "rating": 7.8
-  },
-  {
-    "title": "Dune: Part Three",
-    "start": "2026-12-29T15:30:00-08:00",
-    "theater": "Cinema 21",
-    "url": "https://www.cinema21.com/movie/dune-part-three",
-    "poster": "https://img.vwassets.com/cinema21.com/vertical_9332ffcd-c24b-4ed6-98c5-39f76672d8d2.jpg",
-    "imdb": "https://www.imdb.com/title/tt31378509/",
-    "rating": 7.8
-  },
-  {
-    "title": "Dune: Part Three",
-    "start": "2026-12-29T15:30:00-08:00",
-    "theater": "Living Room Theaters",
-    "url": "https://pdx.livingroomtheaters.com/movie/dune-part-three",
-    "poster": "https://indy-systems.imgix.net/9hj9px0aken5a9xfy5sy8m5mzcqi?fit=crop&w=400&h=600&fm=jpeg&auto=format,compress",
-    "imdb": "https://www.imdb.com/title/tt31378509/",
-    "rating": 7.8
-  },
-  {
-    "title": "DUNE PART THREE",
-    "start": "2026-12-29T15:30:00-08:00",
-    "theater": "Moreland Theater",
-    "url": "https://app.formovietickets.com/?id=moreland&rtn=697452",
-    "poster": "https://app.formovietickets.com/schedules/graphics/1BCBCF26DE56025F33B742CBD236F386FF72E51085AC934DFD6A12FE5F45FE24_200_300_85.jpg",
-    "imdb": "https://www.imdb.com/title/tt31378509/",
-    "rating": 7.8
-  },
-  {
-    "title": "DUNE PART THREE",
-    "start": "2026-12-29T15:35:00-08:00",
-    "theater": "Studio One",
-    "url": "https://app.formovietickets.com/?id=studioone&rtn=895645",
-    "poster": "https://app.formovietickets.com/schedules/graphics/1BCBCF26DE56025F33B742CBD236F386FF72E51085AC934DFD6A12FE5F45FE24_200_300_85.jpg",
-    "imdb": "https://www.imdb.com/title/tt31378509/",
-    "rating": 7.8
-  },
-  {
-    "title": "The Only Living Pickpocket In New York",
-    "start": "2026-12-29T15:40:00-08:00",
-    "theater": "Living Room Theaters",
-    "url": "https://pdx.livingroomtheaters.com/movie/the-only-living-pickpocket-in-new-york",
-    "poster": "https://indy-systems.imgix.net/cc68fqmdn3ao8pqh94wr0zxinbg1?fit=crop&w=400&h=600&fm=jpeg&auto=format,compress",
-    "imdb": "https://www.imdb.com/title/tt36482679/",
-    "rating": 7.0
-  },
-  {
-    "title": "WERWULF",
-    "start": "2026-12-29T15:45:00-08:00",
-    "theater": "Academy Theater",
-    "url": "https://app.formovietickets.com/?id=academytheater&rtn=862660",
-    "poster": "https://app.formovietickets.com/schedules/graphics/F69866D03AD3227F2CCDC26197494A94DA0CC76EF16DAB6A201AB374643E3797_200_300_85.jpg",
-    "imdb": "https://www.imdb.com/title/tt35514120/",
-    "rating": 7.6
-  },
-  {
-    "title": "Werwulf",
-    "start": "2026-12-29T15:45:00-08:00",
-    "theater": "Cinema 21",
-    "url": "https://www.cinema21.com/movie/werwulf",
-    "poster": "https://img.vwassets.com/cinema21.com/vertical_0c68180d-3b2a-4921-9977-58921a09174d.jpg",
-    "imdb": "https://www.imdb.com/title/tt35514120/",
-    "rating": 7.6
-  },
-  {
-    "title": "WERWULF",
-    "start": "2026-12-29T15:45:00-08:00",
-    "theater": "Laurelhurst Theater",
-    "url": "https://app.formovietickets.com/?id=laurelhurst&rtn=3677",
-    "poster": "https://app.formovietickets.com/schedules/graphics/F69866D03AD3227F2CCDC26197494A94DA0CC76EF16DAB6A201AB374643E3797_200_300_85.jpg",
-    "imdb": "https://www.imdb.com/title/tt35514120/",
-    "rating": 7.6
-  },
-  {
-    "title": "Dune: Part Three",
-    "start": "2026-12-29T15:45:00-08:00",
-    "theater": "St. Johns Cinema",
-    "url": "https://ticketing.useast.veezi.com/purchase/19924?siteToken=wa27tvhkay8eqf8wswr30vk6xg",
-    "poster": "https://ticketing.useast.veezi.com/Media/Poster?siteToken=wa27tvhkay8eqf8wswr30vk6xg&code=0000001656&isHighRes=true",
-    "imdb": "https://www.imdb.com/title/tt31378509/",
-    "rating": 7.8
-  },
-  {
-    "title": "The Debut",
-    "start": "2026-12-29T16:00:00-08:00",
-    "theater": "Cinema 21",
-    "url": "https://www.cinema21.com/movie/the-debut",
-    "poster": "https://img.vwassets.com/cinema21.com/vertical_318a2cc2-20f0-4d73-b608-ed000f74fc59.jpg",
-    "imdb": "https://www.imdb.com/title/tt34718200/",
-    "rating": 7.8
-  },
-  {
-    "title": "WERWULF in 35mm",
-    "start": "2026-12-29T16:00:00-08:00",
-    "theater": "Hollywood Theatre",
-    "url": "https://hollywoodtheatre.org/show/werwulf-in-35mm/",
-    "poster": "https://i0.wp.com/hollywoodtheatre.org/wp-content/uploads/2026/10/werwulf.jpg?fit=1280%2C809&ssl=1",
-    "imdb": "https://www.imdb.com/title/tt35514120/",
-    "rating": 7.6
-  },
-  {
-    "title": "THE DEBUT",
-    "start": "2026-12-29T16:00:00-08:00",
-    "theater": "Laurelhurst Theater",
-    "url": "https://app.formovietickets.com/?id=laurelhurst&rtn=3677",
-    "poster": "https://app.formovietickets.com/schedules/graphics/86334F7A0C6EFD8E60B08359BB7210A490C822198CFC1109A588712F591FD6CB_200_300_85.jpg",
-    "imdb": "https://www.imdb.com/title/tt34718200/",
-    "rating": 7.8
-  },
-  {
-    "title": "WERWULF",
-    "start": "2026-12-29T16:15:00-08:00",
-    "theater": "Studio One",
-    "url": "https://app.formovietickets.com/?id=studioone&rtn=895645",
-    "poster": "https://app.formovietickets.com/schedules/graphics/76C62FED21CBA13DCD0C5B3B0731AEC8C2DCBB4BB17F66FD64190247B0495C9D_200_300_85.jpg",
-    "imdb": "https://www.imdb.com/title/tt35514120/",
-    "rating": 7.6
-  },
-  {
-    "title": "Werwulf",
-    "start": "2026-12-29T16:25:00-08:00",
-    "theater": "Living Room Theaters",
-    "url": "https://pdx.livingroomtheaters.com/movie/werwulf",
-    "poster": "https://indy-systems.imgix.net/wqqn0diq282zvxjowsisbo12tfbw?fit=crop&w=400&h=600&fm=jpeg&auto=format,compress",
-    "imdb": "https://www.imdb.com/title/tt35514120/",
-    "rating": 7.6
-  },
-  {
-    "title": "Wildwood",
-    "start": "2026-12-29T16:35:00-08:00",
-    "theater": "Living Room Theaters",
-    "url": "https://pdx.livingroomtheaters.com/movie/wildwood",
-    "poster": "https://indy-systems.imgix.net/nn9pf8dq1oivvs27l4mwcf21ei9a?fit=crop&w=400&h=600&fm=jpeg&auto=format,compress",
-    "imdb": "https://www.imdb.com/title/tt2056785/",
-    "rating": 8.3
-  },
-  {
-    "title": "The History of Concrete",
-    "start": "2026-12-29T16:40:00-08:00",
-    "theater": "Cinemagic",
-    "url": "https://tickets.thecinemagictheater.com/movie/the-history-of-concrete",
-    "poster": "https://indy-systems.imgix.net/s99fmm8ecfkb69xi24t2mssn8p1j?fit=crop&w=400&h=600&fm=jpeg&auto=format,compress",
-    "imdb": "https://www.imdb.com/title/tt39150234/",
-    "rating": 7.2
-  },
-  {
-    "title": "WERWULF",
-    "start": "2026-12-29T16:50:00-08:00",
-    "theater": "Kiggins Theatre",
-    "url": "https://www.kigginstheatre.com/movie/werwulf",
-    "poster": "https://indy-systems.imgix.net/emht4syqnpau8b81ovcyybodyvsx?fit=crop&w=400&h=600&fm=jpeg&auto=format,compress",
-    "imdb": "https://www.imdb.com/title/tt35514120/",
-    "rating": 7.6
-  },
-  {
-    "title": "THE DEBUT",
-    "start": "2026-12-29T17:00:00-08:00",
-    "theater": "Hollywood Theatre",
-    "url": "https://hollywoodtheatre.org/show/the-debut/",
-    "poster": "https://i0.wp.com/hollywoodtheatre.org/wp-content/uploads/2026/11/debut1.jpg?fit=1280%2C853&ssl=1",
-    "imdb": "https://www.imdb.com/title/tt34718200/",
-    "rating": 7.8
-  },
-  {
-    "title": "WILDWOOD",
-    "start": "2026-12-29T17:00:00-08:00",
-    "theater": "Studio One",
-    "url": "https://app.formovietickets.com/?id=studioone&rtn=895645",
-    "poster": "https://app.formovietickets.com/schedules/graphics/22AEC3EF7F4480876CEA647FCCF6093E57D2133173DA6BCE3A1DF67574079DDB_200_300_85.jpg",
-    "imdb": "https://www.imdb.com/title/tt2056785/",
-    "rating": 8.3
-  },
-  {
-    "title": "DUNE PART THREE",
-    "start": "2026-12-29T17:20:00-08:00",
-    "theater": "Studio One",
-    "url": "https://app.formovietickets.com/?id=studioone&rtn=895645",
-    "poster": "https://app.formovietickets.com/schedules/graphics/1BCBCF26DE56025F33B742CBD236F386FF72E51085AC934DFD6A12FE5F45FE24_200_300_85.jpg",
-    "imdb": "https://www.imdb.com/title/tt31378509/",
-    "rating": 7.8
-  },
-  {
-    "title": "The Only Living Pickpocket In New York",
-    "start": "2026-12-29T17:35:00-08:00",
-    "theater": "Living Room Theaters",
-    "url": "https://pdx.livingroomtheaters.com/movie/the-only-living-pickpocket-in-new-york",
-    "poster": "https://indy-systems.imgix.net/cc68fqmdn3ao8pqh94wr0zxinbg1?fit=crop&w=400&h=600&fm=jpeg&auto=format,compress",
-    "imdb": "https://www.imdb.com/title/tt36482679/",
-    "rating": 7.0
-  },
-  {
-    "title": "DUNE: PART 3 in 70mm",
-    "start": "2026-12-29T18:00:00-08:00",
-    "theater": "Hollywood Theatre",
-    "url": "https://hollywoodtheatre.org/show/dune-part-3-in-70mm/",
-    "poster": "https://i0.wp.com/hollywoodtheatre.org/wp-content/uploads/2026/08/dune33.jpg?fit=540%2C237&ssl=1",
-    "imdb": null,
-    "rating": null
-  },
-  {
-    "title": "AVENGERS: DOOMSDAY",
-    "start": "2026-12-29T18:05:00-08:00",
-    "theater": "Studio One",
-    "url": "https://app.formovietickets.com/?id=studioone&rtn=895645",
-    "poster": "https://app.formovietickets.com/schedules/graphics/C8D9E8DBF7E3A535CA309E4F16A4971039BFFCCFA8B8DA2DEE2FBAD47F8BAED1_200_300_85.jpg",
-    "imdb": "https://www.imdb.com/title/tt21357150/",
-    "rating": 6.6
-  },
-  {
-    "title": "DUNE PART 3",
-    "start": "2026-12-29T18:15:00-08:00",
-    "theater": "Laurelhurst Theater",
-    "url": "https://app.formovietickets.com/?id=laurelhurst&rtn=3677",
-    "poster": null,
-    "imdb": null,
-    "rating": null
-  },
-  {
-    "title": "All of a Sudden",
-    "start": "2026-12-29T18:15:00-08:00",
-    "theater": "Living Room Theaters",
-    "url": "https://pdx.livingroomtheaters.com/movie/all-of-a-sudden",
-    "poster": "https://indy-systems.imgix.net/dkyah4144a7xc5ez16av8tipr77u?fit=crop&w=400&h=600&fm=jpeg&auto=format,compress",
-    "imdb": "https://www.imdb.com/title/tt36834996/",
-    "rating": 7.8
-  },
-  {
-    "title": "JUMANJI: OPEN WORLD",
-    "start": "2026-12-29T18:15:00-08:00",
-    "theater": "Studio One",
-    "url": "https://app.formovietickets.com/?id=studioone&rtn=895645",
-    "poster": "https://app.formovietickets.com/schedules/graphics/92483EA38E89C086F133AFFE97886514E62A79550D12C3A3D3D5B6C5E7E9A2EB_200_300_85.jpg",
-    "imdb": "https://www.imdb.com/title/tt26735127/",
-    "rating": 6.2
-  },
-  {
-    "title": "WERWULF",
-    "start": "2026-12-29T18:30:00-08:00",
-    "theater": "Laurelhurst Theater",
-    "url": "https://app.formovietickets.com/?id=laurelhurst&rtn=3677",
-    "poster": "https://app.formovietickets.com/schedules/graphics/F69866D03AD3227F2CCDC26197494A94DA0CC76EF16DAB6A201AB374643E3797_200_300_85.jpg",
-    "imdb": "https://www.imdb.com/title/tt35514120/",
-    "rating": 7.6
-  },
-  {
-    "title": "Wild Horse Nine",
-    "start": "2026-12-29T18:30:00-08:00",
-    "theater": "Living Room Theaters",
-    "url": "https://pdx.livingroomtheaters.com/movie/wild-horse-nine",
-    "poster": "https://indy-systems.imgix.net/wsf7pzfjcfanco8l29kc2olpv2i5?fit=crop&w=400&h=600&fm=jpeg&auto=format,compress",
-    "imdb": "https://www.imdb.com/title/tt15799564/",
-    "rating": 8.1
-  },
-  {
-    "title": "AVENGERS: DOOMSDAY",
-    "start": "2026-12-29T18:45:00-08:00",
-    "theater": "Academy Theater",
-    "url": "https://app.formovietickets.com/?id=academytheater&rtn=862660",
-    "poster": "https://app.formovietickets.com/schedules/graphics/B629D6D56778A97FC1FF36A92F03FAAADA7EB07943F38242EF4BA21697DCC123_200_300_85.jpg",
-    "imdb": "https://www.imdb.com/title/tt21357150/",
-    "rating": 6.6
-  },
-  {
-    "title": "Dune: Part Three",
-    "start": "2026-12-29T18:45:00-08:00",
-    "theater": "Cinema 21",
-    "url": "https://www.cinema21.com/movie/dune-part-three",
-    "poster": "https://img.vwassets.com/cinema21.com/vertical_9332ffcd-c24b-4ed6-98c5-39f76672d8d2.jpg",
-    "imdb": "https://www.imdb.com/title/tt31378509/",
-    "rating": 7.8
-  },
-  {
-    "title": "THE DEBUT",
-    "start": "2026-12-29T18:45:00-08:00",
-    "theater": "Laurelhurst Theater",
-    "url": "https://app.formovietickets.com/?id=laurelhurst&rtn=3677",
-    "poster": "https://app.formovietickets.com/schedules/graphics/86334F7A0C6EFD8E60B08359BB7210A490C822198CFC1109A588712F591FD6CB_200_300_85.jpg",
-    "imdb": "https://www.imdb.com/title/tt34718200/",
-    "rating": 7.8
-  },
-  {
-    "title": "Dune: Part Three",
-    "start": "2026-12-29T18:45:00-08:00",
-    "theater": "Living Room Theaters",
-    "url": "https://pdx.livingroomtheaters.com/movie/dune-part-three",
-    "poster": "https://indy-systems.imgix.net/9hj9px0aken5a9xfy5sy8m5mzcqi?fit=crop&w=400&h=600&fm=jpeg&auto=format,compress",
-    "imdb": "https://www.imdb.com/title/tt31378509/",
-    "rating": 7.8
-  },
-  {
-    "title": "DUNE PART THREE",
-    "start": "2026-12-29T18:45:00-08:00",
-    "theater": "Moreland Theater",
-    "url": "https://app.formovietickets.com/?id=moreland&rtn=697452",
-    "poster": "https://app.formovietickets.com/schedules/graphics/1BCBCF26DE56025F33B742CBD236F386FF72E51085AC934DFD6A12FE5F45FE24_200_300_85.jpg",
-    "imdb": "https://www.imdb.com/title/tt31378509/",
-    "rating": 7.8
-  },
-  {
-    "title": "WILDWOOD",
-    "start": "2026-12-29T18:45:00-08:00",
-    "theater": "Studio One",
-    "url": "https://app.formovietickets.com/?id=studioone&rtn=895645",
-    "poster": "https://app.formovietickets.com/schedules/graphics/22AEC3EF7F4480876CEA647FCCF6093E57D2133173DA6BCE3A1DF67574079DDB_200_300_85.jpg",
-    "imdb": "https://www.imdb.com/title/tt2056785/",
-    "rating": 8.3
-  },
-  {
-    "title": "DUNE: PART THREE",
-    "start": "2026-12-29T19:00:00-08:00",
-    "theater": "Academy Theater",
-    "url": "https://app.formovietickets.com/?id=academytheater&rtn=862660",
-    "poster": "https://app.formovietickets.com/schedules/graphics/7EF6480342482E1D23BB8EBEC7924D321D4DC91313EE7BA79CF6332B6FEB511E_200_300_85.jpg",
-    "imdb": "https://www.imdb.com/title/tt31378509/",
-    "rating": 7.8
-  },
-  {
-    "title": "The Debut",
-    "start": "2026-12-29T19:00:00-08:00",
-    "theater": "Cinema 21",
-    "url": "https://www.cinema21.com/movie/the-debut",
-    "poster": "https://img.vwassets.com/cinema21.com/vertical_318a2cc2-20f0-4d73-b608-ed000f74fc59.jpg",
-    "imdb": "https://www.imdb.com/title/tt34718200/",
-    "rating": 7.8
-  },
-  {
-    "title": "Primetime",
-    "start": "2026-12-29T19:00:00-08:00",
-    "theater": "Cinemagic",
-    "url": "https://tickets.thecinemagictheater.com/movie/primetime",
-    "poster": "https://indy-systems.imgix.net/nzsw4z07nnulcxmh3fenin9guhr3?fit=crop&w=400&h=600&fm=jpeg&auto=format,compress",
-    "imdb": "https://www.imdb.com/title/tt34206385/",
-    "rating": 6.8
-  },
-  {
-    "title": "WERWULF in 35mm",
-    "start": "2026-12-29T19:00:00-08:00",
-    "theater": "Hollywood Theatre",
-    "url": "https://hollywoodtheatre.org/show/werwulf-in-35mm/",
-    "poster": "https://i0.wp.com/hollywoodtheatre.org/wp-content/uploads/2026/10/werwulf.jpg?fit=1280%2C809&ssl=1",
-    "imdb": "https://www.imdb.com/title/tt35514120/",
-    "rating": 7.6
-  },
-  {
-    "title": "WERWULF",
-    "start": "2026-12-29T19:00:00-08:00",
-    "theater": "Laurelhurst Theater",
-    "url": "https://app.formovietickets.com/?id=laurelhurst&rtn=3677",
-    "poster": "https://app.formovietickets.com/schedules/graphics/F69866D03AD3227F2CCDC26197494A94DA0CC76EF16DAB6A201AB374643E3797_200_300_85.jpg",
-    "imdb": "https://www.imdb.com/title/tt35514120/",
-    "rating": 7.6
-  },
-  {
-    "title": "Werwulf",
-    "start": "2026-12-29T19:00:00-08:00",
-    "theater": "Living Room Theaters",
-    "url": "https://pdx.livingroomtheaters.com/movie/werwulf",
-    "poster": "https://indy-systems.imgix.net/wqqn0diq282zvxjowsisbo12tfbw?fit=crop&w=400&h=600&fm=jpeg&auto=format,compress",
-    "imdb": "https://www.imdb.com/title/tt35514120/",
-    "rating": 7.6
-  },
-  {
-    "title": "DUNE PART THREE",
-    "start": "2026-12-29T19:00:00-08:00",
-    "theater": "Studio One",
-    "url": "https://app.formovietickets.com/?id=studioone&rtn=895645",
-    "poster": "https://app.formovietickets.com/schedules/graphics/1BCBCF26DE56025F33B742CBD236F386FF72E51085AC934DFD6A12FE5F45FE24_200_300_85.jpg",
-    "imdb": "https://www.imdb.com/title/tt31378509/",
-    "rating": 7.8
-  },
-  {
-    "title": "WERWULF",
-    "start": "2026-12-29T19:15:00-08:00",
-    "theater": "Academy Theater",
-    "url": "https://app.formovietickets.com/?id=academytheater&rtn=862660",
-    "poster": "https://app.formovietickets.com/schedules/graphics/F69866D03AD3227F2CCDC26197494A94DA0CC76EF16DAB6A201AB374643E3797_200_300_85.jpg",
-    "imdb": "https://www.imdb.com/title/tt35514120/",
-    "rating": 7.6
-  },
-  {
-    "title": "Werwulf",
-    "start": "2026-12-29T19:15:00-08:00",
-    "theater": "Cinema 21",
-    "url": "https://www.cinema21.com/movie/werwulf",
-    "poster": "https://img.vwassets.com/cinema21.com/vertical_0c68180d-3b2a-4921-9977-58921a09174d.jpg",
-    "imdb": "https://www.imdb.com/title/tt35514120/",
-    "rating": 7.6
-  },
-  {
-    "title": "Avengers: Doomsday",
-    "start": "2026-12-29T19:15:00-08:00",
-    "theater": "Living Room Theaters",
-    "url": "https://pdx.livingroomtheaters.com/movie/avengers-doomsday",
-    "poster": "https://indy-systems.imgix.net/giczpa8981ad7cw73ekbrviy7n55?fit=crop&w=400&h=600&fm=jpeg&auto=format,compress",
-    "imdb": "https://www.imdb.com/title/tt21357150/",
-    "rating": 6.6
-  },
-  {
-    "title": "Avengers: Doomsday",
-    "start": "2026-12-29T19:15:00-08:00",
-    "theater": "St. Johns Cinema",
-    "url": "https://ticketing.useast.veezi.com/purchase/19962?siteToken=wa27tvhkay8eqf8wswr30vk6xg",
-    "poster": "https://ticketing.useast.veezi.com/Media/Poster?siteToken=wa27tvhkay8eqf8wswr30vk6xg&code=0000001664&isHighRes=true",
-    "imdb": "https://www.imdb.com/title/tt21357150/",
-    "rating": 6.6
-  },
-  {
-    "title": "WERWULF",
-    "start": "2026-12-29T19:15:00-08:00",
-    "theater": "Studio One",
-    "url": "https://app.formovietickets.com/?id=studioone&rtn=895645",
-    "poster": "https://app.formovietickets.com/schedules/graphics/76C62FED21CBA13DCD0C5B3B0731AEC8C2DCBB4BB17F66FD64190247B0495C9D_200_300_85.jpg",
-    "imdb": "https://www.imdb.com/title/tt35514120/",
-    "rating": 7.6
-  },
-  {
-    "title": "THE DEBUT",
-    "start": "2026-12-29T19:30:00-08:00",
-    "theater": "Hollywood Theatre",
-    "url": "https://hollywoodtheatre.org/show/the-debut/",
-    "poster": "https://i0.wp.com/hollywoodtheatre.org/wp-content/uploads/2026/11/debut1.jpg?fit=1280%2C853&ssl=1",
-    "imdb": "https://www.imdb.com/title/tt34718200/",
-    "rating": 7.8
-  },
-  {
-    "title": "WERWULF",
-    "start": "2026-12-29T19:30:00-08:00",
-    "theater": "Kiggins Theatre",
-    "url": "https://www.kigginstheatre.com/movie/werwulf",
-    "poster": "https://indy-systems.imgix.net/emht4syqnpau8b81ovcyybodyvsx?fit=crop&w=400&h=600&fm=jpeg&auto=format,compress",
-    "imdb": "https://www.imdb.com/title/tt35514120/",
-    "rating": 7.6
-  },
-  {
-    "title": "George Michael: The Faith Tour",
-    "start": "2026-12-29T19:30:00-08:00",
-    "theater": "Living Room Theaters",
-    "url": "https://pdx.livingroomtheaters.com/movie/george-michael-the-faith-tour",
-    "poster": "https://indy-systems.imgix.net/44tbs9iqzsiausg6bjj5hahco032?fit=crop&w=400&h=600&fm=jpeg&auto=format,compress",
-    "imdb": "https://www.imdb.com/title/tt40564737/",
-    "rating": 8.5
-  },
-  {
-    "title": "Dune: Part Three",
-    "start": "2026-12-29T19:45:00-08:00",
-    "theater": "St. Johns Cinema",
-    "url": "https://ticketing.useast.veezi.com/purchase/19926?siteToken=wa27tvhkay8eqf8wswr30vk6xg",
-    "poster": "https://ticketing.useast.veezi.com/Media/Poster?siteToken=wa27tvhkay8eqf8wswr30vk6xg&code=0000001656&isHighRes=true",
-    "imdb": "https://www.imdb.com/title/tt31378509/",
-    "rating": 7.8
-  },
-  {
-    "title": "DUNE PART THREE",
-    "start": "2026-12-29T20:20:00-08:00",
-    "theater": "Studio One",
-    "url": "https://app.formovietickets.com/?id=studioone&rtn=895645",
-    "poster": "https://app.formovietickets.com/schedules/graphics/1BCBCF26DE56025F33B742CBD236F386FF72E51085AC934DFD6A12FE5F45FE24_200_300_85.jpg",
-    "imdb": "https://www.imdb.com/title/tt31378509/",
-    "rating": 7.8
-  },
-  {
-    "title": "AVENGERS: DOOMSDAY",
-    "start": "2026-12-29T20:45:00-08:00",
-    "theater": "Studio One",
-    "url": "https://app.formovietickets.com/?id=studioone&rtn=895645",
-    "poster": "https://app.formovietickets.com/schedules/graphics/C8D9E8DBF7E3A535CA309E4F16A4971039BFFCCFA8B8DA2DEE2FBAD47F8BAED1_200_300_85.jpg",
-    "imdb": "https://www.imdb.com/title/tt21357150/",
-    "rating": 6.6
-  },
-  {
-    "title": "JUMANJI: OPEN WORLD",
-    "start": "2026-12-29T21:15:00-08:00",
-    "theater": "Studio One",
-    "url": "https://app.formovietickets.com/?id=studioone&rtn=895645",
-    "poster": "https://app.formovietickets.com/schedules/graphics/92483EA38E89C086F133AFFE97886514E62A79550D12C3A3D3D5B6C5E7E9A2EB_200_300_85.jpg",
-    "imdb": "https://www.imdb.com/title/tt26735127/",
-    "rating": 6.2
-  },
-  {
-    "title": "WERWULF",
-    "start": "2026-12-29T21:35:00-08:00",
-    "theater": "Studio One",
-    "url": "https://app.formovietickets.com/?id=studioone&rtn=895645",
-    "poster": "https://app.formovietickets.com/schedules/graphics/76C62FED21CBA13DCD0C5B3B0731AEC8C2DCBB4BB17F66FD64190247B0495C9D_200_300_85.jpg",
-    "imdb": "https://www.imdb.com/title/tt35514120/",
-    "rating": 7.6
-  },
-  {
-    "title": "AVENGERS: DOOMSDAY",
     "start": "2026-12-30T11:15:00-08:00",
     "theater": "Academy Theater",
     "url": "https://app.formovietickets.com/?id=academytheater&rtn=862660",
@@ -2367,6 +1593,15 @@
     "rating": 7.8
   },
   {
+    "title": "Wild Horse Nine",
+    "start": "2027-01-01T11:30:00-08:00",
+    "theater": "Living Room Theaters",
+    "url": "https://pdx.livingroomtheaters.com/movie/wild-horse-nine",
+    "poster": "https://indy-systems.imgix.net/wsf7pzfjcfanco8l29kc2olpv2i5?fit=crop&w=400&h=600&fm=jpeg&auto=format,compress",
+    "imdb": "https://www.imdb.com/title/tt15799564/",
+    "rating": 8.1
+  },
+  {
     "title": "Avengers: Doomsday",
     "start": "2027-01-01T11:30:00-08:00",
     "theater": "St. Johns Cinema",
@@ -2394,6 +1629,24 @@
     "rating": null
   },
   {
+    "title": "Werwulf",
+    "start": "2027-01-01T11:45:00-08:00",
+    "theater": "Living Room Theaters",
+    "url": "https://pdx.livingroomtheaters.com/movie/werwulf",
+    "poster": "https://indy-systems.imgix.net/wqqn0diq282zvxjowsisbo12tfbw?fit=crop&w=400&h=600&fm=jpeg&auto=format,compress",
+    "imdb": "https://www.imdb.com/title/tt35514120/",
+    "rating": 7.6
+  },
+  {
+    "title": "The Friend's House is Here",
+    "start": "2027-01-01T11:50:00-08:00",
+    "theater": "Living Room Theaters",
+    "url": "https://pdx.livingroomtheaters.com/movie/the-friends-house-is-here",
+    "poster": "https://indy-systems.imgix.net/aeoastqd0oxxbqchsdu327mw8pcb?fit=crop&w=400&h=600&fm=jpeg&auto=format,compress",
+    "imdb": "https://www.imdb.com/title/tt38980819/",
+    "rating": 6.9
+  },
+  {
     "title": "WILD HORSE NINE",
     "start": "2027-01-01T12:00:00-08:00",
     "theater": "Laurelhurst Theater",
@@ -2401,6 +1654,24 @@
     "poster": "https://app.formovietickets.com/schedules/graphics/6B2A0BB2F03E65B14708AF11CBE2C44F65A8C864DB2A708A645C26DAE012A838_200_300_85.jpg",
     "imdb": "https://www.imdb.com/title/tt15799564/",
     "rating": 8.1
+  },
+  {
+    "title": "All of a Sudden",
+    "start": "2027-01-01T12:00:00-08:00",
+    "theater": "Living Room Theaters",
+    "url": "https://pdx.livingroomtheaters.com/movie/all-of-a-sudden",
+    "poster": "https://indy-systems.imgix.net/dkyah4144a7xc5ez16av8tipr77u?fit=crop&w=400&h=600&fm=jpeg&auto=format,compress",
+    "imdb": "https://www.imdb.com/title/tt36834996/",
+    "rating": 7.8
+  },
+  {
+    "title": "Avengers: Doomsday",
+    "start": "2027-01-01T12:00:00-08:00",
+    "theater": "Living Room Theaters",
+    "url": "https://pdx.livingroomtheaters.com/movie/avengers-doomsday",
+    "poster": "https://indy-systems.imgix.net/giczpa8981ad7cw73ekbrviy7n55?fit=crop&w=400&h=600&fm=jpeg&auto=format,compress",
+    "imdb": "https://www.imdb.com/title/tt21357150/",
+    "rating": 6.6
   },
   {
     "title": "Dune: Part Three",
@@ -2484,6 +1755,15 @@
     "rating": 6.6
   },
   {
+    "title": "Werwulf",
+    "start": "2027-01-01T13:50:00-08:00",
+    "theater": "Living Room Theaters",
+    "url": "https://pdx.livingroomtheaters.com/movie/werwulf",
+    "poster": "https://indy-systems.imgix.net/wqqn0diq282zvxjowsisbo12tfbw?fit=crop&w=400&h=600&fm=jpeg&auto=format,compress",
+    "imdb": "https://www.imdb.com/title/tt35514120/",
+    "rating": 7.6
+  },
+  {
     "title": "THE DEBUT",
     "start": "2027-01-01T14:00:00-08:00",
     "theater": "Hollywood Theatre",
@@ -2491,6 +1771,24 @@
     "poster": "https://i0.wp.com/hollywoodtheatre.org/wp-content/uploads/2026/11/debut1.jpg?fit=1280%2C853&ssl=1",
     "imdb": "https://www.imdb.com/title/tt34718200/",
     "rating": 7.8
+  },
+  {
+    "title": "The Only Living Pickpocket In New York",
+    "start": "2027-01-01T14:00:00-08:00",
+    "theater": "Living Room Theaters",
+    "url": "https://pdx.livingroomtheaters.com/movie/the-only-living-pickpocket-in-new-york",
+    "poster": "https://indy-systems.imgix.net/cc68fqmdn3ao8pqh94wr0zxinbg1?fit=crop&w=400&h=600&fm=jpeg&auto=format,compress",
+    "imdb": "https://www.imdb.com/title/tt36482679/",
+    "rating": 7.0
+  },
+  {
+    "title": "Wild Horse Nine",
+    "start": "2027-01-01T14:10:00-08:00",
+    "theater": "Living Room Theaters",
+    "url": "https://pdx.livingroomtheaters.com/movie/wild-horse-nine",
+    "poster": "https://indy-systems.imgix.net/wsf7pzfjcfanco8l29kc2olpv2i5?fit=crop&w=400&h=600&fm=jpeg&auto=format,compress",
+    "imdb": "https://www.imdb.com/title/tt15799564/",
+    "rating": 8.1
   },
   {
     "title": "DUNE: PART 3 (Digital)",
@@ -2567,6 +1865,15 @@
   {
     "title": "Avengers: Doomsday",
     "start": "2027-01-01T15:15:00-08:00",
+    "theater": "Living Room Theaters",
+    "url": "https://pdx.livingroomtheaters.com/movie/avengers-doomsday",
+    "poster": "https://indy-systems.imgix.net/giczpa8981ad7cw73ekbrviy7n55?fit=crop&w=400&h=600&fm=jpeg&auto=format,compress",
+    "imdb": "https://www.imdb.com/title/tt21357150/",
+    "rating": 6.6
+  },
+  {
+    "title": "Avengers: Doomsday",
+    "start": "2027-01-01T15:15:00-08:00",
     "theater": "St. Johns Cinema",
     "url": "https://ticketing.useast.veezi.com/purchase/19969?siteToken=wa27tvhkay8eqf8wswr30vk6xg",
     "poster": "https://ticketing.useast.veezi.com/Media/Poster?siteToken=wa27tvhkay8eqf8wswr30vk6xg&code=0000001664&isHighRes=true",
@@ -2637,6 +1944,15 @@
     "rating": 7.6
   },
   {
+    "title": "All of a Sudden",
+    "start": "2027-01-01T15:45:00-08:00",
+    "theater": "Living Room Theaters",
+    "url": "https://pdx.livingroomtheaters.com/movie/all-of-a-sudden",
+    "poster": "https://indy-systems.imgix.net/dkyah4144a7xc5ez16av8tipr77u?fit=crop&w=400&h=600&fm=jpeg&auto=format,compress",
+    "imdb": "https://www.imdb.com/title/tt36834996/",
+    "rating": 7.8
+  },
+  {
     "title": "Dune: Part Three",
     "start": "2027-01-01T15:45:00-08:00",
     "theater": "St. Johns Cinema",
@@ -2655,6 +1971,15 @@
     "rating": 7.8
   },
   {
+    "title": "The Friend's House is Here",
+    "start": "2027-01-01T16:00:00-08:00",
+    "theater": "Living Room Theaters",
+    "url": "https://pdx.livingroomtheaters.com/movie/the-friends-house-is-here",
+    "poster": "https://indy-systems.imgix.net/aeoastqd0oxxbqchsdu327mw8pcb?fit=crop&w=400&h=600&fm=jpeg&auto=format,compress",
+    "imdb": "https://www.imdb.com/title/tt38980819/",
+    "rating": 6.9
+  },
+  {
     "title": "WERWULF in 35mm",
     "start": "2027-01-01T16:15:00-08:00",
     "theater": "Hollywood Theatre",
@@ -2662,6 +1987,24 @@
     "poster": "https://i0.wp.com/hollywoodtheatre.org/wp-content/uploads/2026/10/werwulf.jpg?fit=1280%2C809&ssl=1",
     "imdb": "https://www.imdb.com/title/tt35514120/",
     "rating": 7.6
+  },
+  {
+    "title": "Werwulf",
+    "start": "2027-01-01T16:20:00-08:00",
+    "theater": "Living Room Theaters",
+    "url": "https://pdx.livingroomtheaters.com/movie/werwulf",
+    "poster": "https://indy-systems.imgix.net/wqqn0diq282zvxjowsisbo12tfbw?fit=crop&w=400&h=600&fm=jpeg&auto=format,compress",
+    "imdb": "https://www.imdb.com/title/tt35514120/",
+    "rating": 7.6
+  },
+  {
+    "title": "Wildwood",
+    "start": "2027-01-01T16:35:00-08:00",
+    "theater": "Living Room Theaters",
+    "url": "https://pdx.livingroomtheaters.com/movie/wildwood",
+    "poster": "https://indy-systems.imgix.net/nn9pf8dq1oivvs27l4mwcf21ei9a?fit=crop&w=400&h=600&fm=jpeg&auto=format,compress",
+    "imdb": "https://www.imdb.com/title/tt2056785/",
+    "rating": 8.3
   },
   {
     "title": "WERWULF",
@@ -2709,6 +2052,15 @@
     "rating": 6.6
   },
   {
+    "title": "All of a Sudden",
+    "start": "2027-01-01T18:10:00-08:00",
+    "theater": "Living Room Theaters",
+    "url": "https://pdx.livingroomtheaters.com/movie/all-of-a-sudden",
+    "poster": "https://indy-systems.imgix.net/dkyah4144a7xc5ez16av8tipr77u?fit=crop&w=400&h=600&fm=jpeg&auto=format,compress",
+    "imdb": "https://www.imdb.com/title/tt36834996/",
+    "rating": 7.8
+  },
+  {
     "title": "AVENGERS: DOOMSDAY",
     "start": "2027-01-01T18:15:00-08:00",
     "theater": "Academy Theater",
@@ -2725,6 +2077,15 @@
     "poster": null,
     "imdb": null,
     "rating": null
+  },
+  {
+    "title": "Avengers: Doomsday",
+    "start": "2027-01-01T18:25:00-08:00",
+    "theater": "Living Room Theaters",
+    "url": "https://pdx.livingroomtheaters.com/movie/avengers-doomsday",
+    "poster": "https://indy-systems.imgix.net/giczpa8981ad7cw73ekbrviy7n55?fit=crop&w=400&h=600&fm=jpeg&auto=format,compress",
+    "imdb": "https://www.imdb.com/title/tt21357150/",
+    "rating": 6.6
   },
   {
     "title": "WERWULF",
@@ -2851,6 +2212,24 @@
     "poster": "https://app.formovietickets.com/schedules/graphics/F69866D03AD3227F2CCDC26197494A94DA0CC76EF16DAB6A201AB374643E3797_200_300_85.jpg",
     "imdb": "https://www.imdb.com/title/tt35514120/",
     "rating": 7.6
+  },
+  {
+    "title": "Werwulf",
+    "start": "2027-01-01T19:00:00-08:00",
+    "theater": "Living Room Theaters",
+    "url": "https://pdx.livingroomtheaters.com/movie/werwulf",
+    "poster": "https://indy-systems.imgix.net/wqqn0diq282zvxjowsisbo12tfbw?fit=crop&w=400&h=600&fm=jpeg&auto=format,compress",
+    "imdb": "https://www.imdb.com/title/tt35514120/",
+    "rating": 7.6
+  },
+  {
+    "title": "Wild Horse Nine",
+    "start": "2027-01-01T19:15:00-08:00",
+    "theater": "Living Room Theaters",
+    "url": "https://pdx.livingroomtheaters.com/movie/wild-horse-nine",
+    "poster": "https://indy-systems.imgix.net/wsf7pzfjcfanco8l29kc2olpv2i5?fit=crop&w=400&h=600&fm=jpeg&auto=format,compress",
+    "imdb": "https://www.imdb.com/title/tt15799564/",
+    "rating": 8.1
   },
   {
     "title": "Avengers: Doomsday",
@@ -2988,6 +2367,15 @@
     "rating": null
   },
   {
+    "title": "Avengers: Doomsday",
+    "start": "2027-01-01T21:30:00-08:00",
+    "theater": "Living Room Theaters",
+    "url": "https://pdx.livingroomtheaters.com/movie/avengers-doomsday",
+    "poster": "https://indy-systems.imgix.net/giczpa8981ad7cw73ekbrviy7n55?fit=crop&w=400&h=600&fm=jpeg&auto=format,compress",
+    "imdb": "https://www.imdb.com/title/tt21357150/",
+    "rating": 6.6
+  },
+  {
     "title": "DUNE PART THREE",
     "start": "2027-01-01T21:35:00-08:00",
     "theater": "Studio One",
@@ -3033,6 +2421,15 @@
     "rating": 8.1
   },
   {
+    "title": "The Friend's House is Here",
+    "start": "2027-01-01T21:45:00-08:00",
+    "theater": "Living Room Theaters",
+    "url": "https://pdx.livingroomtheaters.com/movie/the-friends-house-is-here",
+    "poster": "https://indy-systems.imgix.net/aeoastqd0oxxbqchsdu327mw8pcb?fit=crop&w=400&h=600&fm=jpeg&auto=format,compress",
+    "imdb": "https://www.imdb.com/title/tt38980819/",
+    "rating": 6.9
+  },
+  {
     "title": "Werwulf",
     "start": "2027-01-01T21:50:00-08:00",
     "theater": "Cinema 21",
@@ -3040,6 +2437,78 @@
     "poster": "https://img.vwassets.com/cinema21.com/vertical_0c68180d-3b2a-4921-9977-58921a09174d.jpg",
     "imdb": "https://www.imdb.com/title/tt35514120/",
     "rating": 7.6
+  },
+  {
+    "title": "Wild Horse Nine",
+    "start": "2027-01-01T21:50:00-08:00",
+    "theater": "Living Room Theaters",
+    "url": "https://pdx.livingroomtheaters.com/movie/wild-horse-nine",
+    "poster": "https://indy-systems.imgix.net/wsf7pzfjcfanco8l29kc2olpv2i5?fit=crop&w=400&h=600&fm=jpeg&auto=format,compress",
+    "imdb": "https://www.imdb.com/title/tt15799564/",
+    "rating": 8.1
+  },
+  {
+    "title": "Werwulf",
+    "start": "2027-01-01T22:00:00-08:00",
+    "theater": "Living Room Theaters",
+    "url": "https://pdx.livingroomtheaters.com/movie/werwulf",
+    "poster": "https://indy-systems.imgix.net/wqqn0diq282zvxjowsisbo12tfbw?fit=crop&w=400&h=600&fm=jpeg&auto=format,compress",
+    "imdb": "https://www.imdb.com/title/tt35514120/",
+    "rating": 7.6
+  },
+  {
+    "title": "The Only Living Pickpocket In New York",
+    "start": "2027-01-01T22:00:00-08:00",
+    "theater": "Living Room Theaters",
+    "url": "https://pdx.livingroomtheaters.com/movie/the-only-living-pickpocket-in-new-york",
+    "poster": "https://indy-systems.imgix.net/cc68fqmdn3ao8pqh94wr0zxinbg1?fit=crop&w=400&h=600&fm=jpeg&auto=format,compress",
+    "imdb": "https://www.imdb.com/title/tt36482679/",
+    "rating": 7.0
+  },
+  {
+    "title": "WILDWOOD",
+    "start": "2027-01-02T09:00:00-08:00",
+    "theater": "Studio One",
+    "url": "https://app.formovietickets.com/?id=studioone&rtn=895645",
+    "poster": "https://app.formovietickets.com/schedules/graphics/22AEC3EF7F4480876CEA647FCCF6093E57D2133173DA6BCE3A1DF67574079DDB_200_300_85.jpg",
+    "imdb": "https://www.imdb.com/title/tt2056785/",
+    "rating": 8.3
+  },
+  {
+    "title": "JUMANJI: OPEN WORLD",
+    "start": "2027-01-02T09:10:00-08:00",
+    "theater": "Studio One",
+    "url": "https://app.formovietickets.com/?id=studioone&rtn=895645",
+    "poster": "https://app.formovietickets.com/schedules/graphics/92483EA38E89C086F133AFFE97886514E62A79550D12C3A3D3D5B6C5E7E9A2EB_200_300_85.jpg",
+    "imdb": "https://www.imdb.com/title/tt26735127/",
+    "rating": 6.2
+  },
+  {
+    "title": "WERWULF",
+    "start": "2027-01-02T09:20:00-08:00",
+    "theater": "Studio One",
+    "url": "https://app.formovietickets.com/?id=studioone&rtn=895645",
+    "poster": "https://app.formovietickets.com/schedules/graphics/76C62FED21CBA13DCD0C5B3B0731AEC8C2DCBB4BB17F66FD64190247B0495C9D_200_300_85.jpg",
+    "imdb": "https://www.imdb.com/title/tt35514120/",
+    "rating": 7.6
+  },
+  {
+    "title": "DUNE PART THREE",
+    "start": "2027-01-02T09:40:00-08:00",
+    "theater": "Studio One",
+    "url": "https://app.formovietickets.com/?id=studioone&rtn=895645",
+    "poster": "https://app.formovietickets.com/schedules/graphics/1BCBCF26DE56025F33B742CBD236F386FF72E51085AC934DFD6A12FE5F45FE24_200_300_85.jpg",
+    "imdb": "https://www.imdb.com/title/tt31378509/",
+    "rating": 7.8
+  },
+  {
+    "title": "AVENGERS: DOOMSDAY",
+    "start": "2027-01-02T10:00:00-08:00",
+    "theater": "Studio One",
+    "url": "https://app.formovietickets.com/?id=studioone&rtn=895645",
+    "poster": "https://app.formovietickets.com/schedules/graphics/C8D9E8DBF7E3A535CA309E4F16A4971039BFFCCFA8B8DA2DEE2FBAD47F8BAED1_200_300_85.jpg",
+    "imdb": "https://www.imdb.com/title/tt21357150/",
+    "rating": 6.6
   },
   {
     "title": "Notorious (1946)",
@@ -3051,11 +2520,29 @@
     "rating": 7.9
   },
   {
+    "title": "DUNE PART THREE",
+    "start": "2027-01-02T11:00:00-08:00",
+    "theater": "Studio One",
+    "url": "https://app.formovietickets.com/?id=studioone&rtn=895645",
+    "poster": "https://app.formovietickets.com/schedules/graphics/1BCBCF26DE56025F33B742CBD236F386FF72E51085AC934DFD6A12FE5F45FE24_200_300_85.jpg",
+    "imdb": "https://www.imdb.com/title/tt31378509/",
+    "rating": 7.8
+  },
+  {
     "title": "AVENGERS: DOOMSDAY",
     "start": "2027-01-02T11:15:00-08:00",
     "theater": "Academy Theater",
     "url": "https://app.formovietickets.com/?id=academytheater&rtn=862660",
     "poster": "https://app.formovietickets.com/schedules/graphics/B629D6D56778A97FC1FF36A92F03FAAADA7EB07943F38242EF4BA21697DCC123_200_300_85.jpg",
+    "imdb": "https://www.imdb.com/title/tt21357150/",
+    "rating": 6.6
+  },
+  {
+    "title": "AVENGERS: DOOMSDAY",
+    "start": "2027-01-02T11:20:00-08:00",
+    "theater": "Studio One",
+    "url": "https://app.formovietickets.com/?id=studioone&rtn=895645",
+    "poster": "https://app.formovietickets.com/schedules/graphics/C8D9E8DBF7E3A535CA309E4F16A4971039BFFCCFA8B8DA2DEE2FBAD47F8BAED1_200_300_85.jpg",
     "imdb": "https://www.imdb.com/title/tt21357150/",
     "rating": 6.6
   },
@@ -3067,6 +2554,15 @@
     "poster": "https://app.formovietickets.com/schedules/graphics/7EF6480342482E1D23BB8EBEC7924D321D4DC91313EE7BA79CF6332B6FEB511E_200_300_85.jpg",
     "imdb": "https://www.imdb.com/title/tt31378509/",
     "rating": 7.8
+  },
+  {
+    "title": "Wild Horse Nine",
+    "start": "2027-01-02T11:30:00-08:00",
+    "theater": "Living Room Theaters",
+    "url": "https://pdx.livingroomtheaters.com/movie/wild-horse-nine",
+    "poster": "https://indy-systems.imgix.net/wsf7pzfjcfanco8l29kc2olpv2i5?fit=crop&w=400&h=600&fm=jpeg&auto=format,compress",
+    "imdb": "https://www.imdb.com/title/tt15799564/",
+    "rating": 8.1
   },
   {
     "title": "Avengers: Doomsday",
@@ -3096,6 +2592,24 @@
     "rating": null
   },
   {
+    "title": "Werwulf",
+    "start": "2027-01-02T11:45:00-08:00",
+    "theater": "Living Room Theaters",
+    "url": "https://pdx.livingroomtheaters.com/movie/werwulf",
+    "poster": "https://indy-systems.imgix.net/wqqn0diq282zvxjowsisbo12tfbw?fit=crop&w=400&h=600&fm=jpeg&auto=format,compress",
+    "imdb": "https://www.imdb.com/title/tt35514120/",
+    "rating": 7.6
+  },
+  {
+    "title": "The Friend's House is Here",
+    "start": "2027-01-02T11:50:00-08:00",
+    "theater": "Living Room Theaters",
+    "url": "https://pdx.livingroomtheaters.com/movie/the-friends-house-is-here",
+    "poster": "https://indy-systems.imgix.net/aeoastqd0oxxbqchsdu327mw8pcb?fit=crop&w=400&h=600&fm=jpeg&auto=format,compress",
+    "imdb": "https://www.imdb.com/title/tt38980819/",
+    "rating": 6.9
+  },
+  {
     "title": "Dune: Part Three",
     "start": "2027-01-02T12:00:00-08:00",
     "theater": "Cinema 21",
@@ -3114,6 +2628,24 @@
     "rating": 8.1
   },
   {
+    "title": "All of a Sudden",
+    "start": "2027-01-02T12:00:00-08:00",
+    "theater": "Living Room Theaters",
+    "url": "https://pdx.livingroomtheaters.com/movie/all-of-a-sudden",
+    "poster": "https://indy-systems.imgix.net/dkyah4144a7xc5ez16av8tipr77u?fit=crop&w=400&h=600&fm=jpeg&auto=format,compress",
+    "imdb": "https://www.imdb.com/title/tt36834996/",
+    "rating": 7.8
+  },
+  {
+    "title": "Avengers: Doomsday",
+    "start": "2027-01-02T12:00:00-08:00",
+    "theater": "Living Room Theaters",
+    "url": "https://pdx.livingroomtheaters.com/movie/avengers-doomsday",
+    "poster": "https://indy-systems.imgix.net/giczpa8981ad7cw73ekbrviy7n55?fit=crop&w=400&h=600&fm=jpeg&auto=format,compress",
+    "imdb": "https://www.imdb.com/title/tt21357150/",
+    "rating": 6.6
+  },
+  {
     "title": "Dune: Part Three",
     "start": "2027-01-02T12:00:00-08:00",
     "theater": "St. Johns Cinema",
@@ -3121,6 +2653,15 @@
     "poster": "https://ticketing.useast.veezi.com/Media/Poster?siteToken=wa27tvhkay8eqf8wswr30vk6xg&code=0000001656&isHighRes=true",
     "imdb": "https://www.imdb.com/title/tt31378509/",
     "rating": 7.8
+  },
+  {
+    "title": "JUMANJI: OPEN WORLD",
+    "start": "2027-01-02T12:00:00-08:00",
+    "theater": "Studio One",
+    "url": "https://app.formovietickets.com/?id=studioone&rtn=895645",
+    "poster": "https://app.formovietickets.com/schedules/graphics/92483EA38E89C086F133AFFE97886514E62A79550D12C3A3D3D5B6C5E7E9A2EB_200_300_85.jpg",
+    "imdb": "https://www.imdb.com/title/tt26735127/",
+    "rating": 6.2
   },
   {
     "title": "Dune: Part Three",
@@ -3139,6 +2680,15 @@
     "poster": "https://app.formovietickets.com/schedules/graphics/1BCBCF26DE56025F33B742CBD236F386FF72E51085AC934DFD6A12FE5F45FE24_200_300_85.jpg",
     "imdb": "https://www.imdb.com/title/tt31378509/",
     "rating": 7.8
+  },
+  {
+    "title": "WERWULF",
+    "start": "2027-01-02T12:20:00-08:00",
+    "theater": "Studio One",
+    "url": "https://app.formovietickets.com/?id=studioone&rtn=895645",
+    "poster": "https://app.formovietickets.com/schedules/graphics/76C62FED21CBA13DCD0C5B3B0731AEC8C2DCBB4BB17F66FD64190247B0495C9D_200_300_85.jpg",
+    "imdb": "https://www.imdb.com/title/tt35514120/",
+    "rating": 7.6
   },
   {
     "title": "Werwulf",
@@ -3186,6 +2736,15 @@
     "rating": null
   },
   {
+    "title": "AVENGERS: DOOMSDAY",
+    "start": "2027-01-02T13:40:00-08:00",
+    "theater": "Studio One",
+    "url": "https://app.formovietickets.com/?id=studioone&rtn=895645",
+    "poster": "https://app.formovietickets.com/schedules/graphics/C8D9E8DBF7E3A535CA309E4F16A4971039BFFCCFA8B8DA2DEE2FBAD47F8BAED1_200_300_85.jpg",
+    "imdb": "https://www.imdb.com/title/tt21357150/",
+    "rating": 6.6
+  },
+  {
     "title": "The Debut",
     "start": "2027-01-02T13:45:00-08:00",
     "theater": "Cinema 21",
@@ -3193,6 +2752,15 @@
     "poster": "https://img.vwassets.com/cinema21.com/vertical_318a2cc2-20f0-4d73-b608-ed000f74fc59.jpg",
     "imdb": "https://www.imdb.com/title/tt34718200/",
     "rating": 7.8
+  },
+  {
+    "title": "Werwulf",
+    "start": "2027-01-02T13:50:00-08:00",
+    "theater": "Living Room Theaters",
+    "url": "https://pdx.livingroomtheaters.com/movie/werwulf",
+    "poster": "https://indy-systems.imgix.net/wqqn0diq282zvxjowsisbo12tfbw?fit=crop&w=400&h=600&fm=jpeg&auto=format,compress",
+    "imdb": "https://www.imdb.com/title/tt35514120/",
+    "rating": 7.6
   },
   {
     "title": "THE DEBUT",
@@ -3213,6 +2781,33 @@
     "rating": 7.6
   },
   {
+    "title": "The Only Living Pickpocket In New York",
+    "start": "2027-01-02T14:00:00-08:00",
+    "theater": "Living Room Theaters",
+    "url": "https://pdx.livingroomtheaters.com/movie/the-only-living-pickpocket-in-new-york",
+    "poster": "https://indy-systems.imgix.net/cc68fqmdn3ao8pqh94wr0zxinbg1?fit=crop&w=400&h=600&fm=jpeg&auto=format,compress",
+    "imdb": "https://www.imdb.com/title/tt36482679/",
+    "rating": 7.0
+  },
+  {
+    "title": "Wild Horse Nine",
+    "start": "2027-01-02T14:10:00-08:00",
+    "theater": "Living Room Theaters",
+    "url": "https://pdx.livingroomtheaters.com/movie/wild-horse-nine",
+    "poster": "https://indy-systems.imgix.net/wsf7pzfjcfanco8l29kc2olpv2i5?fit=crop&w=400&h=600&fm=jpeg&auto=format,compress",
+    "imdb": "https://www.imdb.com/title/tt15799564/",
+    "rating": 8.1
+  },
+  {
+    "title": "DUNE PART THREE",
+    "start": "2027-01-02T14:20:00-08:00",
+    "theater": "Studio One",
+    "url": "https://app.formovietickets.com/?id=studioone&rtn=895645",
+    "poster": "https://app.formovietickets.com/schedules/graphics/1BCBCF26DE56025F33B742CBD236F386FF72E51085AC934DFD6A12FE5F45FE24_200_300_85.jpg",
+    "imdb": "https://www.imdb.com/title/tt31378509/",
+    "rating": 7.8
+  },
+  {
     "title": "DUNE: PART 3 (Digital)",
     "start": "2027-01-02T14:30:00-08:00",
     "theater": "Hollywood Theatre",
@@ -3231,6 +2826,15 @@
     "rating": 6.6
   },
   {
+    "title": "JUMANJI: OPEN WORLD",
+    "start": "2027-01-02T14:50:00-08:00",
+    "theater": "Studio One",
+    "url": "https://app.formovietickets.com/?id=studioone&rtn=895645",
+    "poster": "https://app.formovietickets.com/schedules/graphics/92483EA38E89C086F133AFFE97886514E62A79550D12C3A3D3D5B6C5E7E9A2EB_200_300_85.jpg",
+    "imdb": "https://www.imdb.com/title/tt26735127/",
+    "rating": 6.2
+  },
+  {
     "title": "DUNE: PART THREE",
     "start": "2027-01-02T15:00:00-08:00",
     "theater": "Academy Theater",
@@ -3247,6 +2851,15 @@
     "poster": null,
     "imdb": null,
     "rating": null
+  },
+  {
+    "title": "AVENGERS: DOOMSDAY",
+    "start": "2027-01-02T15:00:00-08:00",
+    "theater": "Studio One",
+    "url": "https://app.formovietickets.com/?id=studioone&rtn=895645",
+    "poster": "https://app.formovietickets.com/schedules/graphics/C8D9E8DBF7E3A535CA309E4F16A4971039BFFCCFA8B8DA2DEE2FBAD47F8BAED1_200_300_85.jpg",
+    "imdb": "https://www.imdb.com/title/tt21357150/",
+    "rating": 6.6
   },
   {
     "title": "WERWULF",
@@ -3269,6 +2882,15 @@
   {
     "title": "Avengers: Doomsday",
     "start": "2027-01-02T15:15:00-08:00",
+    "theater": "Living Room Theaters",
+    "url": "https://pdx.livingroomtheaters.com/movie/avengers-doomsday",
+    "poster": "https://indy-systems.imgix.net/giczpa8981ad7cw73ekbrviy7n55?fit=crop&w=400&h=600&fm=jpeg&auto=format,compress",
+    "imdb": "https://www.imdb.com/title/tt21357150/",
+    "rating": 6.6
+  },
+  {
+    "title": "Avengers: Doomsday",
+    "start": "2027-01-02T15:15:00-08:00",
     "theater": "St. Johns Cinema",
     "url": "https://ticketing.useast.veezi.com/purchase/19975?siteToken=wa27tvhkay8eqf8wswr30vk6xg",
     "poster": "https://ticketing.useast.veezi.com/Media/Poster?siteToken=wa27tvhkay8eqf8wswr30vk6xg&code=0000001664&isHighRes=true",
@@ -3283,6 +2905,15 @@
     "poster": "https://app.formovietickets.com/schedules/graphics/86334F7A0C6EFD8E60B08359BB7210A490C822198CFC1109A588712F591FD6CB_200_300_85.jpg",
     "imdb": "https://www.imdb.com/title/tt34718200/",
     "rating": 7.8
+  },
+  {
+    "title": "WERWULF",
+    "start": "2027-01-02T15:20:00-08:00",
+    "theater": "Studio One",
+    "url": "https://app.formovietickets.com/?id=studioone&rtn=895645",
+    "poster": "https://app.formovietickets.com/schedules/graphics/76C62FED21CBA13DCD0C5B3B0731AEC8C2DCBB4BB17F66FD64190247B0495C9D_200_300_85.jpg",
+    "imdb": "https://www.imdb.com/title/tt35514120/",
+    "rating": 7.6
   },
   {
     "title": "Werwulf",
@@ -3321,6 +2952,15 @@
     "rating": 7.6
   },
   {
+    "title": "All of a Sudden",
+    "start": "2027-01-02T15:45:00-08:00",
+    "theater": "Living Room Theaters",
+    "url": "https://pdx.livingroomtheaters.com/movie/all-of-a-sudden",
+    "poster": "https://indy-systems.imgix.net/dkyah4144a7xc5ez16av8tipr77u?fit=crop&w=400&h=600&fm=jpeg&auto=format,compress",
+    "imdb": "https://www.imdb.com/title/tt36834996/",
+    "rating": 7.8
+  },
+  {
     "title": "Dune: Part Three",
     "start": "2027-01-02T15:45:00-08:00",
     "theater": "St. Johns Cinema",
@@ -3337,6 +2977,15 @@
     "poster": "https://app.formovietickets.com/schedules/graphics/86334F7A0C6EFD8E60B08359BB7210A490C822198CFC1109A588712F591FD6CB_200_300_85.jpg",
     "imdb": "https://www.imdb.com/title/tt34718200/",
     "rating": 7.8
+  },
+  {
+    "title": "The Friend's House is Here",
+    "start": "2027-01-02T16:00:00-08:00",
+    "theater": "Living Room Theaters",
+    "url": "https://pdx.livingroomtheaters.com/movie/the-friends-house-is-here",
+    "poster": "https://indy-systems.imgix.net/aeoastqd0oxxbqchsdu327mw8pcb?fit=crop&w=400&h=600&fm=jpeg&auto=format,compress",
+    "imdb": "https://www.imdb.com/title/tt38980819/",
+    "rating": 6.9
   },
   {
     "title": "The Debut",
@@ -3357,6 +3006,24 @@
     "rating": 7.6
   },
   {
+    "title": "Werwulf",
+    "start": "2027-01-02T16:20:00-08:00",
+    "theater": "Living Room Theaters",
+    "url": "https://pdx.livingroomtheaters.com/movie/werwulf",
+    "poster": "https://indy-systems.imgix.net/wqqn0diq282zvxjowsisbo12tfbw?fit=crop&w=400&h=600&fm=jpeg&auto=format,compress",
+    "imdb": "https://www.imdb.com/title/tt35514120/",
+    "rating": 7.6
+  },
+  {
+    "title": "Wildwood",
+    "start": "2027-01-02T16:35:00-08:00",
+    "theater": "Living Room Theaters",
+    "url": "https://pdx.livingroomtheaters.com/movie/wildwood",
+    "poster": "https://indy-systems.imgix.net/nn9pf8dq1oivvs27l4mwcf21ei9a?fit=crop&w=400&h=600&fm=jpeg&auto=format,compress",
+    "imdb": "https://www.imdb.com/title/tt2056785/",
+    "rating": 8.3
+  },
+  {
     "title": "The Invite",
     "start": "2027-01-02T16:40:00-08:00",
     "theater": "Cinemagic",
@@ -3375,6 +3042,24 @@
     "rating": 7.6
   },
   {
+    "title": "DUNE PART THREE",
+    "start": "2027-01-02T17:30:00-08:00",
+    "theater": "Studio One",
+    "url": "https://app.formovietickets.com/?id=studioone&rtn=895645",
+    "poster": "https://app.formovietickets.com/schedules/graphics/1BCBCF26DE56025F33B742CBD236F386FF72E51085AC934DFD6A12FE5F45FE24_200_300_85.jpg",
+    "imdb": "https://www.imdb.com/title/tt31378509/",
+    "rating": 7.8
+  },
+  {
+    "title": "JUMANJI: OPEN WORLD",
+    "start": "2027-01-02T17:45:00-08:00",
+    "theater": "Studio One",
+    "url": "https://app.formovietickets.com/?id=studioone&rtn=895645",
+    "poster": "https://app.formovietickets.com/schedules/graphics/92483EA38E89C086F133AFFE97886514E62A79550D12C3A3D3D5B6C5E7E9A2EB_200_300_85.jpg",
+    "imdb": "https://www.imdb.com/title/tt26735127/",
+    "rating": 6.2
+  },
+  {
     "title": "DUNE: PART 3 (Digital)",
     "start": "2027-01-02T18:00:00-08:00",
     "theater": "Hollywood Theatre",
@@ -3382,6 +3067,24 @@
     "poster": "https://i0.wp.com/hollywoodtheatre.org/wp-content/uploads/2026/12/dune3digital2.jpg?fit=1280%2C561&ssl=1",
     "imdb": null,
     "rating": null
+  },
+  {
+    "title": "AVENGERS: DOOMSDAY",
+    "start": "2027-01-02T18:00:00-08:00",
+    "theater": "Studio One",
+    "url": "https://app.formovietickets.com/?id=studioone&rtn=895645",
+    "poster": "https://app.formovietickets.com/schedules/graphics/C8D9E8DBF7E3A535CA309E4F16A4971039BFFCCFA8B8DA2DEE2FBAD47F8BAED1_200_300_85.jpg",
+    "imdb": "https://www.imdb.com/title/tt21357150/",
+    "rating": 6.6
+  },
+  {
+    "title": "All of a Sudden",
+    "start": "2027-01-02T18:10:00-08:00",
+    "theater": "Living Room Theaters",
+    "url": "https://pdx.livingroomtheaters.com/movie/all-of-a-sudden",
+    "poster": "https://indy-systems.imgix.net/dkyah4144a7xc5ez16av8tipr77u?fit=crop&w=400&h=600&fm=jpeg&auto=format,compress",
+    "imdb": "https://www.imdb.com/title/tt36834996/",
+    "rating": 7.8
   },
   {
     "title": "AVENGERS: DOOMSDAY",
@@ -3400,6 +3103,24 @@
     "poster": null,
     "imdb": null,
     "rating": null
+  },
+  {
+    "title": "Avengers: Doomsday",
+    "start": "2027-01-02T18:25:00-08:00",
+    "theater": "Living Room Theaters",
+    "url": "https://pdx.livingroomtheaters.com/movie/avengers-doomsday",
+    "poster": "https://indy-systems.imgix.net/giczpa8981ad7cw73ekbrviy7n55?fit=crop&w=400&h=600&fm=jpeg&auto=format,compress",
+    "imdb": "https://www.imdb.com/title/tt21357150/",
+    "rating": 6.6
+  },
+  {
+    "title": "WERWULF",
+    "start": "2027-01-02T18:25:00-08:00",
+    "theater": "Studio One",
+    "url": "https://app.formovietickets.com/?id=studioone&rtn=895645",
+    "poster": "https://app.formovietickets.com/schedules/graphics/76C62FED21CBA13DCD0C5B3B0731AEC8C2DCBB4BB17F66FD64190247B0495C9D_200_300_85.jpg",
+    "imdb": "https://www.imdb.com/title/tt35514120/",
+    "rating": 7.6
   },
   {
     "title": "DUNE: PART THREE",
@@ -3436,6 +3157,15 @@
     "poster": "https://app.formovietickets.com/schedules/graphics/F69866D03AD3227F2CCDC26197494A94DA0CC76EF16DAB6A201AB374643E3797_200_300_85.jpg",
     "imdb": "https://www.imdb.com/title/tt35514120/",
     "rating": 7.6
+  },
+  {
+    "title": "DUNE PART THREE",
+    "start": "2027-01-02T18:40:00-08:00",
+    "theater": "Studio One",
+    "url": "https://app.formovietickets.com/?id=studioone&rtn=895645",
+    "poster": "https://app.formovietickets.com/schedules/graphics/1BCBCF26DE56025F33B742CBD236F386FF72E51085AC934DFD6A12FE5F45FE24_200_300_85.jpg",
+    "imdb": "https://www.imdb.com/title/tt31378509/",
+    "rating": 7.8
   },
   {
     "title": "WERWULF",
@@ -3519,6 +3249,24 @@
     "rating": 7.6
   },
   {
+    "title": "Werwulf",
+    "start": "2027-01-02T19:00:00-08:00",
+    "theater": "Living Room Theaters",
+    "url": "https://pdx.livingroomtheaters.com/movie/werwulf",
+    "poster": "https://indy-systems.imgix.net/wqqn0diq282zvxjowsisbo12tfbw?fit=crop&w=400&h=600&fm=jpeg&auto=format,compress",
+    "imdb": "https://www.imdb.com/title/tt35514120/",
+    "rating": 7.6
+  },
+  {
+    "title": "Wild Horse Nine",
+    "start": "2027-01-02T19:15:00-08:00",
+    "theater": "Living Room Theaters",
+    "url": "https://pdx.livingroomtheaters.com/movie/wild-horse-nine",
+    "poster": "https://indy-systems.imgix.net/wsf7pzfjcfanco8l29kc2olpv2i5?fit=crop&w=400&h=600&fm=jpeg&auto=format,compress",
+    "imdb": "https://www.imdb.com/title/tt15799564/",
+    "rating": 8.1
+  },
+  {
     "title": "Avengers: Doomsday",
     "start": "2027-01-02T19:15:00-08:00",
     "theater": "St. Johns Cinema",
@@ -3564,6 +3312,33 @@
     "rating": 7.8
   },
   {
+    "title": "WERWULF",
+    "start": "2027-01-02T20:25:00-08:00",
+    "theater": "Studio One",
+    "url": "https://app.formovietickets.com/?id=studioone&rtn=895645",
+    "poster": "https://app.formovietickets.com/schedules/graphics/76C62FED21CBA13DCD0C5B3B0731AEC8C2DCBB4BB17F66FD64190247B0495C9D_200_300_85.jpg",
+    "imdb": "https://www.imdb.com/title/tt35514120/",
+    "rating": 7.6
+  },
+  {
+    "title": "JUMANJI: OPEN WORLD",
+    "start": "2027-01-02T20:45:00-08:00",
+    "theater": "Studio One",
+    "url": "https://app.formovietickets.com/?id=studioone&rtn=895645",
+    "poster": "https://app.formovietickets.com/schedules/graphics/92483EA38E89C086F133AFFE97886514E62A79550D12C3A3D3D5B6C5E7E9A2EB_200_300_85.jpg",
+    "imdb": "https://www.imdb.com/title/tt26735127/",
+    "rating": 6.2
+  },
+  {
+    "title": "AVENGERS: DOOMSDAY",
+    "start": "2027-01-02T20:50:00-08:00",
+    "theater": "Studio One",
+    "url": "https://app.formovietickets.com/?id=studioone&rtn=895645",
+    "poster": "https://app.formovietickets.com/schedules/graphics/C8D9E8DBF7E3A535CA309E4F16A4971039BFFCCFA8B8DA2DEE2FBAD47F8BAED1_200_300_85.jpg",
+    "imdb": "https://www.imdb.com/title/tt21357150/",
+    "rating": 6.6
+  },
+  {
     "title": "THE DEBUT",
     "start": "2027-01-02T21:00:00-08:00",
     "theater": "Laurelhurst Theater",
@@ -3589,6 +3364,15 @@
     "poster": "https://app.formovietickets.com/schedules/graphics/B629D6D56778A97FC1FF36A92F03FAAADA7EB07943F38242EF4BA21697DCC123_200_300_85.jpg",
     "imdb": "https://www.imdb.com/title/tt21357150/",
     "rating": 6.6
+  },
+  {
+    "title": "WERWULF",
+    "start": "2027-01-02T21:20:00-08:00",
+    "theater": "Studio One",
+    "url": "https://app.formovietickets.com/?id=studioone&rtn=895645",
+    "poster": "https://app.formovietickets.com/schedules/graphics/76C62FED21CBA13DCD0C5B3B0731AEC8C2DCBB4BB17F66FD64190247B0495C9D_200_300_85.jpg",
+    "imdb": "https://www.imdb.com/title/tt35514120/",
+    "rating": 7.6
   },
   {
     "title": "WERWULF",
@@ -3627,6 +3411,24 @@
     "rating": null
   },
   {
+    "title": "Avengers: Doomsday",
+    "start": "2027-01-02T21:30:00-08:00",
+    "theater": "Living Room Theaters",
+    "url": "https://pdx.livingroomtheaters.com/movie/avengers-doomsday",
+    "poster": "https://indy-systems.imgix.net/giczpa8981ad7cw73ekbrviy7n55?fit=crop&w=400&h=600&fm=jpeg&auto=format,compress",
+    "imdb": "https://www.imdb.com/title/tt21357150/",
+    "rating": 6.6
+  },
+  {
+    "title": "DUNE PART THREE",
+    "start": "2027-01-02T21:35:00-08:00",
+    "theater": "Studio One",
+    "url": "https://app.formovietickets.com/?id=studioone&rtn=895645",
+    "poster": "https://app.formovietickets.com/schedules/graphics/1BCBCF26DE56025F33B742CBD236F386FF72E51085AC934DFD6A12FE5F45FE24_200_300_85.jpg",
+    "imdb": "https://www.imdb.com/title/tt31378509/",
+    "rating": 7.8
+  },
+  {
     "title": "Dune: Part Three",
     "start": "2027-01-02T21:40:00-08:00",
     "theater": "Cinema 21",
@@ -3663,6 +3465,15 @@
     "rating": 8.1
   },
   {
+    "title": "The Friend's House is Here",
+    "start": "2027-01-02T21:45:00-08:00",
+    "theater": "Living Room Theaters",
+    "url": "https://pdx.livingroomtheaters.com/movie/the-friends-house-is-here",
+    "poster": "https://indy-systems.imgix.net/aeoastqd0oxxbqchsdu327mw8pcb?fit=crop&w=400&h=600&fm=jpeg&auto=format,compress",
+    "imdb": "https://www.imdb.com/title/tt38980819/",
+    "rating": 6.9
+  },
+  {
     "title": "Werwulf",
     "start": "2027-01-02T21:50:00-08:00",
     "theater": "Cinema 21",
@@ -3670,6 +3481,42 @@
     "poster": "https://img.vwassets.com/cinema21.com/vertical_0c68180d-3b2a-4921-9977-58921a09174d.jpg",
     "imdb": "https://www.imdb.com/title/tt35514120/",
     "rating": 7.6
+  },
+  {
+    "title": "Wild Horse Nine",
+    "start": "2027-01-02T21:50:00-08:00",
+    "theater": "Living Room Theaters",
+    "url": "https://pdx.livingroomtheaters.com/movie/wild-horse-nine",
+    "poster": "https://indy-systems.imgix.net/wsf7pzfjcfanco8l29kc2olpv2i5?fit=crop&w=400&h=600&fm=jpeg&auto=format,compress",
+    "imdb": "https://www.imdb.com/title/tt15799564/",
+    "rating": 8.1
+  },
+  {
+    "title": "Werwulf",
+    "start": "2027-01-02T22:00:00-08:00",
+    "theater": "Living Room Theaters",
+    "url": "https://pdx.livingroomtheaters.com/movie/werwulf",
+    "poster": "https://indy-systems.imgix.net/wqqn0diq282zvxjowsisbo12tfbw?fit=crop&w=400&h=600&fm=jpeg&auto=format,compress",
+    "imdb": "https://www.imdb.com/title/tt35514120/",
+    "rating": 7.6
+  },
+  {
+    "title": "The Only Living Pickpocket In New York",
+    "start": "2027-01-02T22:00:00-08:00",
+    "theater": "Living Room Theaters",
+    "url": "https://pdx.livingroomtheaters.com/movie/the-only-living-pickpocket-in-new-york",
+    "poster": "https://indy-systems.imgix.net/cc68fqmdn3ao8pqh94wr0zxinbg1?fit=crop&w=400&h=600&fm=jpeg&auto=format,compress",
+    "imdb": "https://www.imdb.com/title/tt36482679/",
+    "rating": 7.0
+  },
+  {
+    "title": "AVENGERS: DOOMSDAY",
+    "start": "2027-01-02T22:00:00-08:00",
+    "theater": "Studio One",
+    "url": "https://app.formovietickets.com/?id=studioone&rtn=895645",
+    "poster": "https://app.formovietickets.com/schedules/graphics/C8D9E8DBF7E3A535CA309E4F16A4971039BFFCCFA8B8DA2DEE2FBAD47F8BAED1_200_300_85.jpg",
+    "imdb": "https://www.imdb.com/title/tt21357150/",
+    "rating": 6.6
   },
   {
     "title": "The Rocky Horror Picture Show with the Clinton Street Cabaret",
@@ -3681,11 +3528,65 @@
     "rating": null
   },
   {
+    "title": "JUMANJI: OPEN WORLD",
+    "start": "2027-01-03T09:10:00-08:00",
+    "theater": "Studio One",
+    "url": "https://app.formovietickets.com/?id=studioone&rtn=895645",
+    "poster": "https://app.formovietickets.com/schedules/graphics/92483EA38E89C086F133AFFE97886514E62A79550D12C3A3D3D5B6C5E7E9A2EB_200_300_85.jpg",
+    "imdb": "https://www.imdb.com/title/tt26735127/",
+    "rating": 6.2
+  },
+  {
+    "title": "WERWULF",
+    "start": "2027-01-03T09:20:00-08:00",
+    "theater": "Studio One",
+    "url": "https://app.formovietickets.com/?id=studioone&rtn=895645",
+    "poster": "https://app.formovietickets.com/schedules/graphics/76C62FED21CBA13DCD0C5B3B0731AEC8C2DCBB4BB17F66FD64190247B0495C9D_200_300_85.jpg",
+    "imdb": "https://www.imdb.com/title/tt35514120/",
+    "rating": 7.6
+  },
+  {
+    "title": "DUNE PART THREE",
+    "start": "2027-01-03T09:40:00-08:00",
+    "theater": "Studio One",
+    "url": "https://app.formovietickets.com/?id=studioone&rtn=895645",
+    "poster": "https://app.formovietickets.com/schedules/graphics/1BCBCF26DE56025F33B742CBD236F386FF72E51085AC934DFD6A12FE5F45FE24_200_300_85.jpg",
+    "imdb": "https://www.imdb.com/title/tt31378509/",
+    "rating": 7.8
+  },
+  {
+    "title": "AVENGERS: DOOMSDAY",
+    "start": "2027-01-03T10:00:00-08:00",
+    "theater": "Studio One",
+    "url": "https://app.formovietickets.com/?id=studioone&rtn=895645",
+    "poster": "https://app.formovietickets.com/schedules/graphics/C8D9E8DBF7E3A535CA309E4F16A4971039BFFCCFA8B8DA2DEE2FBAD47F8BAED1_200_300_85.jpg",
+    "imdb": "https://www.imdb.com/title/tt21357150/",
+    "rating": 6.6
+  },
+  {
+    "title": "DUNE PART THREE",
+    "start": "2027-01-03T11:00:00-08:00",
+    "theater": "Studio One",
+    "url": "https://app.formovietickets.com/?id=studioone&rtn=895645",
+    "poster": "https://app.formovietickets.com/schedules/graphics/1BCBCF26DE56025F33B742CBD236F386FF72E51085AC934DFD6A12FE5F45FE24_200_300_85.jpg",
+    "imdb": "https://www.imdb.com/title/tt31378509/",
+    "rating": 7.8
+  },
+  {
     "title": "AVENGERS: DOOMSDAY",
     "start": "2027-01-03T11:15:00-08:00",
     "theater": "Academy Theater",
     "url": "https://app.formovietickets.com/?id=academytheater&rtn=862660",
     "poster": "https://app.formovietickets.com/schedules/graphics/B629D6D56778A97FC1FF36A92F03FAAADA7EB07943F38242EF4BA21697DCC123_200_300_85.jpg",
+    "imdb": "https://www.imdb.com/title/tt21357150/",
+    "rating": 6.6
+  },
+  {
+    "title": "AVENGERS: DOOMSDAY",
+    "start": "2027-01-03T11:20:00-08:00",
+    "theater": "Studio One",
+    "url": "https://app.formovietickets.com/?id=studioone&rtn=895645",
+    "poster": "https://app.formovietickets.com/schedules/graphics/C8D9E8DBF7E3A535CA309E4F16A4971039BFFCCFA8B8DA2DEE2FBAD47F8BAED1_200_300_85.jpg",
     "imdb": "https://www.imdb.com/title/tt21357150/",
     "rating": 6.6
   },
@@ -3697,6 +3598,15 @@
     "poster": "https://app.formovietickets.com/schedules/graphics/7EF6480342482E1D23BB8EBEC7924D321D4DC91313EE7BA79CF6332B6FEB511E_200_300_85.jpg",
     "imdb": "https://www.imdb.com/title/tt31378509/",
     "rating": 7.8
+  },
+  {
+    "title": "Wild Horse Nine",
+    "start": "2027-01-03T11:30:00-08:00",
+    "theater": "Living Room Theaters",
+    "url": "https://pdx.livingroomtheaters.com/movie/wild-horse-nine",
+    "poster": "https://indy-systems.imgix.net/wsf7pzfjcfanco8l29kc2olpv2i5?fit=crop&w=400&h=600&fm=jpeg&auto=format,compress",
+    "imdb": "https://www.imdb.com/title/tt15799564/",
+    "rating": 8.1
   },
   {
     "title": "Avengers: Doomsday",
@@ -3726,6 +3636,24 @@
     "rating": null
   },
   {
+    "title": "Werwulf",
+    "start": "2027-01-03T11:45:00-08:00",
+    "theater": "Living Room Theaters",
+    "url": "https://pdx.livingroomtheaters.com/movie/werwulf",
+    "poster": "https://indy-systems.imgix.net/wqqn0diq282zvxjowsisbo12tfbw?fit=crop&w=400&h=600&fm=jpeg&auto=format,compress",
+    "imdb": "https://www.imdb.com/title/tt35514120/",
+    "rating": 7.6
+  },
+  {
+    "title": "The Friend's House is Here",
+    "start": "2027-01-03T11:50:00-08:00",
+    "theater": "Living Room Theaters",
+    "url": "https://pdx.livingroomtheaters.com/movie/the-friends-house-is-here",
+    "poster": "https://indy-systems.imgix.net/aeoastqd0oxxbqchsdu327mw8pcb?fit=crop&w=400&h=600&fm=jpeg&auto=format,compress",
+    "imdb": "https://www.imdb.com/title/tt38980819/",
+    "rating": 6.9
+  },
+  {
     "title": "Dune: Part Three",
     "start": "2027-01-03T12:00:00-08:00",
     "theater": "Cinema 21",
@@ -3744,6 +3672,24 @@
     "rating": 8.1
   },
   {
+    "title": "All of a Sudden",
+    "start": "2027-01-03T12:00:00-08:00",
+    "theater": "Living Room Theaters",
+    "url": "https://pdx.livingroomtheaters.com/movie/all-of-a-sudden",
+    "poster": "https://indy-systems.imgix.net/dkyah4144a7xc5ez16av8tipr77u?fit=crop&w=400&h=600&fm=jpeg&auto=format,compress",
+    "imdb": "https://www.imdb.com/title/tt36834996/",
+    "rating": 7.8
+  },
+  {
+    "title": "Avengers: Doomsday",
+    "start": "2027-01-03T12:00:00-08:00",
+    "theater": "Living Room Theaters",
+    "url": "https://pdx.livingroomtheaters.com/movie/avengers-doomsday",
+    "poster": "https://indy-systems.imgix.net/giczpa8981ad7cw73ekbrviy7n55?fit=crop&w=400&h=600&fm=jpeg&auto=format,compress",
+    "imdb": "https://www.imdb.com/title/tt21357150/",
+    "rating": 6.6
+  },
+  {
     "title": "Dune: Part Three",
     "start": "2027-01-03T12:00:00-08:00",
     "theater": "St. Johns Cinema",
@@ -3751,6 +3697,15 @@
     "poster": "https://ticketing.useast.veezi.com/Media/Poster?siteToken=wa27tvhkay8eqf8wswr30vk6xg&code=0000001656&isHighRes=true",
     "imdb": "https://www.imdb.com/title/tt31378509/",
     "rating": 7.8
+  },
+  {
+    "title": "JUMANJI: OPEN WORLD",
+    "start": "2027-01-03T12:00:00-08:00",
+    "theater": "Studio One",
+    "url": "https://app.formovietickets.com/?id=studioone&rtn=895645",
+    "poster": "https://app.formovietickets.com/schedules/graphics/92483EA38E89C086F133AFFE97886514E62A79550D12C3A3D3D5B6C5E7E9A2EB_200_300_85.jpg",
+    "imdb": "https://www.imdb.com/title/tt26735127/",
+    "rating": 6.2
   },
   {
     "title": "Dune: Part Three",
@@ -3769,6 +3724,15 @@
     "poster": "https://app.formovietickets.com/schedules/graphics/1BCBCF26DE56025F33B742CBD236F386FF72E51085AC934DFD6A12FE5F45FE24_200_300_85.jpg",
     "imdb": "https://www.imdb.com/title/tt31378509/",
     "rating": 7.8
+  },
+  {
+    "title": "WERWULF",
+    "start": "2027-01-03T12:20:00-08:00",
+    "theater": "Studio One",
+    "url": "https://app.formovietickets.com/?id=studioone&rtn=895645",
+    "poster": "https://app.formovietickets.com/schedules/graphics/76C62FED21CBA13DCD0C5B3B0731AEC8C2DCBB4BB17F66FD64190247B0495C9D_200_300_85.jpg",
+    "imdb": "https://www.imdb.com/title/tt35514120/",
+    "rating": 7.6
   },
   {
     "title": "Werwulf",
@@ -3834,6 +3798,24 @@
     "rating": 7.6
   },
   {
+    "title": "AVENGERS: DOOMSDAY",
+    "start": "2027-01-03T13:40:00-08:00",
+    "theater": "Studio One",
+    "url": "https://app.formovietickets.com/?id=studioone&rtn=895645",
+    "poster": "https://app.formovietickets.com/schedules/graphics/C8D9E8DBF7E3A535CA309E4F16A4971039BFFCCFA8B8DA2DEE2FBAD47F8BAED1_200_300_85.jpg",
+    "imdb": "https://www.imdb.com/title/tt21357150/",
+    "rating": 6.6
+  },
+  {
+    "title": "Werwulf",
+    "start": "2027-01-03T13:50:00-08:00",
+    "theater": "Living Room Theaters",
+    "url": "https://pdx.livingroomtheaters.com/movie/werwulf",
+    "poster": "https://indy-systems.imgix.net/wqqn0diq282zvxjowsisbo12tfbw?fit=crop&w=400&h=600&fm=jpeg&auto=format,compress",
+    "imdb": "https://www.imdb.com/title/tt35514120/",
+    "rating": 7.6
+  },
+  {
     "title": "McCabe & Mrs. Miller",
     "start": "2027-01-03T14:00:00-08:00",
     "theater": "Cinemagic",
@@ -3861,6 +3843,33 @@
     "rating": null
   },
   {
+    "title": "The Only Living Pickpocket In New York",
+    "start": "2027-01-03T14:00:00-08:00",
+    "theater": "Living Room Theaters",
+    "url": "https://pdx.livingroomtheaters.com/movie/the-only-living-pickpocket-in-new-york",
+    "poster": "https://indy-systems.imgix.net/cc68fqmdn3ao8pqh94wr0zxinbg1?fit=crop&w=400&h=600&fm=jpeg&auto=format,compress",
+    "imdb": "https://www.imdb.com/title/tt36482679/",
+    "rating": 7.0
+  },
+  {
+    "title": "Wild Horse Nine",
+    "start": "2027-01-03T14:10:00-08:00",
+    "theater": "Living Room Theaters",
+    "url": "https://pdx.livingroomtheaters.com/movie/wild-horse-nine",
+    "poster": "https://indy-systems.imgix.net/wsf7pzfjcfanco8l29kc2olpv2i5?fit=crop&w=400&h=600&fm=jpeg&auto=format,compress",
+    "imdb": "https://www.imdb.com/title/tt15799564/",
+    "rating": 8.1
+  },
+  {
+    "title": "DUNE PART THREE",
+    "start": "2027-01-03T14:20:00-08:00",
+    "theater": "Studio One",
+    "url": "https://app.formovietickets.com/?id=studioone&rtn=895645",
+    "poster": "https://app.formovietickets.com/schedules/graphics/1BCBCF26DE56025F33B742CBD236F386FF72E51085AC934DFD6A12FE5F45FE24_200_300_85.jpg",
+    "imdb": "https://www.imdb.com/title/tt31378509/",
+    "rating": 7.8
+  },
+  {
     "title": "DUNE: PART 3 (Digital)",
     "start": "2027-01-03T14:30:00-08:00",
     "theater": "Hollywood Theatre",
@@ -3868,6 +3877,15 @@
     "poster": "https://i0.wp.com/hollywoodtheatre.org/wp-content/uploads/2026/12/dune3digital2.jpg?fit=1280%2C561&ssl=1",
     "imdb": null,
     "rating": null
+  },
+  {
+    "title": "JUMANJI: OPEN WORLD",
+    "start": "2027-01-03T14:50:00-08:00",
+    "theater": "Studio One",
+    "url": "https://app.formovietickets.com/?id=studioone&rtn=895645",
+    "poster": "https://app.formovietickets.com/schedules/graphics/92483EA38E89C086F133AFFE97886514E62A79550D12C3A3D3D5B6C5E7E9A2EB_200_300_85.jpg",
+    "imdb": "https://www.imdb.com/title/tt26735127/",
+    "rating": 6.2
   },
   {
     "title": "DUNE PART 3",
@@ -3880,10 +3898,28 @@
   },
   {
     "title": "AVENGERS: DOOMSDAY",
+    "start": "2027-01-03T15:00:00-08:00",
+    "theater": "Studio One",
+    "url": "https://app.formovietickets.com/?id=studioone&rtn=895645",
+    "poster": "https://app.formovietickets.com/schedules/graphics/C8D9E8DBF7E3A535CA309E4F16A4971039BFFCCFA8B8DA2DEE2FBAD47F8BAED1_200_300_85.jpg",
+    "imdb": "https://www.imdb.com/title/tt21357150/",
+    "rating": 6.6
+  },
+  {
+    "title": "AVENGERS: DOOMSDAY",
     "start": "2027-01-03T15:15:00-08:00",
     "theater": "Academy Theater",
     "url": "https://app.formovietickets.com/?id=academytheater&rtn=862660",
     "poster": "https://app.formovietickets.com/schedules/graphics/B629D6D56778A97FC1FF36A92F03FAAADA7EB07943F38242EF4BA21697DCC123_200_300_85.jpg",
+    "imdb": "https://www.imdb.com/title/tt21357150/",
+    "rating": 6.6
+  },
+  {
+    "title": "Avengers: Doomsday",
+    "start": "2027-01-03T15:15:00-08:00",
+    "theater": "Living Room Theaters",
+    "url": "https://pdx.livingroomtheaters.com/movie/avengers-doomsday",
+    "poster": "https://indy-systems.imgix.net/giczpa8981ad7cw73ekbrviy7n55?fit=crop&w=400&h=600&fm=jpeg&auto=format,compress",
     "imdb": "https://www.imdb.com/title/tt21357150/",
     "rating": 6.6
   },
@@ -3904,6 +3940,15 @@
     "poster": "https://app.formovietickets.com/schedules/graphics/86334F7A0C6EFD8E60B08359BB7210A490C822198CFC1109A588712F591FD6CB_200_300_85.jpg",
     "imdb": "https://www.imdb.com/title/tt34718200/",
     "rating": 7.8
+  },
+  {
+    "title": "WERWULF",
+    "start": "2027-01-03T15:20:00-08:00",
+    "theater": "Studio One",
+    "url": "https://app.formovietickets.com/?id=studioone&rtn=895645",
+    "poster": "https://app.formovietickets.com/schedules/graphics/76C62FED21CBA13DCD0C5B3B0731AEC8C2DCBB4BB17F66FD64190247B0495C9D_200_300_85.jpg",
+    "imdb": "https://www.imdb.com/title/tt35514120/",
+    "rating": 7.6
   },
   {
     "title": "DUNE: PART THREE",
@@ -3967,6 +4012,15 @@
     "poster": "https://app.formovietickets.com/schedules/graphics/F69866D03AD3227F2CCDC26197494A94DA0CC76EF16DAB6A201AB374643E3797_200_300_85.jpg",
     "imdb": "https://www.imdb.com/title/tt35514120/",
     "rating": 7.6
+  },
+  {
+    "title": "All of a Sudden",
+    "start": "2027-01-03T15:45:00-08:00",
+    "theater": "Living Room Theaters",
+    "url": "https://pdx.livingroomtheaters.com/movie/all-of-a-sudden",
+    "poster": "https://indy-systems.imgix.net/dkyah4144a7xc5ez16av8tipr77u?fit=crop&w=400&h=600&fm=jpeg&auto=format,compress",
+    "imdb": "https://www.imdb.com/title/tt36834996/",
+    "rating": 7.8
   },
   {
     "title": "Dune: Part Three",
@@ -4005,11 +4059,29 @@
     "rating": 7.8
   },
   {
+    "title": "The Friend's House is Here",
+    "start": "2027-01-03T16:00:00-08:00",
+    "theater": "Living Room Theaters",
+    "url": "https://pdx.livingroomtheaters.com/movie/the-friends-house-is-here",
+    "poster": "https://indy-systems.imgix.net/aeoastqd0oxxbqchsdu327mw8pcb?fit=crop&w=400&h=600&fm=jpeg&auto=format,compress",
+    "imdb": "https://www.imdb.com/title/tt38980819/",
+    "rating": 6.9
+  },
+  {
     "title": "WERWULF in 35mm",
     "start": "2027-01-03T16:15:00-08:00",
     "theater": "Hollywood Theatre",
     "url": "https://hollywoodtheatre.org/show/werwulf-in-35mm/",
     "poster": "https://i0.wp.com/hollywoodtheatre.org/wp-content/uploads/2026/10/werwulf.jpg?fit=1280%2C809&ssl=1",
+    "imdb": "https://www.imdb.com/title/tt35514120/",
+    "rating": 7.6
+  },
+  {
+    "title": "Werwulf",
+    "start": "2027-01-03T16:20:00-08:00",
+    "theater": "Living Room Theaters",
+    "url": "https://pdx.livingroomtheaters.com/movie/werwulf",
+    "poster": "https://indy-systems.imgix.net/wqqn0diq282zvxjowsisbo12tfbw?fit=crop&w=400&h=600&fm=jpeg&auto=format,compress",
     "imdb": "https://www.imdb.com/title/tt35514120/",
     "rating": 7.6
   },
@@ -4023,6 +4095,33 @@
     "rating": 6.4
   },
   {
+    "title": "Wildwood",
+    "start": "2027-01-03T16:35:00-08:00",
+    "theater": "Living Room Theaters",
+    "url": "https://pdx.livingroomtheaters.com/movie/wildwood",
+    "poster": "https://indy-systems.imgix.net/nn9pf8dq1oivvs27l4mwcf21ei9a?fit=crop&w=400&h=600&fm=jpeg&auto=format,compress",
+    "imdb": "https://www.imdb.com/title/tt2056785/",
+    "rating": 8.3
+  },
+  {
+    "title": "DUNE PART THREE",
+    "start": "2027-01-03T17:30:00-08:00",
+    "theater": "Studio One",
+    "url": "https://app.formovietickets.com/?id=studioone&rtn=895645",
+    "poster": "https://app.formovietickets.com/schedules/graphics/1BCBCF26DE56025F33B742CBD236F386FF72E51085AC934DFD6A12FE5F45FE24_200_300_85.jpg",
+    "imdb": "https://www.imdb.com/title/tt31378509/",
+    "rating": 7.8
+  },
+  {
+    "title": "JUMANJI: OPEN WORLD",
+    "start": "2027-01-03T17:45:00-08:00",
+    "theater": "Studio One",
+    "url": "https://app.formovietickets.com/?id=studioone&rtn=895645",
+    "poster": "https://app.formovietickets.com/schedules/graphics/92483EA38E89C086F133AFFE97886514E62A79550D12C3A3D3D5B6C5E7E9A2EB_200_300_85.jpg",
+    "imdb": "https://www.imdb.com/title/tt26735127/",
+    "rating": 6.2
+  },
+  {
     "title": "DUNE: PART 3 (Digital)",
     "start": "2027-01-03T18:00:00-08:00",
     "theater": "Hollywood Theatre",
@@ -4032,6 +4131,24 @@
     "rating": null
   },
   {
+    "title": "AVENGERS: DOOMSDAY",
+    "start": "2027-01-03T18:00:00-08:00",
+    "theater": "Studio One",
+    "url": "https://app.formovietickets.com/?id=studioone&rtn=895645",
+    "poster": "https://app.formovietickets.com/schedules/graphics/C8D9E8DBF7E3A535CA309E4F16A4971039BFFCCFA8B8DA2DEE2FBAD47F8BAED1_200_300_85.jpg",
+    "imdb": "https://www.imdb.com/title/tt21357150/",
+    "rating": 6.6
+  },
+  {
+    "title": "All of a Sudden",
+    "start": "2027-01-03T18:10:00-08:00",
+    "theater": "Living Room Theaters",
+    "url": "https://pdx.livingroomtheaters.com/movie/all-of-a-sudden",
+    "poster": "https://indy-systems.imgix.net/dkyah4144a7xc5ez16av8tipr77u?fit=crop&w=400&h=600&fm=jpeg&auto=format,compress",
+    "imdb": "https://www.imdb.com/title/tt36834996/",
+    "rating": 7.8
+  },
+  {
     "title": "DUNE PART 3",
     "start": "2027-01-03T18:15:00-08:00",
     "theater": "Laurelhurst Theater",
@@ -4039,6 +4156,24 @@
     "poster": null,
     "imdb": null,
     "rating": null
+  },
+  {
+    "title": "Avengers: Doomsday",
+    "start": "2027-01-03T18:25:00-08:00",
+    "theater": "Living Room Theaters",
+    "url": "https://pdx.livingroomtheaters.com/movie/avengers-doomsday",
+    "poster": "https://indy-systems.imgix.net/giczpa8981ad7cw73ekbrviy7n55?fit=crop&w=400&h=600&fm=jpeg&auto=format,compress",
+    "imdb": "https://www.imdb.com/title/tt21357150/",
+    "rating": 6.6
+  },
+  {
+    "title": "WERWULF",
+    "start": "2027-01-03T18:25:00-08:00",
+    "theater": "Studio One",
+    "url": "https://app.formovietickets.com/?id=studioone&rtn=895645",
+    "poster": "https://app.formovietickets.com/schedules/graphics/76C62FED21CBA13DCD0C5B3B0731AEC8C2DCBB4BB17F66FD64190247B0495C9D_200_300_85.jpg",
+    "imdb": "https://www.imdb.com/title/tt35514120/",
+    "rating": 7.6
   },
   {
     "title": "THE DEBUT",
@@ -4066,6 +4201,15 @@
     "poster": "https://app.formovietickets.com/schedules/graphics/F69866D03AD3227F2CCDC26197494A94DA0CC76EF16DAB6A201AB374643E3797_200_300_85.jpg",
     "imdb": "https://www.imdb.com/title/tt35514120/",
     "rating": 7.6
+  },
+  {
+    "title": "DUNE PART THREE",
+    "start": "2027-01-03T18:40:00-08:00",
+    "theater": "Studio One",
+    "url": "https://app.formovietickets.com/?id=studioone&rtn=895645",
+    "poster": "https://app.formovietickets.com/schedules/graphics/1BCBCF26DE56025F33B742CBD236F386FF72E51085AC934DFD6A12FE5F45FE24_200_300_85.jpg",
+    "imdb": "https://www.imdb.com/title/tt31378509/",
+    "rating": 7.8
   },
   {
     "title": "AVENGERS: DOOMSDAY",
@@ -4149,6 +4293,15 @@
     "rating": 7.6
   },
   {
+    "title": "Werwulf",
+    "start": "2027-01-03T19:00:00-08:00",
+    "theater": "Living Room Theaters",
+    "url": "https://pdx.livingroomtheaters.com/movie/werwulf",
+    "poster": "https://indy-systems.imgix.net/wqqn0diq282zvxjowsisbo12tfbw?fit=crop&w=400&h=600&fm=jpeg&auto=format,compress",
+    "imdb": "https://www.imdb.com/title/tt35514120/",
+    "rating": 7.6
+  },
+  {
     "title": "WERWULF",
     "start": "2027-01-03T19:15:00-08:00",
     "theater": "Academy Theater",
@@ -4165,6 +4318,15 @@
     "poster": "https://img.vwassets.com/cinema21.com/vertical_0c68180d-3b2a-4921-9977-58921a09174d.jpg",
     "imdb": "https://www.imdb.com/title/tt35514120/",
     "rating": 7.6
+  },
+  {
+    "title": "Wild Horse Nine",
+    "start": "2027-01-03T19:15:00-08:00",
+    "theater": "Living Room Theaters",
+    "url": "https://pdx.livingroomtheaters.com/movie/wild-horse-nine",
+    "poster": "https://indy-systems.imgix.net/wsf7pzfjcfanco8l29kc2olpv2i5?fit=crop&w=400&h=600&fm=jpeg&auto=format,compress",
+    "imdb": "https://www.imdb.com/title/tt15799564/",
+    "rating": 8.1
   },
   {
     "title": "Avengers: Doomsday",
@@ -4203,6 +4365,69 @@
     "rating": 7.8
   },
   {
+    "title": "WERWULF",
+    "start": "2027-01-03T20:25:00-08:00",
+    "theater": "Studio One",
+    "url": "https://app.formovietickets.com/?id=studioone&rtn=895645",
+    "poster": "https://app.formovietickets.com/schedules/graphics/76C62FED21CBA13DCD0C5B3B0731AEC8C2DCBB4BB17F66FD64190247B0495C9D_200_300_85.jpg",
+    "imdb": "https://www.imdb.com/title/tt35514120/",
+    "rating": 7.6
+  },
+  {
+    "title": "JUMANJI: OPEN WORLD",
+    "start": "2027-01-03T20:45:00-08:00",
+    "theater": "Studio One",
+    "url": "https://app.formovietickets.com/?id=studioone&rtn=895645",
+    "poster": "https://app.formovietickets.com/schedules/graphics/92483EA38E89C086F133AFFE97886514E62A79550D12C3A3D3D5B6C5E7E9A2EB_200_300_85.jpg",
+    "imdb": "https://www.imdb.com/title/tt26735127/",
+    "rating": 6.2
+  },
+  {
+    "title": "AVENGERS: DOOMSDAY",
+    "start": "2027-01-03T20:50:00-08:00",
+    "theater": "Studio One",
+    "url": "https://app.formovietickets.com/?id=studioone&rtn=895645",
+    "poster": "https://app.formovietickets.com/schedules/graphics/C8D9E8DBF7E3A535CA309E4F16A4971039BFFCCFA8B8DA2DEE2FBAD47F8BAED1_200_300_85.jpg",
+    "imdb": "https://www.imdb.com/title/tt21357150/",
+    "rating": 6.6
+  },
+  {
+    "title": "WERWULF",
+    "start": "2027-01-03T21:20:00-08:00",
+    "theater": "Studio One",
+    "url": "https://app.formovietickets.com/?id=studioone&rtn=895645",
+    "poster": "https://app.formovietickets.com/schedules/graphics/76C62FED21CBA13DCD0C5B3B0731AEC8C2DCBB4BB17F66FD64190247B0495C9D_200_300_85.jpg",
+    "imdb": "https://www.imdb.com/title/tt35514120/",
+    "rating": 7.6
+  },
+  {
+    "title": "DUNE PART THREE",
+    "start": "2027-01-03T21:35:00-08:00",
+    "theater": "Studio One",
+    "url": "https://app.formovietickets.com/?id=studioone&rtn=895645",
+    "poster": "https://app.formovietickets.com/schedules/graphics/1BCBCF26DE56025F33B742CBD236F386FF72E51085AC934DFD6A12FE5F45FE24_200_300_85.jpg",
+    "imdb": "https://www.imdb.com/title/tt31378509/",
+    "rating": 7.8
+  },
+  {
+    "title": "AVENGERS: DOOMSDAY",
+    "start": "2027-01-03T22:00:00-08:00",
+    "theater": "Studio One",
+    "url": "https://app.formovietickets.com/?id=studioone&rtn=895645",
+    "poster": "https://app.formovietickets.com/schedules/graphics/C8D9E8DBF7E3A535CA309E4F16A4971039BFFCCFA8B8DA2DEE2FBAD47F8BAED1_200_300_85.jpg",
+    "imdb": "https://www.imdb.com/title/tt21357150/",
+    "rating": 6.6
+  },
+  {
+    "title": "WERWULF",
+    "start": "2027-01-03T22:20:00-08:00",
+    "theater": "Studio One",
+    "url": "https://app.formovietickets.com/?id=studioone&rtn=895645",
+    "poster": "https://app.formovietickets.com/schedules/graphics/76C62FED21CBA13DCD0C5B3B0731AEC8C2DCBB4BB17F66FD64190247B0495C9D_200_300_85.jpg",
+    "imdb": "https://www.imdb.com/title/tt35514120/",
+    "rating": 7.6
+  },
+  {
     "title": "AVENGERS: DOOMSDAY",
     "start": "2027-01-04T11:15:00-08:00",
     "theater": "Academy Theater",
@@ -4221,6 +4446,15 @@
     "rating": 7.8
   },
   {
+    "title": "Wild Horse Nine",
+    "start": "2027-01-04T11:30:00-08:00",
+    "theater": "Living Room Theaters",
+    "url": "https://pdx.livingroomtheaters.com/movie/wild-horse-nine",
+    "poster": "https://indy-systems.imgix.net/wsf7pzfjcfanco8l29kc2olpv2i5?fit=crop&w=400&h=600&fm=jpeg&auto=format,compress",
+    "imdb": "https://www.imdb.com/title/tt15799564/",
+    "rating": 8.1
+  },
+  {
     "title": "WERWULF",
     "start": "2027-01-04T11:45:00-08:00",
     "theater": "Academy Theater",
@@ -4230,11 +4464,83 @@
     "rating": 7.6
   },
   {
+    "title": "Werwulf",
+    "start": "2027-01-04T11:45:00-08:00",
+    "theater": "Living Room Theaters",
+    "url": "https://pdx.livingroomtheaters.com/movie/werwulf",
+    "poster": "https://indy-systems.imgix.net/wqqn0diq282zvxjowsisbo12tfbw?fit=crop&w=400&h=600&fm=jpeg&auto=format,compress",
+    "imdb": "https://www.imdb.com/title/tt35514120/",
+    "rating": 7.6
+  },
+  {
+    "title": "The Friend's House is Here",
+    "start": "2027-01-04T11:50:00-08:00",
+    "theater": "Living Room Theaters",
+    "url": "https://pdx.livingroomtheaters.com/movie/the-friends-house-is-here",
+    "poster": "https://indy-systems.imgix.net/aeoastqd0oxxbqchsdu327mw8pcb?fit=crop&w=400&h=600&fm=jpeg&auto=format,compress",
+    "imdb": "https://www.imdb.com/title/tt38980819/",
+    "rating": 6.9
+  },
+  {
+    "title": "All of a Sudden",
+    "start": "2027-01-04T12:00:00-08:00",
+    "theater": "Living Room Theaters",
+    "url": "https://pdx.livingroomtheaters.com/movie/all-of-a-sudden",
+    "poster": "https://indy-systems.imgix.net/dkyah4144a7xc5ez16av8tipr77u?fit=crop&w=400&h=600&fm=jpeg&auto=format,compress",
+    "imdb": "https://www.imdb.com/title/tt36834996/",
+    "rating": 7.8
+  },
+  {
+    "title": "Avengers: Doomsday",
+    "start": "2027-01-04T12:00:00-08:00",
+    "theater": "Living Room Theaters",
+    "url": "https://pdx.livingroomtheaters.com/movie/avengers-doomsday",
+    "poster": "https://indy-systems.imgix.net/giczpa8981ad7cw73ekbrviy7n55?fit=crop&w=400&h=600&fm=jpeg&auto=format,compress",
+    "imdb": "https://www.imdb.com/title/tt21357150/",
+    "rating": 6.6
+  },
+  {
     "title": "Dune: Part Three",
     "start": "2027-01-04T12:15:00-08:00",
     "theater": "Living Room Theaters",
     "url": "https://pdx.livingroomtheaters.com/movie/dune-part-three",
     "poster": "https://indy-systems.imgix.net/9hj9px0aken5a9xfy5sy8m5mzcqi?fit=crop&w=400&h=600&fm=jpeg&auto=format,compress",
+    "imdb": "https://www.imdb.com/title/tt31378509/",
+    "rating": 7.8
+  },
+  {
+    "title": "Werwulf",
+    "start": "2027-01-04T13:50:00-08:00",
+    "theater": "Living Room Theaters",
+    "url": "https://pdx.livingroomtheaters.com/movie/werwulf",
+    "poster": "https://indy-systems.imgix.net/wqqn0diq282zvxjowsisbo12tfbw?fit=crop&w=400&h=600&fm=jpeg&auto=format,compress",
+    "imdb": "https://www.imdb.com/title/tt35514120/",
+    "rating": 7.6
+  },
+  {
+    "title": "The Only Living Pickpocket In New York",
+    "start": "2027-01-04T14:00:00-08:00",
+    "theater": "Living Room Theaters",
+    "url": "https://pdx.livingroomtheaters.com/movie/the-only-living-pickpocket-in-new-york",
+    "poster": "https://indy-systems.imgix.net/cc68fqmdn3ao8pqh94wr0zxinbg1?fit=crop&w=400&h=600&fm=jpeg&auto=format,compress",
+    "imdb": "https://www.imdb.com/title/tt36482679/",
+    "rating": 7.0
+  },
+  {
+    "title": "Wild Horse Nine",
+    "start": "2027-01-04T14:10:00-08:00",
+    "theater": "Living Room Theaters",
+    "url": "https://pdx.livingroomtheaters.com/movie/wild-horse-nine",
+    "poster": "https://indy-systems.imgix.net/wsf7pzfjcfanco8l29kc2olpv2i5?fit=crop&w=400&h=600&fm=jpeg&auto=format,compress",
+    "imdb": "https://www.imdb.com/title/tt15799564/",
+    "rating": 8.1
+  },
+  {
+    "title": "DUNE PART THREE",
+    "start": "2027-01-04T14:45:00-08:00",
+    "theater": "Studio One",
+    "url": "https://app.formovietickets.com/?id=studioone&rtn=895645",
+    "poster": "https://app.formovietickets.com/schedules/graphics/1BCBCF26DE56025F33B742CBD236F386FF72E51085AC934DFD6A12FE5F45FE24_200_300_85.jpg",
     "imdb": "https://www.imdb.com/title/tt31378509/",
     "rating": 7.8
   },
@@ -4249,10 +4555,37 @@
   },
   {
     "title": "AVENGERS: DOOMSDAY",
+    "start": "2027-01-04T15:00:00-08:00",
+    "theater": "Studio One",
+    "url": "https://app.formovietickets.com/?id=studioone&rtn=895645",
+    "poster": "https://app.formovietickets.com/schedules/graphics/C8D9E8DBF7E3A535CA309E4F16A4971039BFFCCFA8B8DA2DEE2FBAD47F8BAED1_200_300_85.jpg",
+    "imdb": "https://www.imdb.com/title/tt21357150/",
+    "rating": 6.6
+  },
+  {
+    "title": "JUMANJI: OPEN WORLD",
+    "start": "2027-01-04T15:10:00-08:00",
+    "theater": "Studio One",
+    "url": "https://app.formovietickets.com/?id=studioone&rtn=895645",
+    "poster": "https://app.formovietickets.com/schedules/graphics/92483EA38E89C086F133AFFE97886514E62A79550D12C3A3D3D5B6C5E7E9A2EB_200_300_85.jpg",
+    "imdb": "https://www.imdb.com/title/tt26735127/",
+    "rating": 6.2
+  },
+  {
+    "title": "AVENGERS: DOOMSDAY",
     "start": "2027-01-04T15:15:00-08:00",
     "theater": "Academy Theater",
     "url": "https://app.formovietickets.com/?id=academytheater&rtn=862660",
     "poster": "https://app.formovietickets.com/schedules/graphics/B629D6D56778A97FC1FF36A92F03FAAADA7EB07943F38242EF4BA21697DCC123_200_300_85.jpg",
+    "imdb": "https://www.imdb.com/title/tt21357150/",
+    "rating": 6.6
+  },
+  {
+    "title": "Avengers: Doomsday",
+    "start": "2027-01-04T15:15:00-08:00",
+    "theater": "Living Room Theaters",
+    "url": "https://pdx.livingroomtheaters.com/movie/avengers-doomsday",
+    "poster": "https://indy-systems.imgix.net/giczpa8981ad7cw73ekbrviy7n55?fit=crop&w=400&h=600&fm=jpeg&auto=format,compress",
     "imdb": "https://www.imdb.com/title/tt21357150/",
     "rating": 6.6
   },
@@ -4273,6 +4606,15 @@
     "poster": "https://app.formovietickets.com/schedules/graphics/86334F7A0C6EFD8E60B08359BB7210A490C822198CFC1109A588712F591FD6CB_200_300_85.jpg",
     "imdb": "https://www.imdb.com/title/tt34718200/",
     "rating": 7.8
+  },
+  {
+    "title": "WERWULF",
+    "start": "2027-01-04T15:20:00-08:00",
+    "theater": "Studio One",
+    "url": "https://app.formovietickets.com/?id=studioone&rtn=895645",
+    "poster": "https://app.formovietickets.com/schedules/graphics/76C62FED21CBA13DCD0C5B3B0731AEC8C2DCBB4BB17F66FD64190247B0495C9D_200_300_85.jpg",
+    "imdb": "https://www.imdb.com/title/tt35514120/",
+    "rating": 7.6
   },
   {
     "title": "DUNE: PART THREE",
@@ -4329,6 +4671,15 @@
     "rating": 7.6
   },
   {
+    "title": "All of a Sudden",
+    "start": "2027-01-04T15:45:00-08:00",
+    "theater": "Living Room Theaters",
+    "url": "https://pdx.livingroomtheaters.com/movie/all-of-a-sudden",
+    "poster": "https://indy-systems.imgix.net/dkyah4144a7xc5ez16av8tipr77u?fit=crop&w=400&h=600&fm=jpeg&auto=format,compress",
+    "imdb": "https://www.imdb.com/title/tt36834996/",
+    "rating": 7.8
+  },
+  {
     "title": "Dune: Part Three",
     "start": "2027-01-04T15:45:00-08:00",
     "theater": "St. Johns Cinema",
@@ -4356,6 +4707,24 @@
     "rating": 7.8
   },
   {
+    "title": "The Friend's House is Here",
+    "start": "2027-01-04T16:00:00-08:00",
+    "theater": "Living Room Theaters",
+    "url": "https://pdx.livingroomtheaters.com/movie/the-friends-house-is-here",
+    "poster": "https://indy-systems.imgix.net/aeoastqd0oxxbqchsdu327mw8pcb?fit=crop&w=400&h=600&fm=jpeg&auto=format,compress",
+    "imdb": "https://www.imdb.com/title/tt38980819/",
+    "rating": 6.9
+  },
+  {
+    "title": "Werwulf",
+    "start": "2027-01-04T16:20:00-08:00",
+    "theater": "Living Room Theaters",
+    "url": "https://pdx.livingroomtheaters.com/movie/werwulf",
+    "poster": "https://indy-systems.imgix.net/wqqn0diq282zvxjowsisbo12tfbw?fit=crop&w=400&h=600&fm=jpeg&auto=format,compress",
+    "imdb": "https://www.imdb.com/title/tt35514120/",
+    "rating": 7.6
+  },
+  {
     "title": "The Invite",
     "start": "2027-01-04T16:30:00-08:00",
     "theater": "Cinemagic",
@@ -4363,6 +4732,15 @@
     "poster": "https://indy-systems.imgix.net/2b3bvsm6i143rd6v70vaffimm9gq?fit=crop&w=400&h=600&fm=jpeg&auto=format,compress",
     "imdb": "https://www.imdb.com/title/tt14173636/",
     "rating": 7.3
+  },
+  {
+    "title": "Wildwood",
+    "start": "2027-01-04T16:35:00-08:00",
+    "theater": "Living Room Theaters",
+    "url": "https://pdx.livingroomtheaters.com/movie/wildwood",
+    "poster": "https://indy-systems.imgix.net/nn9pf8dq1oivvs27l4mwcf21ei9a?fit=crop&w=400&h=600&fm=jpeg&auto=format,compress",
+    "imdb": "https://www.imdb.com/title/tt2056785/",
+    "rating": 8.3
   },
   {
     "title": "WERWULF",
@@ -4374,6 +4752,15 @@
     "rating": 7.6
   },
   {
+    "title": "DUNE PART THREE",
+    "start": "2027-01-04T17:30:00-08:00",
+    "theater": "Studio One",
+    "url": "https://app.formovietickets.com/?id=studioone&rtn=895645",
+    "poster": "https://app.formovietickets.com/schedules/graphics/1BCBCF26DE56025F33B742CBD236F386FF72E51085AC934DFD6A12FE5F45FE24_200_300_85.jpg",
+    "imdb": "https://www.imdb.com/title/tt31378509/",
+    "rating": 7.8
+  },
+  {
     "title": "THE DEBUT",
     "start": "2027-01-04T18:00:00-08:00",
     "theater": "Hollywood Theatre",
@@ -4383,6 +4770,33 @@
     "rating": 7.8
   },
   {
+    "title": "AVENGERS: DOOMSDAY",
+    "start": "2027-01-04T18:00:00-08:00",
+    "theater": "Studio One",
+    "url": "https://app.formovietickets.com/?id=studioone&rtn=895645",
+    "poster": "https://app.formovietickets.com/schedules/graphics/C8D9E8DBF7E3A535CA309E4F16A4971039BFFCCFA8B8DA2DEE2FBAD47F8BAED1_200_300_85.jpg",
+    "imdb": "https://www.imdb.com/title/tt21357150/",
+    "rating": 6.6
+  },
+  {
+    "title": "All of a Sudden",
+    "start": "2027-01-04T18:10:00-08:00",
+    "theater": "Living Room Theaters",
+    "url": "https://pdx.livingroomtheaters.com/movie/all-of-a-sudden",
+    "poster": "https://indy-systems.imgix.net/dkyah4144a7xc5ez16av8tipr77u?fit=crop&w=400&h=600&fm=jpeg&auto=format,compress",
+    "imdb": "https://www.imdb.com/title/tt36834996/",
+    "rating": 7.8
+  },
+  {
+    "title": "JUMANJI: OPEN WORLD",
+    "start": "2027-01-04T18:10:00-08:00",
+    "theater": "Studio One",
+    "url": "https://app.formovietickets.com/?id=studioone&rtn=895645",
+    "poster": "https://app.formovietickets.com/schedules/graphics/92483EA38E89C086F133AFFE97886514E62A79550D12C3A3D3D5B6C5E7E9A2EB_200_300_85.jpg",
+    "imdb": "https://www.imdb.com/title/tt26735127/",
+    "rating": 6.2
+  },
+  {
     "title": "DUNE PART 3",
     "start": "2027-01-04T18:15:00-08:00",
     "theater": "Laurelhurst Theater",
@@ -4390,6 +4804,24 @@
     "poster": null,
     "imdb": null,
     "rating": null
+  },
+  {
+    "title": "Avengers: Doomsday",
+    "start": "2027-01-04T18:25:00-08:00",
+    "theater": "Living Room Theaters",
+    "url": "https://pdx.livingroomtheaters.com/movie/avengers-doomsday",
+    "poster": "https://indy-systems.imgix.net/giczpa8981ad7cw73ekbrviy7n55?fit=crop&w=400&h=600&fm=jpeg&auto=format,compress",
+    "imdb": "https://www.imdb.com/title/tt21357150/",
+    "rating": 6.6
+  },
+  {
+    "title": "WERWULF",
+    "start": "2027-01-04T18:25:00-08:00",
+    "theater": "Studio One",
+    "url": "https://app.formovietickets.com/?id=studioone&rtn=895645",
+    "poster": "https://app.formovietickets.com/schedules/graphics/76C62FED21CBA13DCD0C5B3B0731AEC8C2DCBB4BB17F66FD64190247B0495C9D_200_300_85.jpg",
+    "imdb": "https://www.imdb.com/title/tt35514120/",
+    "rating": 7.6
   },
   {
     "title": "WERWULF in 35mm",
@@ -4408,6 +4840,15 @@
     "poster": "https://app.formovietickets.com/schedules/graphics/F69866D03AD3227F2CCDC26197494A94DA0CC76EF16DAB6A201AB374643E3797_200_300_85.jpg",
     "imdb": "https://www.imdb.com/title/tt35514120/",
     "rating": 7.6
+  },
+  {
+    "title": "DUNE PART THREE",
+    "start": "2027-01-04T18:40:00-08:00",
+    "theater": "Studio One",
+    "url": "https://app.formovietickets.com/?id=studioone&rtn=895645",
+    "poster": "https://app.formovietickets.com/schedules/graphics/1BCBCF26DE56025F33B742CBD236F386FF72E51085AC934DFD6A12FE5F45FE24_200_300_85.jpg",
+    "imdb": "https://www.imdb.com/title/tt31378509/",
+    "rating": 7.8
   },
   {
     "title": "AVENGERS: DOOMSDAY",
@@ -4500,6 +4941,15 @@
     "rating": 7.6
   },
   {
+    "title": "Werwulf",
+    "start": "2027-01-04T19:00:00-08:00",
+    "theater": "Living Room Theaters",
+    "url": "https://pdx.livingroomtheaters.com/movie/werwulf",
+    "poster": "https://indy-systems.imgix.net/wqqn0diq282zvxjowsisbo12tfbw?fit=crop&w=400&h=600&fm=jpeg&auto=format,compress",
+    "imdb": "https://www.imdb.com/title/tt35514120/",
+    "rating": 7.6
+  },
+  {
     "title": "WERWULF",
     "start": "2027-01-04T19:15:00-08:00",
     "theater": "Academy Theater",
@@ -4516,6 +4966,15 @@
     "poster": "https://img.vwassets.com/cinema21.com/vertical_0c68180d-3b2a-4921-9977-58921a09174d.jpg",
     "imdb": "https://www.imdb.com/title/tt35514120/",
     "rating": 7.6
+  },
+  {
+    "title": "Wild Horse Nine",
+    "start": "2027-01-04T19:15:00-08:00",
+    "theater": "Living Room Theaters",
+    "url": "https://pdx.livingroomtheaters.com/movie/wild-horse-nine",
+    "poster": "https://indy-systems.imgix.net/wsf7pzfjcfanco8l29kc2olpv2i5?fit=crop&w=400&h=600&fm=jpeg&auto=format,compress",
+    "imdb": "https://www.imdb.com/title/tt15799564/",
+    "rating": 8.1
   },
   {
     "title": "Avengers: Doomsday",
@@ -4545,6 +5004,15 @@
     "rating": 7.6
   },
   {
+    "title": "The Friend's House is Here",
+    "start": "2027-01-04T19:30:00-08:00",
+    "theater": "Living Room Theaters",
+    "url": "https://pdx.livingroomtheaters.com/movie/the-friends-house-is-here",
+    "poster": "https://indy-systems.imgix.net/aeoastqd0oxxbqchsdu327mw8pcb?fit=crop&w=400&h=600&fm=jpeg&auto=format,compress",
+    "imdb": "https://www.imdb.com/title/tt38980819/",
+    "rating": 6.9
+  },
+  {
     "title": "Dune: Part Three",
     "start": "2027-01-04T19:45:00-08:00",
     "theater": "St. Johns Cinema",
@@ -4552,6 +5020,15 @@
     "poster": "https://ticketing.useast.veezi.com/Media/Poster?siteToken=wa27tvhkay8eqf8wswr30vk6xg&code=0000001656&isHighRes=true",
     "imdb": "https://www.imdb.com/title/tt31378509/",
     "rating": 7.8
+  },
+  {
+    "title": "WERWULF",
+    "start": "2027-01-04T20:20:00-08:00",
+    "theater": "Studio One",
+    "url": "https://app.formovietickets.com/?id=studioone&rtn=895645",
+    "poster": "https://app.formovietickets.com/schedules/graphics/76C62FED21CBA13DCD0C5B3B0731AEC8C2DCBB4BB17F66FD64190247B0495C9D_200_300_85.jpg",
+    "imdb": "https://www.imdb.com/title/tt35514120/",
+    "rating": 7.6
   },
   {
     "title": "DUNE: PART 3 (Digital)",
@@ -4563,6 +5040,33 @@
     "rating": null
   },
   {
+    "title": "AVENGERS: DOOMSDAY",
+    "start": "2027-01-04T20:45:00-08:00",
+    "theater": "Studio One",
+    "url": "https://app.formovietickets.com/?id=studioone&rtn=895645",
+    "poster": "https://app.formovietickets.com/schedules/graphics/C8D9E8DBF7E3A535CA309E4F16A4971039BFFCCFA8B8DA2DEE2FBAD47F8BAED1_200_300_85.jpg",
+    "imdb": "https://www.imdb.com/title/tt21357150/",
+    "rating": 6.6
+  },
+  {
+    "title": "JUMANJI: OPEN WORLD",
+    "start": "2027-01-04T21:05:00-08:00",
+    "theater": "Studio One",
+    "url": "https://app.formovietickets.com/?id=studioone&rtn=895645",
+    "poster": "https://app.formovietickets.com/schedules/graphics/92483EA38E89C086F133AFFE97886514E62A79550D12C3A3D3D5B6C5E7E9A2EB_200_300_85.jpg",
+    "imdb": "https://www.imdb.com/title/tt26735127/",
+    "rating": 6.2
+  },
+  {
+    "title": "WERWULF",
+    "start": "2027-01-04T21:20:00-08:00",
+    "theater": "Studio One",
+    "url": "https://app.formovietickets.com/?id=studioone&rtn=895645",
+    "poster": "https://app.formovietickets.com/schedules/graphics/76C62FED21CBA13DCD0C5B3B0731AEC8C2DCBB4BB17F66FD64190247B0495C9D_200_300_85.jpg",
+    "imdb": "https://www.imdb.com/title/tt35514120/",
+    "rating": 7.6
+  },
+  {
     "title": "WERWULF in 35mm",
     "start": "2027-01-04T21:30:00-08:00",
     "theater": "Hollywood Theatre",
@@ -4570,6 +5074,15 @@
     "poster": "https://i0.wp.com/hollywoodtheatre.org/wp-content/uploads/2026/10/werwulf.jpg?fit=1280%2C809&ssl=1",
     "imdb": "https://www.imdb.com/title/tt35514120/",
     "rating": 7.6
+  },
+  {
+    "title": "DUNE PART THREE",
+    "start": "2027-01-04T21:35:00-08:00",
+    "theater": "Studio One",
+    "url": "https://app.formovietickets.com/?id=studioone&rtn=895645",
+    "poster": "https://app.formovietickets.com/schedules/graphics/1BCBCF26DE56025F33B742CBD236F386FF72E51085AC934DFD6A12FE5F45FE24_200_300_85.jpg",
+    "imdb": "https://www.imdb.com/title/tt31378509/",
+    "rating": 7.8
   },
   {
     "title": "AVENGERS: DOOMSDAY",
@@ -4590,6 +5103,15 @@
     "rating": 7.8
   },
   {
+    "title": "Wild Horse Nine",
+    "start": "2027-01-05T11:30:00-08:00",
+    "theater": "Living Room Theaters",
+    "url": "https://pdx.livingroomtheaters.com/movie/wild-horse-nine",
+    "poster": "https://indy-systems.imgix.net/wsf7pzfjcfanco8l29kc2olpv2i5?fit=crop&w=400&h=600&fm=jpeg&auto=format,compress",
+    "imdb": "https://www.imdb.com/title/tt15799564/",
+    "rating": 8.1
+  },
+  {
     "title": "WERWULF",
     "start": "2027-01-05T11:45:00-08:00",
     "theater": "Academy Theater",
@@ -4599,6 +5121,42 @@
     "rating": 7.6
   },
   {
+    "title": "Werwulf",
+    "start": "2027-01-05T11:45:00-08:00",
+    "theater": "Living Room Theaters",
+    "url": "https://pdx.livingroomtheaters.com/movie/werwulf",
+    "poster": "https://indy-systems.imgix.net/wqqn0diq282zvxjowsisbo12tfbw?fit=crop&w=400&h=600&fm=jpeg&auto=format,compress",
+    "imdb": "https://www.imdb.com/title/tt35514120/",
+    "rating": 7.6
+  },
+  {
+    "title": "The Friend's House is Here",
+    "start": "2027-01-05T11:50:00-08:00",
+    "theater": "Living Room Theaters",
+    "url": "https://pdx.livingroomtheaters.com/movie/the-friends-house-is-here",
+    "poster": "https://indy-systems.imgix.net/aeoastqd0oxxbqchsdu327mw8pcb?fit=crop&w=400&h=600&fm=jpeg&auto=format,compress",
+    "imdb": "https://www.imdb.com/title/tt38980819/",
+    "rating": 6.9
+  },
+  {
+    "title": "All of a Sudden",
+    "start": "2027-01-05T12:00:00-08:00",
+    "theater": "Living Room Theaters",
+    "url": "https://pdx.livingroomtheaters.com/movie/all-of-a-sudden",
+    "poster": "https://indy-systems.imgix.net/dkyah4144a7xc5ez16av8tipr77u?fit=crop&w=400&h=600&fm=jpeg&auto=format,compress",
+    "imdb": "https://www.imdb.com/title/tt36834996/",
+    "rating": 7.8
+  },
+  {
+    "title": "Avengers: Doomsday",
+    "start": "2027-01-05T12:00:00-08:00",
+    "theater": "Living Room Theaters",
+    "url": "https://pdx.livingroomtheaters.com/movie/avengers-doomsday",
+    "poster": "https://indy-systems.imgix.net/giczpa8981ad7cw73ekbrviy7n55?fit=crop&w=400&h=600&fm=jpeg&auto=format,compress",
+    "imdb": "https://www.imdb.com/title/tt21357150/",
+    "rating": 6.6
+  },
+  {
     "title": "Dune: Part Three",
     "start": "2027-01-05T12:15:00-08:00",
     "theater": "Living Room Theaters",
@@ -4606,6 +5164,24 @@
     "poster": "https://indy-systems.imgix.net/9hj9px0aken5a9xfy5sy8m5mzcqi?fit=crop&w=400&h=600&fm=jpeg&auto=format,compress",
     "imdb": "https://www.imdb.com/title/tt31378509/",
     "rating": 7.8
+  },
+  {
+    "title": "The Only Living Pickpocket In New York",
+    "start": "2027-01-05T14:00:00-08:00",
+    "theater": "Living Room Theaters",
+    "url": "https://pdx.livingroomtheaters.com/movie/the-only-living-pickpocket-in-new-york",
+    "poster": "https://indy-systems.imgix.net/cc68fqmdn3ao8pqh94wr0zxinbg1?fit=crop&w=400&h=600&fm=jpeg&auto=format,compress",
+    "imdb": "https://www.imdb.com/title/tt36482679/",
+    "rating": 7.0
+  },
+  {
+    "title": "Wild Horse Nine",
+    "start": "2027-01-05T14:10:00-08:00",
+    "theater": "Living Room Theaters",
+    "url": "https://pdx.livingroomtheaters.com/movie/wild-horse-nine",
+    "poster": "https://indy-systems.imgix.net/wsf7pzfjcfanco8l29kc2olpv2i5?fit=crop&w=400&h=600&fm=jpeg&auto=format,compress",
+    "imdb": "https://www.imdb.com/title/tt15799564/",
+    "rating": 8.1
   },
   {
     "title": "AVENGERS: DOOMSDAY",
@@ -4635,6 +5211,15 @@
     "rating": 7.6
   },
   {
+    "title": "DUNE PART THREE",
+    "start": "2027-01-05T14:45:00-08:00",
+    "theater": "Studio One",
+    "url": "https://app.formovietickets.com/?id=studioone&rtn=895645",
+    "poster": "https://app.formovietickets.com/schedules/graphics/1BCBCF26DE56025F33B742CBD236F386FF72E51085AC934DFD6A12FE5F45FE24_200_300_85.jpg",
+    "imdb": "https://www.imdb.com/title/tt31378509/",
+    "rating": 7.8
+  },
+  {
     "title": "DUNE PART 3",
     "start": "2027-01-05T15:00:00-08:00",
     "theater": "Laurelhurst Theater",
@@ -4642,6 +5227,33 @@
     "poster": null,
     "imdb": null,
     "rating": null
+  },
+  {
+    "title": "AVENGERS: DOOMSDAY",
+    "start": "2027-01-05T15:00:00-08:00",
+    "theater": "Studio One",
+    "url": "https://app.formovietickets.com/?id=studioone&rtn=895645",
+    "poster": "https://app.formovietickets.com/schedules/graphics/C8D9E8DBF7E3A535CA309E4F16A4971039BFFCCFA8B8DA2DEE2FBAD47F8BAED1_200_300_85.jpg",
+    "imdb": "https://www.imdb.com/title/tt21357150/",
+    "rating": 6.6
+  },
+  {
+    "title": "JUMANJI: OPEN WORLD",
+    "start": "2027-01-05T15:10:00-08:00",
+    "theater": "Studio One",
+    "url": "https://app.formovietickets.com/?id=studioone&rtn=895645",
+    "poster": "https://app.formovietickets.com/schedules/graphics/92483EA38E89C086F133AFFE97886514E62A79550D12C3A3D3D5B6C5E7E9A2EB_200_300_85.jpg",
+    "imdb": "https://www.imdb.com/title/tt26735127/",
+    "rating": 6.2
+  },
+  {
+    "title": "Avengers: Doomsday",
+    "start": "2027-01-05T15:15:00-08:00",
+    "theater": "Living Room Theaters",
+    "url": "https://pdx.livingroomtheaters.com/movie/avengers-doomsday",
+    "poster": "https://indy-systems.imgix.net/giczpa8981ad7cw73ekbrviy7n55?fit=crop&w=400&h=600&fm=jpeg&auto=format,compress",
+    "imdb": "https://www.imdb.com/title/tt21357150/",
+    "rating": 6.6
   },
   {
     "title": "Avengers: Doomsday",
@@ -4660,6 +5272,15 @@
     "poster": "https://app.formovietickets.com/schedules/graphics/86334F7A0C6EFD8E60B08359BB7210A490C822198CFC1109A588712F591FD6CB_200_300_85.jpg",
     "imdb": "https://www.imdb.com/title/tt34718200/",
     "rating": 7.8
+  },
+  {
+    "title": "WERWULF",
+    "start": "2027-01-05T15:20:00-08:00",
+    "theater": "Studio One",
+    "url": "https://app.formovietickets.com/?id=studioone&rtn=895645",
+    "poster": "https://app.formovietickets.com/schedules/graphics/76C62FED21CBA13DCD0C5B3B0731AEC8C2DCBB4BB17F66FD64190247B0495C9D_200_300_85.jpg",
+    "imdb": "https://www.imdb.com/title/tt35514120/",
+    "rating": 7.6
   },
   {
     "title": "Dune: Part Three",
@@ -4707,6 +5328,15 @@
     "rating": 7.6
   },
   {
+    "title": "All of a Sudden",
+    "start": "2027-01-05T15:45:00-08:00",
+    "theater": "Living Room Theaters",
+    "url": "https://pdx.livingroomtheaters.com/movie/all-of-a-sudden",
+    "poster": "https://indy-systems.imgix.net/dkyah4144a7xc5ez16av8tipr77u?fit=crop&w=400&h=600&fm=jpeg&auto=format,compress",
+    "imdb": "https://www.imdb.com/title/tt36834996/",
+    "rating": 7.8
+  },
+  {
     "title": "Dune: Part Three",
     "start": "2027-01-05T15:45:00-08:00",
     "theater": "St. Johns Cinema",
@@ -4734,6 +5364,24 @@
     "rating": 7.8
   },
   {
+    "title": "The Friend's House is Here",
+    "start": "2027-01-05T16:00:00-08:00",
+    "theater": "Living Room Theaters",
+    "url": "https://pdx.livingroomtheaters.com/movie/the-friends-house-is-here",
+    "poster": "https://indy-systems.imgix.net/aeoastqd0oxxbqchsdu327mw8pcb?fit=crop&w=400&h=600&fm=jpeg&auto=format,compress",
+    "imdb": "https://www.imdb.com/title/tt38980819/",
+    "rating": 6.9
+  },
+  {
+    "title": "Werwulf",
+    "start": "2027-01-05T16:20:00-08:00",
+    "theater": "Living Room Theaters",
+    "url": "https://pdx.livingroomtheaters.com/movie/werwulf",
+    "poster": "https://indy-systems.imgix.net/wqqn0diq282zvxjowsisbo12tfbw?fit=crop&w=400&h=600&fm=jpeg&auto=format,compress",
+    "imdb": "https://www.imdb.com/title/tt35514120/",
+    "rating": 7.6
+  },
+  {
     "title": "Teenage Sex and Death at Camp Miasma",
     "start": "2027-01-05T16:30:00-08:00",
     "theater": "Cinemagic",
@@ -4741,6 +5389,15 @@
     "poster": "https://indy-systems.imgix.net/yfgkdz5wgt61wk640u4gt2gxi9ee?fit=crop&w=400&h=600&fm=jpeg&auto=format,compress",
     "imdb": "https://www.imdb.com/title/tt35298123/",
     "rating": 6.4
+  },
+  {
+    "title": "Wildwood",
+    "start": "2027-01-05T16:35:00-08:00",
+    "theater": "Living Room Theaters",
+    "url": "https://pdx.livingroomtheaters.com/movie/wildwood",
+    "poster": "https://indy-systems.imgix.net/nn9pf8dq1oivvs27l4mwcf21ei9a?fit=crop&w=400&h=600&fm=jpeg&auto=format,compress",
+    "imdb": "https://www.imdb.com/title/tt2056785/",
+    "rating": 8.3
   },
   {
     "title": "WERWULF",
@@ -4752,6 +5409,15 @@
     "rating": 7.6
   },
   {
+    "title": "DUNE PART THREE",
+    "start": "2027-01-05T17:30:00-08:00",
+    "theater": "Studio One",
+    "url": "https://app.formovietickets.com/?id=studioone&rtn=895645",
+    "poster": "https://app.formovietickets.com/schedules/graphics/1BCBCF26DE56025F33B742CBD236F386FF72E51085AC934DFD6A12FE5F45FE24_200_300_85.jpg",
+    "imdb": "https://www.imdb.com/title/tt31378509/",
+    "rating": 7.8
+  },
+  {
     "title": "THE DEBUT",
     "start": "2027-01-05T18:00:00-08:00",
     "theater": "Hollywood Theatre",
@@ -4761,6 +5427,33 @@
     "rating": 7.8
   },
   {
+    "title": "AVENGERS: DOOMSDAY",
+    "start": "2027-01-05T18:00:00-08:00",
+    "theater": "Studio One",
+    "url": "https://app.formovietickets.com/?id=studioone&rtn=895645",
+    "poster": "https://app.formovietickets.com/schedules/graphics/C8D9E8DBF7E3A535CA309E4F16A4971039BFFCCFA8B8DA2DEE2FBAD47F8BAED1_200_300_85.jpg",
+    "imdb": "https://www.imdb.com/title/tt21357150/",
+    "rating": 6.6
+  },
+  {
+    "title": "All of a Sudden",
+    "start": "2027-01-05T18:10:00-08:00",
+    "theater": "Living Room Theaters",
+    "url": "https://pdx.livingroomtheaters.com/movie/all-of-a-sudden",
+    "poster": "https://indy-systems.imgix.net/dkyah4144a7xc5ez16av8tipr77u?fit=crop&w=400&h=600&fm=jpeg&auto=format,compress",
+    "imdb": "https://www.imdb.com/title/tt36834996/",
+    "rating": 7.8
+  },
+  {
+    "title": "JUMANJI: OPEN WORLD",
+    "start": "2027-01-05T18:10:00-08:00",
+    "theater": "Studio One",
+    "url": "https://app.formovietickets.com/?id=studioone&rtn=895645",
+    "poster": "https://app.formovietickets.com/schedules/graphics/92483EA38E89C086F133AFFE97886514E62A79550D12C3A3D3D5B6C5E7E9A2EB_200_300_85.jpg",
+    "imdb": "https://www.imdb.com/title/tt26735127/",
+    "rating": 6.2
+  },
+  {
     "title": "DUNE PART 3",
     "start": "2027-01-05T18:15:00-08:00",
     "theater": "Laurelhurst Theater",
@@ -4768,6 +5461,24 @@
     "poster": null,
     "imdb": null,
     "rating": null
+  },
+  {
+    "title": "Avengers: Doomsday",
+    "start": "2027-01-05T18:25:00-08:00",
+    "theater": "Living Room Theaters",
+    "url": "https://pdx.livingroomtheaters.com/movie/avengers-doomsday",
+    "poster": "https://indy-systems.imgix.net/giczpa8981ad7cw73ekbrviy7n55?fit=crop&w=400&h=600&fm=jpeg&auto=format,compress",
+    "imdb": "https://www.imdb.com/title/tt21357150/",
+    "rating": 6.6
+  },
+  {
+    "title": "WERWULF",
+    "start": "2027-01-05T18:25:00-08:00",
+    "theater": "Studio One",
+    "url": "https://app.formovietickets.com/?id=studioone&rtn=895645",
+    "poster": "https://app.formovietickets.com/schedules/graphics/76C62FED21CBA13DCD0C5B3B0731AEC8C2DCBB4BB17F66FD64190247B0495C9D_200_300_85.jpg",
+    "imdb": "https://www.imdb.com/title/tt35514120/",
+    "rating": 7.6
   },
   {
     "title": "WERWULF (Digital)",
@@ -4795,6 +5506,15 @@
     "poster": "https://app.formovietickets.com/schedules/graphics/F69866D03AD3227F2CCDC26197494A94DA0CC76EF16DAB6A201AB374643E3797_200_300_85.jpg",
     "imdb": "https://www.imdb.com/title/tt35514120/",
     "rating": 7.6
+  },
+  {
+    "title": "DUNE PART THREE",
+    "start": "2027-01-05T18:40:00-08:00",
+    "theater": "Studio One",
+    "url": "https://app.formovietickets.com/?id=studioone&rtn=895645",
+    "poster": "https://app.formovietickets.com/schedules/graphics/1BCBCF26DE56025F33B742CBD236F386FF72E51085AC934DFD6A12FE5F45FE24_200_300_85.jpg",
+    "imdb": "https://www.imdb.com/title/tt31378509/",
+    "rating": 7.8
   },
   {
     "title": "Dune: Part Three",
@@ -4861,12 +5581,30 @@
   },
   {
     "title": "Werwulf",
+    "start": "2027-01-05T19:00:00-08:00",
+    "theater": "Living Room Theaters",
+    "url": "https://pdx.livingroomtheaters.com/movie/werwulf",
+    "poster": "https://indy-systems.imgix.net/wqqn0diq282zvxjowsisbo12tfbw?fit=crop&w=400&h=600&fm=jpeg&auto=format,compress",
+    "imdb": "https://www.imdb.com/title/tt35514120/",
+    "rating": 7.6
+  },
+  {
+    "title": "Werwulf",
     "start": "2027-01-05T19:15:00-08:00",
     "theater": "Cinema 21",
     "url": "https://www.cinema21.com/movie/werwulf",
     "poster": "https://img.vwassets.com/cinema21.com/vertical_0c68180d-3b2a-4921-9977-58921a09174d.jpg",
     "imdb": "https://www.imdb.com/title/tt35514120/",
     "rating": 7.6
+  },
+  {
+    "title": "Wild Horse Nine",
+    "start": "2027-01-05T19:15:00-08:00",
+    "theater": "Living Room Theaters",
+    "url": "https://pdx.livingroomtheaters.com/movie/wild-horse-nine",
+    "poster": "https://indy-systems.imgix.net/wsf7pzfjcfanco8l29kc2olpv2i5?fit=crop&w=400&h=600&fm=jpeg&auto=format,compress",
+    "imdb": "https://www.imdb.com/title/tt15799564/",
+    "rating": 8.1
   },
   {
     "title": "Avengers: Doomsday",
@@ -4896,6 +5634,15 @@
     "rating": 7.6
   },
   {
+    "title": "The Friend's House is Here",
+    "start": "2027-01-05T19:30:00-08:00",
+    "theater": "Living Room Theaters",
+    "url": "https://pdx.livingroomtheaters.com/movie/the-friends-house-is-here",
+    "poster": "https://indy-systems.imgix.net/aeoastqd0oxxbqchsdu327mw8pcb?fit=crop&w=400&h=600&fm=jpeg&auto=format,compress",
+    "imdb": "https://www.imdb.com/title/tt38980819/",
+    "rating": 6.9
+  },
+  {
     "title": "Dune: Part Three",
     "start": "2027-01-05T19:45:00-08:00",
     "theater": "St. Johns Cinema",
@@ -4903,6 +5650,15 @@
     "poster": "https://ticketing.useast.veezi.com/Media/Poster?siteToken=wa27tvhkay8eqf8wswr30vk6xg&code=0000001656&isHighRes=true",
     "imdb": "https://www.imdb.com/title/tt31378509/",
     "rating": 7.8
+  },
+  {
+    "title": "WERWULF",
+    "start": "2027-01-05T20:20:00-08:00",
+    "theater": "Studio One",
+    "url": "https://app.formovietickets.com/?id=studioone&rtn=895645",
+    "poster": "https://app.formovietickets.com/schedules/graphics/76C62FED21CBA13DCD0C5B3B0731AEC8C2DCBB4BB17F66FD64190247B0495C9D_200_300_85.jpg",
+    "imdb": "https://www.imdb.com/title/tt35514120/",
+    "rating": 7.6
   },
   {
     "title": "DUNE: PART 3 (Digital)",
@@ -4914,6 +5670,33 @@
     "rating": null
   },
   {
+    "title": "AVENGERS: DOOMSDAY",
+    "start": "2027-01-05T20:45:00-08:00",
+    "theater": "Studio One",
+    "url": "https://app.formovietickets.com/?id=studioone&rtn=895645",
+    "poster": "https://app.formovietickets.com/schedules/graphics/C8D9E8DBF7E3A535CA309E4F16A4971039BFFCCFA8B8DA2DEE2FBAD47F8BAED1_200_300_85.jpg",
+    "imdb": "https://www.imdb.com/title/tt21357150/",
+    "rating": 6.6
+  },
+  {
+    "title": "JUMANJI: OPEN WORLD",
+    "start": "2027-01-05T21:05:00-08:00",
+    "theater": "Studio One",
+    "url": "https://app.formovietickets.com/?id=studioone&rtn=895645",
+    "poster": "https://app.formovietickets.com/schedules/graphics/92483EA38E89C086F133AFFE97886514E62A79550D12C3A3D3D5B6C5E7E9A2EB_200_300_85.jpg",
+    "imdb": "https://www.imdb.com/title/tt26735127/",
+    "rating": 6.2
+  },
+  {
+    "title": "WERWULF",
+    "start": "2027-01-05T21:20:00-08:00",
+    "theater": "Studio One",
+    "url": "https://app.formovietickets.com/?id=studioone&rtn=895645",
+    "poster": "https://app.formovietickets.com/schedules/graphics/76C62FED21CBA13DCD0C5B3B0731AEC8C2DCBB4BB17F66FD64190247B0495C9D_200_300_85.jpg",
+    "imdb": "https://www.imdb.com/title/tt35514120/",
+    "rating": 7.6
+  },
+  {
     "title": "WERWULF (Digital)",
     "start": "2027-01-05T21:30:00-08:00",
     "theater": "Hollywood Theatre",
@@ -4921,6 +5704,15 @@
     "poster": "https://i0.wp.com/hollywoodtheatre.org/wp-content/uploads/2026/12/werwulfdigital1.jpg?fit=600%2C337&ssl=1",
     "imdb": "https://www.imdb.com/title/tt35514120/",
     "rating": 7.6
+  },
+  {
+    "title": "DUNE PART THREE",
+    "start": "2027-01-05T21:35:00-08:00",
+    "theater": "Studio One",
+    "url": "https://app.formovietickets.com/?id=studioone&rtn=895645",
+    "poster": "https://app.formovietickets.com/schedules/graphics/1BCBCF26DE56025F33B742CBD236F386FF72E51085AC934DFD6A12FE5F45FE24_200_300_85.jpg",
+    "imdb": "https://www.imdb.com/title/tt31378509/",
+    "rating": 7.8
   },
   {
     "title": "AVENGERS: DOOMSDAY",
@@ -4941,6 +5733,15 @@
     "rating": 7.8
   },
   {
+    "title": "Wild Horse Nine",
+    "start": "2027-01-06T11:30:00-08:00",
+    "theater": "Living Room Theaters",
+    "url": "https://pdx.livingroomtheaters.com/movie/wild-horse-nine",
+    "poster": "https://indy-systems.imgix.net/wsf7pzfjcfanco8l29kc2olpv2i5?fit=crop&w=400&h=600&fm=jpeg&auto=format,compress",
+    "imdb": "https://www.imdb.com/title/tt15799564/",
+    "rating": 8.1
+  },
+  {
     "title": "WERWULF",
     "start": "2027-01-06T11:45:00-08:00",
     "theater": "Academy Theater",
@@ -4950,11 +5751,83 @@
     "rating": 7.6
   },
   {
+    "title": "Werwulf",
+    "start": "2027-01-06T11:45:00-08:00",
+    "theater": "Living Room Theaters",
+    "url": "https://pdx.livingroomtheaters.com/movie/werwulf",
+    "poster": "https://indy-systems.imgix.net/wqqn0diq282zvxjowsisbo12tfbw?fit=crop&w=400&h=600&fm=jpeg&auto=format,compress",
+    "imdb": "https://www.imdb.com/title/tt35514120/",
+    "rating": 7.6
+  },
+  {
+    "title": "The Friend's House is Here",
+    "start": "2027-01-06T11:50:00-08:00",
+    "theater": "Living Room Theaters",
+    "url": "https://pdx.livingroomtheaters.com/movie/the-friends-house-is-here",
+    "poster": "https://indy-systems.imgix.net/aeoastqd0oxxbqchsdu327mw8pcb?fit=crop&w=400&h=600&fm=jpeg&auto=format,compress",
+    "imdb": "https://www.imdb.com/title/tt38980819/",
+    "rating": 6.9
+  },
+  {
+    "title": "All of a Sudden",
+    "start": "2027-01-06T12:00:00-08:00",
+    "theater": "Living Room Theaters",
+    "url": "https://pdx.livingroomtheaters.com/movie/all-of-a-sudden",
+    "poster": "https://indy-systems.imgix.net/dkyah4144a7xc5ez16av8tipr77u?fit=crop&w=400&h=600&fm=jpeg&auto=format,compress",
+    "imdb": "https://www.imdb.com/title/tt36834996/",
+    "rating": 7.8
+  },
+  {
+    "title": "Avengers: Doomsday",
+    "start": "2027-01-06T12:00:00-08:00",
+    "theater": "Living Room Theaters",
+    "url": "https://pdx.livingroomtheaters.com/movie/avengers-doomsday",
+    "poster": "https://indy-systems.imgix.net/giczpa8981ad7cw73ekbrviy7n55?fit=crop&w=400&h=600&fm=jpeg&auto=format,compress",
+    "imdb": "https://www.imdb.com/title/tt21357150/",
+    "rating": 6.6
+  },
+  {
     "title": "Dune: Part Three",
     "start": "2027-01-06T12:15:00-08:00",
     "theater": "Living Room Theaters",
     "url": "https://pdx.livingroomtheaters.com/movie/dune-part-three",
     "poster": "https://indy-systems.imgix.net/9hj9px0aken5a9xfy5sy8m5mzcqi?fit=crop&w=400&h=600&fm=jpeg&auto=format,compress",
+    "imdb": "https://www.imdb.com/title/tt31378509/",
+    "rating": 7.8
+  },
+  {
+    "title": "Werwulf",
+    "start": "2027-01-06T13:50:00-08:00",
+    "theater": "Living Room Theaters",
+    "url": "https://pdx.livingroomtheaters.com/movie/werwulf",
+    "poster": "https://indy-systems.imgix.net/wqqn0diq282zvxjowsisbo12tfbw?fit=crop&w=400&h=600&fm=jpeg&auto=format,compress",
+    "imdb": "https://www.imdb.com/title/tt35514120/",
+    "rating": 7.6
+  },
+  {
+    "title": "The Only Living Pickpocket In New York",
+    "start": "2027-01-06T14:00:00-08:00",
+    "theater": "Living Room Theaters",
+    "url": "https://pdx.livingroomtheaters.com/movie/the-only-living-pickpocket-in-new-york",
+    "poster": "https://indy-systems.imgix.net/cc68fqmdn3ao8pqh94wr0zxinbg1?fit=crop&w=400&h=600&fm=jpeg&auto=format,compress",
+    "imdb": "https://www.imdb.com/title/tt36482679/",
+    "rating": 7.0
+  },
+  {
+    "title": "Wild Horse Nine",
+    "start": "2027-01-06T14:10:00-08:00",
+    "theater": "Living Room Theaters",
+    "url": "https://pdx.livingroomtheaters.com/movie/wild-horse-nine",
+    "poster": "https://indy-systems.imgix.net/wsf7pzfjcfanco8l29kc2olpv2i5?fit=crop&w=400&h=600&fm=jpeg&auto=format,compress",
+    "imdb": "https://www.imdb.com/title/tt15799564/",
+    "rating": 8.1
+  },
+  {
+    "title": "DUNE PART THREE",
+    "start": "2027-01-06T14:45:00-08:00",
+    "theater": "Studio One",
+    "url": "https://app.formovietickets.com/?id=studioone&rtn=895645",
+    "poster": "https://app.formovietickets.com/schedules/graphics/1BCBCF26DE56025F33B742CBD236F386FF72E51085AC934DFD6A12FE5F45FE24_200_300_85.jpg",
     "imdb": "https://www.imdb.com/title/tt31378509/",
     "rating": 7.8
   },
@@ -4969,10 +5842,37 @@
   },
   {
     "title": "AVENGERS: DOOMSDAY",
+    "start": "2027-01-06T15:00:00-08:00",
+    "theater": "Studio One",
+    "url": "https://app.formovietickets.com/?id=studioone&rtn=895645",
+    "poster": "https://app.formovietickets.com/schedules/graphics/C8D9E8DBF7E3A535CA309E4F16A4971039BFFCCFA8B8DA2DEE2FBAD47F8BAED1_200_300_85.jpg",
+    "imdb": "https://www.imdb.com/title/tt21357150/",
+    "rating": 6.6
+  },
+  {
+    "title": "JUMANJI: OPEN WORLD",
+    "start": "2027-01-06T15:10:00-08:00",
+    "theater": "Studio One",
+    "url": "https://app.formovietickets.com/?id=studioone&rtn=895645",
+    "poster": "https://app.formovietickets.com/schedules/graphics/92483EA38E89C086F133AFFE97886514E62A79550D12C3A3D3D5B6C5E7E9A2EB_200_300_85.jpg",
+    "imdb": "https://www.imdb.com/title/tt26735127/",
+    "rating": 6.2
+  },
+  {
+    "title": "AVENGERS: DOOMSDAY",
     "start": "2027-01-06T15:15:00-08:00",
     "theater": "Academy Theater",
     "url": "https://app.formovietickets.com/?id=academytheater&rtn=862660",
     "poster": "https://app.formovietickets.com/schedules/graphics/B629D6D56778A97FC1FF36A92F03FAAADA7EB07943F38242EF4BA21697DCC123_200_300_85.jpg",
+    "imdb": "https://www.imdb.com/title/tt21357150/",
+    "rating": 6.6
+  },
+  {
+    "title": "Avengers: Doomsday",
+    "start": "2027-01-06T15:15:00-08:00",
+    "theater": "Living Room Theaters",
+    "url": "https://pdx.livingroomtheaters.com/movie/avengers-doomsday",
+    "poster": "https://indy-systems.imgix.net/giczpa8981ad7cw73ekbrviy7n55?fit=crop&w=400&h=600&fm=jpeg&auto=format,compress",
     "imdb": "https://www.imdb.com/title/tt21357150/",
     "rating": 6.6
   },
@@ -4993,6 +5893,15 @@
     "poster": "https://m.media-amazon.com/images/M/MV5BNDZmOTRkMTgtYzUwOC00NDlhLWJkNmUtOTk5ZjJhYWZlNmFjXkEyXkFqcGc@._V1_QL75_UX190_.jpg",
     "imdb": "https://www.imdb.com/title/tt34718200/",
     "rating": 7.8
+  },
+  {
+    "title": "WERWULF",
+    "start": "2027-01-06T15:20:00-08:00",
+    "theater": "Studio One",
+    "url": "https://app.formovietickets.com/?id=studioone&rtn=895645",
+    "poster": "https://app.formovietickets.com/schedules/graphics/76C62FED21CBA13DCD0C5B3B0731AEC8C2DCBB4BB17F66FD64190247B0495C9D_200_300_85.jpg",
+    "imdb": "https://www.imdb.com/title/tt35514120/",
+    "rating": 7.6
   },
   {
     "title": "DUNE: PART THREE",
@@ -5049,6 +5958,15 @@
     "rating": null
   },
   {
+    "title": "All of a Sudden",
+    "start": "2027-01-06T15:45:00-08:00",
+    "theater": "Living Room Theaters",
+    "url": "https://pdx.livingroomtheaters.com/movie/all-of-a-sudden",
+    "poster": "https://indy-systems.imgix.net/dkyah4144a7xc5ez16av8tipr77u?fit=crop&w=400&h=600&fm=jpeg&auto=format,compress",
+    "imdb": "https://www.imdb.com/title/tt36834996/",
+    "rating": 7.8
+  },
+  {
     "title": "Dune: Part Three",
     "start": "2027-01-06T15:45:00-08:00",
     "theater": "St. Johns Cinema",
@@ -5076,6 +5994,33 @@
     "rating": 7.8
   },
   {
+    "title": "The Friend's House is Here",
+    "start": "2027-01-06T16:00:00-08:00",
+    "theater": "Living Room Theaters",
+    "url": "https://pdx.livingroomtheaters.com/movie/the-friends-house-is-here",
+    "poster": "https://indy-systems.imgix.net/aeoastqd0oxxbqchsdu327mw8pcb?fit=crop&w=400&h=600&fm=jpeg&auto=format,compress",
+    "imdb": "https://www.imdb.com/title/tt38980819/",
+    "rating": 6.9
+  },
+  {
+    "title": "Werwulf",
+    "start": "2027-01-06T16:20:00-08:00",
+    "theater": "Living Room Theaters",
+    "url": "https://pdx.livingroomtheaters.com/movie/werwulf",
+    "poster": "https://indy-systems.imgix.net/wqqn0diq282zvxjowsisbo12tfbw?fit=crop&w=400&h=600&fm=jpeg&auto=format,compress",
+    "imdb": "https://www.imdb.com/title/tt35514120/",
+    "rating": 7.6
+  },
+  {
+    "title": "Wildwood",
+    "start": "2027-01-06T16:35:00-08:00",
+    "theater": "Living Room Theaters",
+    "url": "https://pdx.livingroomtheaters.com/movie/wildwood",
+    "poster": "https://indy-systems.imgix.net/nn9pf8dq1oivvs27l4mwcf21ei9a?fit=crop&w=400&h=600&fm=jpeg&auto=format,compress",
+    "imdb": "https://www.imdb.com/title/tt2056785/",
+    "rating": 8.3
+  },
+  {
     "title": "Is God Is",
     "start": "2027-01-06T16:40:00-08:00",
     "theater": "Cinemagic",
@@ -5094,6 +6039,15 @@
     "rating": 7.6
   },
   {
+    "title": "DUNE PART THREE",
+    "start": "2027-01-06T17:30:00-08:00",
+    "theater": "Studio One",
+    "url": "https://app.formovietickets.com/?id=studioone&rtn=895645",
+    "poster": "https://app.formovietickets.com/schedules/graphics/1BCBCF26DE56025F33B742CBD236F386FF72E51085AC934DFD6A12FE5F45FE24_200_300_85.jpg",
+    "imdb": "https://www.imdb.com/title/tt31378509/",
+    "rating": 7.8
+  },
+  {
     "title": "THE DEBUT",
     "start": "2027-01-06T18:00:00-08:00",
     "theater": "Hollywood Theatre",
@@ -5103,6 +6057,33 @@
     "rating": 7.8
   },
   {
+    "title": "AVENGERS: DOOMSDAY",
+    "start": "2027-01-06T18:00:00-08:00",
+    "theater": "Studio One",
+    "url": "https://app.formovietickets.com/?id=studioone&rtn=895645",
+    "poster": "https://app.formovietickets.com/schedules/graphics/C8D9E8DBF7E3A535CA309E4F16A4971039BFFCCFA8B8DA2DEE2FBAD47F8BAED1_200_300_85.jpg",
+    "imdb": "https://www.imdb.com/title/tt21357150/",
+    "rating": 6.6
+  },
+  {
+    "title": "All of a Sudden",
+    "start": "2027-01-06T18:10:00-08:00",
+    "theater": "Living Room Theaters",
+    "url": "https://pdx.livingroomtheaters.com/movie/all-of-a-sudden",
+    "poster": "https://indy-systems.imgix.net/dkyah4144a7xc5ez16av8tipr77u?fit=crop&w=400&h=600&fm=jpeg&auto=format,compress",
+    "imdb": "https://www.imdb.com/title/tt36834996/",
+    "rating": 7.8
+  },
+  {
+    "title": "JUMANJI: OPEN WORLD",
+    "start": "2027-01-06T18:10:00-08:00",
+    "theater": "Studio One",
+    "url": "https://app.formovietickets.com/?id=studioone&rtn=895645",
+    "poster": "https://app.formovietickets.com/schedules/graphics/92483EA38E89C086F133AFFE97886514E62A79550D12C3A3D3D5B6C5E7E9A2EB_200_300_85.jpg",
+    "imdb": "https://www.imdb.com/title/tt26735127/",
+    "rating": 6.2
+  },
+  {
     "title": "DUNE PART 3 OC",
     "start": "2027-01-06T18:15:00-08:00",
     "theater": "Laurelhurst Theater",
@@ -5110,6 +6091,24 @@
     "poster": null,
     "imdb": null,
     "rating": null
+  },
+  {
+    "title": "Avengers: Doomsday",
+    "start": "2027-01-06T18:25:00-08:00",
+    "theater": "Living Room Theaters",
+    "url": "https://pdx.livingroomtheaters.com/movie/avengers-doomsday",
+    "poster": "https://indy-systems.imgix.net/giczpa8981ad7cw73ekbrviy7n55?fit=crop&w=400&h=600&fm=jpeg&auto=format,compress",
+    "imdb": "https://www.imdb.com/title/tt21357150/",
+    "rating": 6.6
+  },
+  {
+    "title": "WERWULF",
+    "start": "2027-01-06T18:25:00-08:00",
+    "theater": "Studio One",
+    "url": "https://app.formovietickets.com/?id=studioone&rtn=895645",
+    "poster": "https://app.formovietickets.com/schedules/graphics/76C62FED21CBA13DCD0C5B3B0731AEC8C2DCBB4BB17F66FD64190247B0495C9D_200_300_85.jpg",
+    "imdb": "https://www.imdb.com/title/tt35514120/",
+    "rating": 7.6
   },
   {
     "title": "WERWULF (Digital)",
@@ -5137,6 +6136,15 @@
     "poster": null,
     "imdb": null,
     "rating": null
+  },
+  {
+    "title": "DUNE PART THREE",
+    "start": "2027-01-06T18:40:00-08:00",
+    "theater": "Studio One",
+    "url": "https://app.formovietickets.com/?id=studioone&rtn=895645",
+    "poster": "https://app.formovietickets.com/schedules/graphics/1BCBCF26DE56025F33B742CBD236F386FF72E51085AC934DFD6A12FE5F45FE24_200_300_85.jpg",
+    "imdb": "https://www.imdb.com/title/tt31378509/",
+    "rating": 7.8
   },
   {
     "title": "AVENGERS: DOOMSDAY",
@@ -5220,6 +6228,15 @@
     "rating": null
   },
   {
+    "title": "Werwulf",
+    "start": "2027-01-06T19:00:00-08:00",
+    "theater": "Living Room Theaters",
+    "url": "https://pdx.livingroomtheaters.com/movie/werwulf",
+    "poster": "https://indy-systems.imgix.net/wqqn0diq282zvxjowsisbo12tfbw?fit=crop&w=400&h=600&fm=jpeg&auto=format,compress",
+    "imdb": "https://www.imdb.com/title/tt35514120/",
+    "rating": 7.6
+  },
+  {
     "title": "WERWULF",
     "start": "2027-01-06T19:15:00-08:00",
     "theater": "Academy Theater",
@@ -5236,6 +6253,15 @@
     "poster": "https://img.vwassets.com/cinema21.com/vertical_0c68180d-3b2a-4921-9977-58921a09174d.jpg",
     "imdb": "https://www.imdb.com/title/tt35514120/",
     "rating": 7.6
+  },
+  {
+    "title": "Wild Horse Nine",
+    "start": "2027-01-06T19:15:00-08:00",
+    "theater": "Living Room Theaters",
+    "url": "https://pdx.livingroomtheaters.com/movie/wild-horse-nine",
+    "poster": "https://indy-systems.imgix.net/wsf7pzfjcfanco8l29kc2olpv2i5?fit=crop&w=400&h=600&fm=jpeg&auto=format,compress",
+    "imdb": "https://www.imdb.com/title/tt15799564/",
+    "rating": 8.1
   },
   {
     "title": "Avengers: Doomsday",
@@ -5265,6 +6291,15 @@
     "rating": 7.6
   },
   {
+    "title": "The Friend's House is Here",
+    "start": "2027-01-06T19:30:00-08:00",
+    "theater": "Living Room Theaters",
+    "url": "https://pdx.livingroomtheaters.com/movie/the-friends-house-is-here",
+    "poster": "https://indy-systems.imgix.net/aeoastqd0oxxbqchsdu327mw8pcb?fit=crop&w=400&h=600&fm=jpeg&auto=format,compress",
+    "imdb": "https://www.imdb.com/title/tt38980819/",
+    "rating": 6.9
+  },
+  {
     "title": "Dune: Part Three",
     "start": "2027-01-06T19:45:00-08:00",
     "theater": "St. Johns Cinema",
@@ -5272,6 +6307,15 @@
     "poster": "https://ticketing.useast.veezi.com/Media/Poster?siteToken=wa27tvhkay8eqf8wswr30vk6xg&code=0000001656&isHighRes=true",
     "imdb": "https://www.imdb.com/title/tt31378509/",
     "rating": 7.8
+  },
+  {
+    "title": "WERWULF",
+    "start": "2027-01-06T20:20:00-08:00",
+    "theater": "Studio One",
+    "url": "https://app.formovietickets.com/?id=studioone&rtn=895645",
+    "poster": "https://app.formovietickets.com/schedules/graphics/76C62FED21CBA13DCD0C5B3B0731AEC8C2DCBB4BB17F66FD64190247B0495C9D_200_300_85.jpg",
+    "imdb": "https://www.imdb.com/title/tt35514120/",
+    "rating": 7.6
   },
   {
     "title": "DUNE: PART 3 (Digital)",
@@ -5283,6 +6327,33 @@
     "rating": null
   },
   {
+    "title": "AVENGERS: DOOMSDAY",
+    "start": "2027-01-06T20:45:00-08:00",
+    "theater": "Studio One",
+    "url": "https://app.formovietickets.com/?id=studioone&rtn=895645",
+    "poster": "https://app.formovietickets.com/schedules/graphics/C8D9E8DBF7E3A535CA309E4F16A4971039BFFCCFA8B8DA2DEE2FBAD47F8BAED1_200_300_85.jpg",
+    "imdb": "https://www.imdb.com/title/tt21357150/",
+    "rating": 6.6
+  },
+  {
+    "title": "JUMANJI: OPEN WORLD",
+    "start": "2027-01-06T21:05:00-08:00",
+    "theater": "Studio One",
+    "url": "https://app.formovietickets.com/?id=studioone&rtn=895645",
+    "poster": "https://app.formovietickets.com/schedules/graphics/92483EA38E89C086F133AFFE97886514E62A79550D12C3A3D3D5B6C5E7E9A2EB_200_300_85.jpg",
+    "imdb": "https://www.imdb.com/title/tt26735127/",
+    "rating": 6.2
+  },
+  {
+    "title": "WERWULF",
+    "start": "2027-01-06T21:20:00-08:00",
+    "theater": "Studio One",
+    "url": "https://app.formovietickets.com/?id=studioone&rtn=895645",
+    "poster": "https://app.formovietickets.com/schedules/graphics/76C62FED21CBA13DCD0C5B3B0731AEC8C2DCBB4BB17F66FD64190247B0495C9D_200_300_85.jpg",
+    "imdb": "https://www.imdb.com/title/tt35514120/",
+    "rating": 7.6
+  },
+  {
     "title": "WERWULF (Digital)",
     "start": "2027-01-06T21:30:00-08:00",
     "theater": "Hollywood Theatre",
@@ -5290,6 +6361,15 @@
     "poster": "https://i0.wp.com/hollywoodtheatre.org/wp-content/uploads/2026/12/werwulfdigital1.jpg?fit=600%2C337&ssl=1",
     "imdb": "https://www.imdb.com/title/tt35514120/",
     "rating": 7.6
+  },
+  {
+    "title": "DUNE PART THREE",
+    "start": "2027-01-06T21:35:00-08:00",
+    "theater": "Studio One",
+    "url": "https://app.formovietickets.com/?id=studioone&rtn=895645",
+    "poster": "https://app.formovietickets.com/schedules/graphics/1BCBCF26DE56025F33B742CBD236F386FF72E51085AC934DFD6A12FE5F45FE24_200_300_85.jpg",
+    "imdb": "https://www.imdb.com/title/tt31378509/",
+    "rating": 7.8
   },
   {
     "title": "AVENGERS: DOOMSDAY",
@@ -5310,6 +6390,15 @@
     "rating": 7.8
   },
   {
+    "title": "Wild Horse Nine",
+    "start": "2027-01-07T11:30:00-08:00",
+    "theater": "Living Room Theaters",
+    "url": "https://pdx.livingroomtheaters.com/movie/wild-horse-nine",
+    "poster": "https://indy-systems.imgix.net/wsf7pzfjcfanco8l29kc2olpv2i5?fit=crop&w=400&h=600&fm=jpeg&auto=format,compress",
+    "imdb": "https://www.imdb.com/title/tt15799564/",
+    "rating": 8.1
+  },
+  {
     "title": "WERWULF",
     "start": "2027-01-07T11:45:00-08:00",
     "theater": "Academy Theater",
@@ -5317,6 +6406,42 @@
     "poster": "https://app.formovietickets.com/schedules/graphics/F69866D03AD3227F2CCDC26197494A94DA0CC76EF16DAB6A201AB374643E3797_200_300_85.jpg",
     "imdb": "https://www.imdb.com/title/tt35514120/",
     "rating": 7.6
+  },
+  {
+    "title": "Werwulf",
+    "start": "2027-01-07T11:45:00-08:00",
+    "theater": "Living Room Theaters",
+    "url": "https://pdx.livingroomtheaters.com/movie/werwulf",
+    "poster": "https://indy-systems.imgix.net/wqqn0diq282zvxjowsisbo12tfbw?fit=crop&w=400&h=600&fm=jpeg&auto=format,compress",
+    "imdb": "https://www.imdb.com/title/tt35514120/",
+    "rating": 7.6
+  },
+  {
+    "title": "The Friend's House is Here",
+    "start": "2027-01-07T11:50:00-08:00",
+    "theater": "Living Room Theaters",
+    "url": "https://pdx.livingroomtheaters.com/movie/the-friends-house-is-here",
+    "poster": "https://indy-systems.imgix.net/aeoastqd0oxxbqchsdu327mw8pcb?fit=crop&w=400&h=600&fm=jpeg&auto=format,compress",
+    "imdb": "https://www.imdb.com/title/tt38980819/",
+    "rating": 6.9
+  },
+  {
+    "title": "All of a Sudden",
+    "start": "2027-01-07T12:00:00-08:00",
+    "theater": "Living Room Theaters",
+    "url": "https://pdx.livingroomtheaters.com/movie/all-of-a-sudden",
+    "poster": "https://indy-systems.imgix.net/dkyah4144a7xc5ez16av8tipr77u?fit=crop&w=400&h=600&fm=jpeg&auto=format,compress",
+    "imdb": "https://www.imdb.com/title/tt36834996/",
+    "rating": 7.8
+  },
+  {
+    "title": "Avengers: Doomsday",
+    "start": "2027-01-07T12:00:00-08:00",
+    "theater": "Living Room Theaters",
+    "url": "https://pdx.livingroomtheaters.com/movie/avengers-doomsday",
+    "poster": "https://indy-systems.imgix.net/giczpa8981ad7cw73ekbrviy7n55?fit=crop&w=400&h=600&fm=jpeg&auto=format,compress",
+    "imdb": "https://www.imdb.com/title/tt21357150/",
+    "rating": 6.6
   },
   {
     "title": "Dune: Part Three",
@@ -5328,6 +6453,33 @@
     "rating": 7.8
   },
   {
+    "title": "Werwulf",
+    "start": "2027-01-07T13:50:00-08:00",
+    "theater": "Living Room Theaters",
+    "url": "https://pdx.livingroomtheaters.com/movie/werwulf",
+    "poster": "https://indy-systems.imgix.net/wqqn0diq282zvxjowsisbo12tfbw?fit=crop&w=400&h=600&fm=jpeg&auto=format,compress",
+    "imdb": "https://www.imdb.com/title/tt35514120/",
+    "rating": 7.6
+  },
+  {
+    "title": "The Only Living Pickpocket In New York",
+    "start": "2027-01-07T14:00:00-08:00",
+    "theater": "Living Room Theaters",
+    "url": "https://pdx.livingroomtheaters.com/movie/the-only-living-pickpocket-in-new-york",
+    "poster": "https://indy-systems.imgix.net/cc68fqmdn3ao8pqh94wr0zxinbg1?fit=crop&w=400&h=600&fm=jpeg&auto=format,compress",
+    "imdb": "https://www.imdb.com/title/tt36482679/",
+    "rating": 7.0
+  },
+  {
+    "title": "Wild Horse Nine",
+    "start": "2027-01-07T14:10:00-08:00",
+    "theater": "Living Room Theaters",
+    "url": "https://pdx.livingroomtheaters.com/movie/wild-horse-nine",
+    "poster": "https://indy-systems.imgix.net/wsf7pzfjcfanco8l29kc2olpv2i5?fit=crop&w=400&h=600&fm=jpeg&auto=format,compress",
+    "imdb": "https://www.imdb.com/title/tt15799564/",
+    "rating": 8.1
+  },
+  {
     "title": "AVENGERS: DOOMSDAY",
     "start": "2027-01-07T14:45:00-08:00",
     "theater": "Academy Theater",
@@ -5335,6 +6487,15 @@
     "poster": "https://app.formovietickets.com/schedules/graphics/B629D6D56778A97FC1FF36A92F03FAAADA7EB07943F38242EF4BA21697DCC123_200_300_85.jpg",
     "imdb": "https://www.imdb.com/title/tt21357150/",
     "rating": 6.6
+  },
+  {
+    "title": "DUNE PART THREE",
+    "start": "2027-01-07T14:45:00-08:00",
+    "theater": "Studio One",
+    "url": "https://app.formovietickets.com/?id=studioone&rtn=895645",
+    "poster": "https://app.formovietickets.com/schedules/graphics/1BCBCF26DE56025F33B742CBD236F386FF72E51085AC934DFD6A12FE5F45FE24_200_300_85.jpg",
+    "imdb": "https://www.imdb.com/title/tt31378509/",
+    "rating": 7.8
   },
   {
     "title": "DUNE: PART THREE",
@@ -5346,11 +6507,65 @@
     "rating": 7.8
   },
   {
+    "title": "DUNE PART 3",
+    "start": "2027-01-07T15:00:00-08:00",
+    "theater": "Laurelhurst Theater",
+    "url": "https://app.formovietickets.com/?id=laurelhurst&rtn=3677",
+    "poster": null,
+    "imdb": null,
+    "rating": null
+  },
+  {
+    "title": "AVENGERS: DOOMSDAY",
+    "start": "2027-01-07T15:00:00-08:00",
+    "theater": "Studio One",
+    "url": "https://app.formovietickets.com/?id=studioone&rtn=895645",
+    "poster": "https://app.formovietickets.com/schedules/graphics/C8D9E8DBF7E3A535CA309E4F16A4971039BFFCCFA8B8DA2DEE2FBAD47F8BAED1_200_300_85.jpg",
+    "imdb": "https://www.imdb.com/title/tt21357150/",
+    "rating": 6.6
+  },
+  {
+    "title": "JUMANJI: OPEN WORLD",
+    "start": "2027-01-07T15:10:00-08:00",
+    "theater": "Studio One",
+    "url": "https://app.formovietickets.com/?id=studioone&rtn=895645",
+    "poster": "https://app.formovietickets.com/schedules/graphics/92483EA38E89C086F133AFFE97886514E62A79550D12C3A3D3D5B6C5E7E9A2EB_200_300_85.jpg",
+    "imdb": "https://www.imdb.com/title/tt26735127/",
+    "rating": 6.2
+  },
+  {
     "title": "WERWULF",
     "start": "2027-01-07T15:15:00-08:00",
     "theater": "Academy Theater",
     "url": "https://app.formovietickets.com/?id=academytheater&rtn=862660",
     "poster": "https://app.formovietickets.com/schedules/graphics/F69866D03AD3227F2CCDC26197494A94DA0CC76EF16DAB6A201AB374643E3797_200_300_85.jpg",
+    "imdb": "https://www.imdb.com/title/tt35514120/",
+    "rating": 7.6
+  },
+  {
+    "title": "ARTIFICIAL",
+    "start": "2027-01-07T15:15:00-08:00",
+    "theater": "Laurelhurst Theater",
+    "url": "https://app.formovietickets.com/?id=laurelhurst&rtn=3677",
+    "poster": "https://app.formovietickets.com/schedules/graphics/5ED2A34BBDCCD70E3AF90D3E70788AF3096FC065364F466C93EF4CABBD8BB387_200_300_85.jpg",
+    "imdb": "https://www.imdb.com/title/tt37171180/",
+    "rating": 7.3
+  },
+  {
+    "title": "Avengers: Doomsday",
+    "start": "2027-01-07T15:15:00-08:00",
+    "theater": "Living Room Theaters",
+    "url": "https://pdx.livingroomtheaters.com/movie/avengers-doomsday",
+    "poster": "https://indy-systems.imgix.net/giczpa8981ad7cw73ekbrviy7n55?fit=crop&w=400&h=600&fm=jpeg&auto=format,compress",
+    "imdb": "https://www.imdb.com/title/tt21357150/",
+    "rating": 6.6
+  },
+  {
+    "title": "WERWULF",
+    "start": "2027-01-07T15:20:00-08:00",
+    "theater": "Studio One",
+    "url": "https://app.formovietickets.com/?id=studioone&rtn=895645",
+    "poster": "https://app.formovietickets.com/schedules/graphics/76C62FED21CBA13DCD0C5B3B0731AEC8C2DCBB4BB17F66FD64190247B0495C9D_200_300_85.jpg",
     "imdb": "https://www.imdb.com/title/tt35514120/",
     "rating": 7.6
   },
@@ -5382,6 +6597,24 @@
     "rating": 7.3
   },
   {
+    "title": "WERWULF",
+    "start": "2027-01-07T15:45:00-08:00",
+    "theater": "Laurelhurst Theater",
+    "url": "https://app.formovietickets.com/?id=laurelhurst&rtn=3677",
+    "poster": "https://app.formovietickets.com/schedules/graphics/F69866D03AD3227F2CCDC26197494A94DA0CC76EF16DAB6A201AB374643E3797_200_300_85.jpg",
+    "imdb": "https://www.imdb.com/title/tt35514120/",
+    "rating": 7.6
+  },
+  {
+    "title": "All of a Sudden",
+    "start": "2027-01-07T15:45:00-08:00",
+    "theater": "Living Room Theaters",
+    "url": "https://pdx.livingroomtheaters.com/movie/all-of-a-sudden",
+    "poster": "https://indy-systems.imgix.net/dkyah4144a7xc5ez16av8tipr77u?fit=crop&w=400&h=600&fm=jpeg&auto=format,compress",
+    "imdb": "https://www.imdb.com/title/tt36834996/",
+    "rating": 7.8
+  },
+  {
     "title": "Werwulf",
     "start": "2027-01-07T16:00:00-08:00",
     "theater": "Cinema 21",
@@ -5400,6 +6633,15 @@
     "rating": null
   },
   {
+    "title": "THE DEBUT",
+    "start": "2027-01-07T16:00:00-08:00",
+    "theater": "Laurelhurst Theater",
+    "url": "https://app.formovietickets.com/?id=laurelhurst&rtn=3677",
+    "poster": "https://app.formovietickets.com/schedules/graphics/86334F7A0C6EFD8E60B08359BB7210A490C822198CFC1109A588712F591FD6CB_200_300_85.jpg",
+    "imdb": "https://www.imdb.com/title/tt34718200/",
+    "rating": 7.8
+  },
+  {
     "title": "The Debut",
     "start": "2027-01-07T16:15:00-08:00",
     "theater": "Cinema 21",
@@ -5407,6 +6649,15 @@
     "poster": "https://img.vwassets.com/cinema21.com/vertical_318a2cc2-20f0-4d73-b608-ed000f74fc59.jpg",
     "imdb": "https://www.imdb.com/title/tt34718200/",
     "rating": 7.8
+  },
+  {
+    "title": "Werwulf",
+    "start": "2027-01-07T16:20:00-08:00",
+    "theater": "Living Room Theaters",
+    "url": "https://pdx.livingroomtheaters.com/movie/werwulf",
+    "poster": "https://indy-systems.imgix.net/wqqn0diq282zvxjowsisbo12tfbw?fit=crop&w=400&h=600&fm=jpeg&auto=format,compress",
+    "imdb": "https://www.imdb.com/title/tt35514120/",
+    "rating": 7.6
   },
   {
     "title": "Obsession",
@@ -5418,6 +6669,15 @@
     "rating": 7.8
   },
   {
+    "title": "Wildwood",
+    "start": "2027-01-07T16:35:00-08:00",
+    "theater": "Living Room Theaters",
+    "url": "https://pdx.livingroomtheaters.com/movie/wildwood",
+    "poster": "https://indy-systems.imgix.net/nn9pf8dq1oivvs27l4mwcf21ei9a?fit=crop&w=400&h=600&fm=jpeg&auto=format,compress",
+    "imdb": "https://www.imdb.com/title/tt2056785/",
+    "rating": 8.3
+  },
+  {
     "title": "WERWULF",
     "start": "2027-01-07T16:50:00-08:00",
     "theater": "Kiggins Theatre",
@@ -5425,6 +6685,15 @@
     "poster": "https://indy-systems.imgix.net/emht4syqnpau8b81ovcyybodyvsx?fit=crop&w=400&h=600&fm=jpeg&auto=format,compress",
     "imdb": "https://www.imdb.com/title/tt35514120/",
     "rating": 7.6
+  },
+  {
+    "title": "DUNE PART THREE",
+    "start": "2027-01-07T17:30:00-08:00",
+    "theater": "Studio One",
+    "url": "https://app.formovietickets.com/?id=studioone&rtn=895645",
+    "poster": "https://app.formovietickets.com/schedules/graphics/1BCBCF26DE56025F33B742CBD236F386FF72E51085AC934DFD6A12FE5F45FE24_200_300_85.jpg",
+    "imdb": "https://www.imdb.com/title/tt31378509/",
+    "rating": 7.8
   },
   {
     "title": "THE DEBUT",
@@ -5437,12 +6706,57 @@
   },
   {
     "title": "AVENGERS: DOOMSDAY",
+    "start": "2027-01-07T18:00:00-08:00",
+    "theater": "Studio One",
+    "url": "https://app.formovietickets.com/?id=studioone&rtn=895645",
+    "poster": "https://app.formovietickets.com/schedules/graphics/C8D9E8DBF7E3A535CA309E4F16A4971039BFFCCFA8B8DA2DEE2FBAD47F8BAED1_200_300_85.jpg",
+    "imdb": "https://www.imdb.com/title/tt21357150/",
+    "rating": 6.6
+  },
+  {
+    "title": "JUMANJI: OPEN WORLD",
+    "start": "2027-01-07T18:10:00-08:00",
+    "theater": "Studio One",
+    "url": "https://app.formovietickets.com/?id=studioone&rtn=895645",
+    "poster": "https://app.formovietickets.com/schedules/graphics/92483EA38E89C086F133AFFE97886514E62A79550D12C3A3D3D5B6C5E7E9A2EB_200_300_85.jpg",
+    "imdb": "https://www.imdb.com/title/tt26735127/",
+    "rating": 6.2
+  },
+  {
+    "title": "AVENGERS: DOOMSDAY",
     "start": "2027-01-07T18:15:00-08:00",
     "theater": "Academy Theater",
     "url": "https://app.formovietickets.com/?id=academytheater&rtn=862660",
     "poster": "https://app.formovietickets.com/schedules/graphics/B629D6D56778A97FC1FF36A92F03FAAADA7EB07943F38242EF4BA21697DCC123_200_300_85.jpg",
     "imdb": "https://www.imdb.com/title/tt21357150/",
     "rating": 6.6
+  },
+  {
+    "title": "DUNE PART 3",
+    "start": "2027-01-07T18:15:00-08:00",
+    "theater": "Laurelhurst Theater",
+    "url": "https://app.formovietickets.com/?id=laurelhurst&rtn=3677",
+    "poster": null,
+    "imdb": null,
+    "rating": null
+  },
+  {
+    "title": "Avengers: Doomsday",
+    "start": "2027-01-07T18:25:00-08:00",
+    "theater": "Living Room Theaters",
+    "url": "https://pdx.livingroomtheaters.com/movie/avengers-doomsday",
+    "poster": "https://indy-systems.imgix.net/giczpa8981ad7cw73ekbrviy7n55?fit=crop&w=400&h=600&fm=jpeg&auto=format,compress",
+    "imdb": "https://www.imdb.com/title/tt21357150/",
+    "rating": 6.6
+  },
+  {
+    "title": "WERWULF",
+    "start": "2027-01-07T18:25:00-08:00",
+    "theater": "Studio One",
+    "url": "https://app.formovietickets.com/?id=studioone&rtn=895645",
+    "poster": "https://app.formovietickets.com/schedules/graphics/76C62FED21CBA13DCD0C5B3B0731AEC8C2DCBB4BB17F66FD64190247B0495C9D_200_300_85.jpg",
+    "imdb": "https://www.imdb.com/title/tt35514120/",
+    "rating": 7.6
   },
   {
     "title": "DUNE: PART THREE",
@@ -5472,6 +6786,15 @@
     "rating": null
   },
   {
+    "title": "ARTIFICIAL",
+    "start": "2027-01-07T18:30:00-08:00",
+    "theater": "Laurelhurst Theater",
+    "url": "https://app.formovietickets.com/?id=laurelhurst&rtn=3677",
+    "poster": "https://app.formovietickets.com/schedules/graphics/5ED2A34BBDCCD70E3AF90D3E70788AF3096FC065364F466C93EF4CABBD8BB387_200_300_85.jpg",
+    "imdb": "https://www.imdb.com/title/tt37171180/",
+    "rating": 7.3
+  },
+  {
     "title": "WERWULF",
     "start": "2027-01-07T18:45:00-08:00",
     "theater": "Academy Theater",
@@ -5488,6 +6811,15 @@
     "poster": "https://img.vwassets.com/cinema21.com/vertical_318a2cc2-20f0-4d73-b608-ed000f74fc59.jpg",
     "imdb": "https://www.imdb.com/title/tt34718200/",
     "rating": 7.8
+  },
+  {
+    "title": "WERWULF",
+    "start": "2027-01-07T18:45:00-08:00",
+    "theater": "Laurelhurst Theater",
+    "url": "https://app.formovietickets.com/?id=laurelhurst&rtn=3677",
+    "poster": "https://app.formovietickets.com/schedules/graphics/F69866D03AD3227F2CCDC26197494A94DA0CC76EF16DAB6A201AB374643E3797_200_300_85.jpg",
+    "imdb": "https://www.imdb.com/title/tt35514120/",
+    "rating": 7.6
   },
   {
     "title": "Dune: Part Three",
@@ -5526,6 +6858,24 @@
     "rating": 7.6
   },
   {
+    "title": "THE DEBUT",
+    "start": "2027-01-07T19:00:00-08:00",
+    "theater": "Laurelhurst Theater",
+    "url": "https://app.formovietickets.com/?id=laurelhurst&rtn=3677",
+    "poster": "https://app.formovietickets.com/schedules/graphics/86334F7A0C6EFD8E60B08359BB7210A490C822198CFC1109A588712F591FD6CB_200_300_85.jpg",
+    "imdb": "https://www.imdb.com/title/tt34718200/",
+    "rating": 7.8
+  },
+  {
+    "title": "Werwulf",
+    "start": "2027-01-07T19:00:00-08:00",
+    "theater": "Living Room Theaters",
+    "url": "https://pdx.livingroomtheaters.com/movie/werwulf",
+    "poster": "https://indy-systems.imgix.net/wqqn0diq282zvxjowsisbo12tfbw?fit=crop&w=400&h=600&fm=jpeg&auto=format,compress",
+    "imdb": "https://www.imdb.com/title/tt35514120/",
+    "rating": 7.6
+  },
+  {
     "title": "Artificial",
     "start": "2027-01-07T19:00:00-08:00",
     "theater": "Living Room Theaters",
@@ -5535,6 +6885,15 @@
     "rating": 7.3
   },
   {
+    "title": "DUNE PART THREE",
+    "start": "2027-01-07T19:00:00-08:00",
+    "theater": "Studio One",
+    "url": "https://app.formovietickets.com/?id=studioone&rtn=895645",
+    "poster": "https://app.formovietickets.com/schedules/graphics/1BCBCF26DE56025F33B742CBD236F386FF72E51085AC934DFD6A12FE5F45FE24_200_300_85.jpg",
+    "imdb": "https://www.imdb.com/title/tt31378509/",
+    "rating": 7.8
+  },
+  {
     "title": "Werwulf",
     "start": "2027-01-07T19:15:00-08:00",
     "theater": "Cinema 21",
@@ -5542,6 +6901,15 @@
     "poster": "https://img.vwassets.com/cinema21.com/vertical_0c68180d-3b2a-4921-9977-58921a09174d.jpg",
     "imdb": "https://www.imdb.com/title/tt35514120/",
     "rating": 7.6
+  },
+  {
+    "title": "Wild Horse Nine",
+    "start": "2027-01-07T19:15:00-08:00",
+    "theater": "Living Room Theaters",
+    "url": "https://pdx.livingroomtheaters.com/movie/wild-horse-nine",
+    "poster": "https://indy-systems.imgix.net/wsf7pzfjcfanco8l29kc2olpv2i5?fit=crop&w=400&h=600&fm=jpeg&auto=format,compress",
+    "imdb": "https://www.imdb.com/title/tt15799564/",
+    "rating": 8.1
   },
   {
     "title": "NO PICNIC",
@@ -5562,6 +6930,24 @@
     "rating": 7.6
   },
   {
+    "title": "The Friend's House is Here",
+    "start": "2027-01-07T19:30:00-08:00",
+    "theater": "Living Room Theaters",
+    "url": "https://pdx.livingroomtheaters.com/movie/the-friends-house-is-here",
+    "poster": "https://indy-systems.imgix.net/aeoastqd0oxxbqchsdu327mw8pcb?fit=crop&w=400&h=600&fm=jpeg&auto=format,compress",
+    "imdb": "https://www.imdb.com/title/tt38980819/",
+    "rating": 6.9
+  },
+  {
+    "title": "WERWULF",
+    "start": "2027-01-07T20:20:00-08:00",
+    "theater": "Studio One",
+    "url": "https://app.formovietickets.com/?id=studioone&rtn=895645",
+    "poster": "https://app.formovietickets.com/schedules/graphics/76C62FED21CBA13DCD0C5B3B0731AEC8C2DCBB4BB17F66FD64190247B0495C9D_200_300_85.jpg",
+    "imdb": "https://www.imdb.com/title/tt35514120/",
+    "rating": 7.6
+  },
+  {
     "title": "DUNE: PART 3 (Digital)",
     "start": "2027-01-07T20:45:00-08:00",
     "theater": "Hollywood Theatre",
@@ -5572,12 +6958,39 @@
   },
   {
     "title": "AVENGERS: DOOMSDAY",
+    "start": "2027-01-07T20:45:00-08:00",
+    "theater": "Studio One",
+    "url": "https://app.formovietickets.com/?id=studioone&rtn=895645",
+    "poster": "https://app.formovietickets.com/schedules/graphics/C8D9E8DBF7E3A535CA309E4F16A4971039BFFCCFA8B8DA2DEE2FBAD47F8BAED1_200_300_85.jpg",
+    "imdb": "https://www.imdb.com/title/tt21357150/",
+    "rating": 6.6
+  },
+  {
+    "title": "JUMANJI: OPEN WORLD",
+    "start": "2027-01-07T21:05:00-08:00",
+    "theater": "Studio One",
+    "url": "https://app.formovietickets.com/?id=studioone&rtn=895645",
+    "poster": "https://app.formovietickets.com/schedules/graphics/92483EA38E89C086F133AFFE97886514E62A79550D12C3A3D3D5B6C5E7E9A2EB_200_300_85.jpg",
+    "imdb": "https://www.imdb.com/title/tt26735127/",
+    "rating": 6.2
+  },
+  {
+    "title": "AVENGERS: DOOMSDAY",
     "start": "2027-01-07T21:20:00-08:00",
     "theater": "Academy Theater",
     "url": "https://app.formovietickets.com/?id=academytheater&rtn=862660",
     "poster": "https://app.formovietickets.com/schedules/graphics/B629D6D56778A97FC1FF36A92F03FAAADA7EB07943F38242EF4BA21697DCC123_200_300_85.jpg",
     "imdb": "https://www.imdb.com/title/tt21357150/",
     "rating": 6.6
+  },
+  {
+    "title": "WERWULF",
+    "start": "2027-01-07T21:20:00-08:00",
+    "theater": "Studio One",
+    "url": "https://app.formovietickets.com/?id=studioone&rtn=895645",
+    "poster": "https://app.formovietickets.com/schedules/graphics/76C62FED21CBA13DCD0C5B3B0731AEC8C2DCBB4BB17F66FD64190247B0495C9D_200_300_85.jpg",
+    "imdb": "https://www.imdb.com/title/tt35514120/",
+    "rating": 7.6
   },
   {
     "title": "WERWULF",
@@ -5596,6 +7009,15 @@
     "poster": "https://i0.wp.com/hollywoodtheatre.org/wp-content/uploads/2026/10/werwulf.jpg?fit=1280%2C809&ssl=1",
     "imdb": "https://www.imdb.com/title/tt35514120/",
     "rating": 7.6
+  },
+  {
+    "title": "DUNE PART THREE",
+    "start": "2027-01-07T21:35:00-08:00",
+    "theater": "Studio One",
+    "url": "https://app.formovietickets.com/?id=studioone&rtn=895645",
+    "poster": "https://app.formovietickets.com/schedules/graphics/1BCBCF26DE56025F33B742CBD236F386FF72E51085AC934DFD6A12FE5F45FE24_200_300_85.jpg",
+    "imdb": "https://www.imdb.com/title/tt31378509/",
+    "rating": 7.8
   },
   {
     "title": "DUNE: PART THREE",
@@ -5685,6 +7107,15 @@
     "url": "https://tomorrowtheater.org/movies/the-cook-the-thief-his-wife-her-lover/",
     "poster": "https://s3.amazonaws.com/nightjarprod/content/uploads/sites/243/2026/12/04115926/CooktheThiefHisWifeandHerLover_keyart_digital_poster_2000x3000.jpg",
     "imdb": "https://www.imdb.com/title/tt0097108/",
+    "rating": 7.5
+  },
+  {
+    "title": "Tender Loving Care",
+    "start": "2027-01-08T19:15:00-08:00",
+    "theater": "Living Room Theaters",
+    "url": "https://pdx.livingroomtheaters.com/movie/tender-loving-care",
+    "poster": "https://indy-systems.imgix.net/zoqwvu7r47b8zjp9bu42cqa5wo8c?fit=crop&w=400&h=600&fm=jpeg&auto=format,compress",
+    "imdb": "https://www.imdb.com/title/tt35638092/",
     "rating": 7.5
   },
   {
@@ -5830,6 +7261,15 @@
     "poster": "https://s3.amazonaws.com/nightjarprod/content/uploads/sites/243/2026/10/29111803/64hnrTmeJEvUYoJyuOM7taE3CqT.jpg",
     "imdb": "https://www.imdb.com/title/tt29512008/",
     "rating": 6.4
+  },
+  {
+    "title": "Tender Loving Care",
+    "start": "2027-01-09T19:15:00-08:00",
+    "theater": "Living Room Theaters",
+    "url": "https://pdx.livingroomtheaters.com/movie/tender-loving-care",
+    "poster": "https://indy-systems.imgix.net/zoqwvu7r47b8zjp9bu42cqa5wo8c?fit=crop&w=400&h=600&fm=jpeg&auto=format,compress",
+    "imdb": "https://www.imdb.com/title/tt35638092/",
+    "rating": 7.5
   },
   {
     "title": "Coward",
@@ -6010,6 +7450,15 @@
     "poster": "https://cstpdx.com/wp-content/uploads/2026/11/purplerain.jpg",
     "imdb": "https://www.imdb.com/title/tt0087957/",
     "rating": 6.5
+  },
+  {
+    "title": "Tender Loving Care",
+    "start": "2027-01-10T19:15:00-08:00",
+    "theater": "Living Room Theaters",
+    "url": "https://pdx.livingroomtheaters.com/movie/tender-loving-care",
+    "poster": "https://indy-systems.imgix.net/zoqwvu7r47b8zjp9bu42cqa5wo8c?fit=crop&w=400&h=600&fm=jpeg&auto=format,compress",
+    "imdb": "https://www.imdb.com/title/tt35638092/",
+    "rating": 7.5
   },
   {
     "title": "Tutu",
@@ -6388,6 +7837,15 @@
     "poster": "https://cstpdx.com/wp-content/uploads/2026/08/coreyfeldmanposter.jpg",
     "imdb": "https://www.imdb.com/title/tt39017403/",
     "rating": 7.0
+  },
+  {
+    "title": "Fatherland x MUBI",
+    "start": "2027-01-16T19:00:00-08:00",
+    "theater": "Tomorrow Theater",
+    "url": "https://tomorrowtheater.org/movies/fatherland/",
+    "poster": "https://s3.amazonaws.com/nightjarprod/content/uploads/sites/243/2026/10/22151050/oNejN1l69nBF8LdQwy5FkAQZT44-scaled.jpg",
+    "imdb": "https://www.imdb.com/title/tt37304295/",
+    "rating": 7.2
   },
   {
     "title": "Edie Arnold is a Loser",
@@ -6786,6 +8244,15 @@
     "rating": null
   },
   {
+    "title": "The History of Concrete",
+    "start": "2027-01-23T16:00:00-08:00",
+    "theater": "Tomorrow Theater",
+    "url": "https://tomorrowtheater.org/movies/the-history-of-concrete/",
+    "poster": "https://s3.amazonaws.com/nightjarprod/content/uploads/sites/243/2026/10/27140534/2GWR1g1VdUNnNpLh6XfAQ6LVfyd-scaled.jpg",
+    "imdb": "https://www.imdb.com/title/tt39150234/",
+    "rating": 7.2
+  },
+  {
     "title": "Tangles",
     "start": "2027-01-23T16:15:00-08:00",
     "theater": "Cinema 21",
@@ -6953,6 +8420,15 @@
     "theater": "Cinema 21",
     "url": "https://www.cinema21.com/movie/ringu-ju-on-the-grudge-double-feature",
     "poster": "https://img.vwassets.com/cinema21.com/vertical_06c1d494-8c64-4070-ae34-f844f152cbc4.jpg",
+    "imdb": null,
+    "rating": null
+  },
+  {
+    "title": "The Envisionaries: Murci\u00e9lagas",
+    "start": "2027-01-24T18:30:00-08:00",
+    "theater": "Living Room Theaters",
+    "url": "https://pdx.livingroomtheaters.com/movie/the-envisionaries-murcilagas",
+    "poster": "https://indy-systems.imgix.net/7uyyvrep4j5sj3rt8m70x5qxp917?fit=crop&w=400&h=600&fm=jpeg&auto=format,compress",
     "imdb": null,
     "rating": null
   },
@@ -7198,5 +8674,68 @@
     "poster": "https://indy-systems.imgix.net/z91eky54houoetxxurydm58s6jkl?fit=crop&w=400&h=600&fm=jpeg&auto=format,compress",
     "imdb": "https://www.imdb.com/title/tt44879019/",
     "rating": 7.8
+  },
+  {
+    "title": "Studio Ghibli Film Festival",
+    "start": "2027-01-29T16:00:00-08:00",
+    "theater": "OMSI Empirical Theater",
+    "url": "https://omsi.edu/events/studio-ghibli-film-festival/",
+    "poster": "https://omsi.edu/wp-content/uploads/2023/02/Totoro.jpg",
+    "imdb": null,
+    "rating": null
+  },
+  {
+    "title": "THE PRESTIGE in 70mm",
+    "start": "2027-01-29T18:30:00-08:00",
+    "theater": "Hollywood Theatre",
+    "url": "https://hollywoodtheatre.org/show/the-prestige-in-70mm/",
+    "poster": "https://i0.wp.com/hollywoodtheatre.org/wp-content/uploads/2026/12/prestige1.jpg?fit=960%2C540&ssl=1",
+    "imdb": "https://www.imdb.com/title/tt0482571/",
+    "rating": 8.5
+  },
+  {
+    "title": "Rose",
+    "start": "2027-01-29T18:45:00-08:00",
+    "theater": "Living Room Theaters",
+    "url": "https://pdx.livingroomtheaters.com/movie/rose",
+    "poster": "https://indy-systems.imgix.net/d3sv94q01yimts1wwikx0dhxseay?fit=crop&w=400&h=600&fm=jpeg&auto=format,compress",
+    "imdb": "https://www.imdb.com/title/tt25399154/",
+    "rating": 7.4
+  },
+  {
+    "title": "My Own Private Miniplex",
+    "start": "2027-01-29T19:00:00-08:00",
+    "theater": "Hollywood Theatre",
+    "url": "https://moviemadness.org/show/my-own-private-miniplex/",
+    "poster": "https://i0.wp.com/hollywoodtheatre.org/wp-content/uploads/2024/04/20191026_MovieMadness_screeningRoom_04_Web_sm-1.jpg?fit=540%2C405&ssl=1",
+    "imdb": null,
+    "rating": null
+  },
+  {
+    "title": "A Life in Waves x Portland Synth Library",
+    "start": "2027-01-29T19:00:00-08:00",
+    "theater": "Tomorrow Theater",
+    "url": "https://tomorrowtheater.org/movies/a-life-in-waves/",
+    "poster": "https://s3.amazonaws.com/nightjarprod/content/uploads/sites/243/2026/11/30100155/ltdQpBwLDts1kIIT8bVNd4IYtR5.jpg",
+    "imdb": "https://www.imdb.com/title/tt4521654/",
+    "rating": 6.9
+  },
+  {
+    "title": "CURTAINS",
+    "start": "2027-01-29T19:30:00-08:00",
+    "theater": "Hollywood Theatre",
+    "url": "https://hollywoodtheatre.org/show/curtains/",
+    "poster": "https://hollywoodtheatre.org/wp-content/uploads/2025/12/curtains.jpg",
+    "imdb": "https://www.imdb.com/title/tt0085385/",
+    "rating": 5.5
+  },
+  {
+    "title": "Cult of! JurASSic Park Drag & Burlesque Show",
+    "start": "2027-01-29T20:00:00-08:00",
+    "theater": "Clinton Street Theater",
+    "url": "https://cstpdx.com/event/cult-of-jurassic-park-drag-burlesque-show/",
+    "poster": "https://cstpdx.com/wp-content/uploads/2026/11/Jurassic-poster-scaled.png",
+    "imdb": null,
+    "rating": null
   }
 ]
